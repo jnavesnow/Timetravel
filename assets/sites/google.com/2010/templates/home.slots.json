@@ -1,0 +1,188 @@
+{
+  "schema": 2,
+  "domain": "google.com",
+  "year": 2010,
+  "page": "home",
+  "template": {
+    "path": "assets/sites/google.com/2010/templates/home.html",
+    "sha256": "ca6d765222b5043f94acfe5583e30cb8dc176c4188aef8aa9678e6519b01be24",
+    "timestamp": "20100101001604",
+    "archiveUrl": "https://web.archive.org/web/20100101001604id_/www.google.com/",
+    "provenance": "wayback-id_",
+    "styles": "<style>td{line-height:.8em;}.gac_m td{line-height:17px;}form{margin-bottom:20px;}body,td,a,p,.h{font-family:arial,sans-serif}.h{color:#36c;font-size:20px}.q{color:#00c}.ts td{padding:0}.ts{border-collapse:collapse}em{font-weight:bold;font-style:normal}.lst{font:17px arial,sans-serif;margin-bottom:.2em;vertical-align:bottom;}input{font-family:inherit}.lsb,.gac_sb{font-size:15px;height:1.85em!important;margin:.2em;}#gbar{float:left;height:22px}.gbh,.gbd{border-top:1px solid #c9d7f1;font-size:1px}.gbh{height:0;position:absolute;top:24px;width:100%}#gbs,.gbm{background:#fff;left:0;position:absolute;text-align:left;visibility:hidden;z-index:1000}.gbm{border:1px solid;border-color:#c9d7f1 #36c #36c #a2bae7;z-index:1001}#guser{padding-bottom:7px !important;text-align:right}#gbar,#guser{font-size:13px;padding-top:1px !important}.gb1,.gb3,.gb3i,.gb3f{zoom:1;margin-right:.5em}.gb2,.gb2i,.gb2f{display:block;padding:.2em .5em}a.gb1,a.gb2,a.gb3,a.gb4{color:#00c !important}.gb2,.gb2i,.gb2f,.gb3,.gb3i,.gb3f{text-decoration:none}a.gb2:hover{background:#36c;color:#fff !important}</style>",
+    "bodyAttributes": {
+      "bgcolor": "#ffffff",
+      "text": "#000000",
+      "link": "#0000cc",
+      "vlink": "#551a8b",
+      "alink": "#ff0000",
+      "topmargin": "3",
+      "marginheight": "3"
+    }
+  },
+  "slots": [
+    {
+      "id": "searchForm",
+      "selector": "form[action='/search'], form[role='search'], form, form[action='/search'], form[role='search'], form",
+      "itemSelector": "",
+      "mode": "form",
+      "liveSource": "query",
+      "matchCount": 1,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "searchInput",
+      "selector": "input[name='q'], input[name='search_query'], input[id='search'], input[name='q']",
+      "itemSelector": "",
+      "mode": "value",
+      "liveSource": "query",
+      "matchCount": 1,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "topNav",
+      "selector": "#nav, .nav, nav, table a[class='q']",
+      "itemSelector": "",
+      "mode": "links",
+      "liveSource": "nav",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "masthead",
+      "selector": "#masthead, header, .masthead, ytd-masthead, #masthead, header, .masthead",
+      "itemSelector": "",
+      "mode": "container",
+      "liveSource": "",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "logo",
+      "selector": "#logo, img[alt='Google'], img[alt='YouTube'], a > img[src*='logo'], #logo, .k1zIA, img[alt='Google']",
+      "itemSelector": "",
+      "mode": "asset",
+      "liveSource": "logo",
+      "matchCount": 1,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "player",
+      "selector": "#movie_player, .html5-video-player, video, embed, object, #playerDiv",
+      "itemSelector": "",
+      "mode": "preserveLiveNode",
+      "liveSource": "player",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "primaryMedia",
+      "selector": "#movie_player, .html5-video-player, video, embed, object, #playerDiv",
+      "itemSelector": "",
+      "mode": "preserveLiveNode",
+      "liveSource": "player",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "title",
+      "selector": "#video_title, #title, h1, .title",
+      "itemSelector": "",
+      "mode": "text",
+      "liveSource": "info.title",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "description",
+      "selector": "#eow-description, #description, .description",
+      "itemSelector": "",
+      "mode": "text",
+      "liveSource": "info.description",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "feedItems",
+      "selector": "#results, #search, #feed, .vEntry, .hpSVidEntry, ytd-rich-grid-renderer",
+      "itemSelector": ".vEntry, .hpSVidEntry, .g, .tF2Cxc, ytd-rich-item-renderer",
+      "mode": "list",
+      "liveSource": "feed",
+      "fields": {
+        "title": "h3, a, .title, .vEntryTitle",
+        "url": "a[href]",
+        "display": ".metadata, .views, .g",
+        "snippet": ".description, .snippet"
+      },
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "results",
+      "selector": "#search, #rso, #results, .srg",
+      "itemSelector": ".g, .tF2Cxc, .MjjYud, .v7W49e, .vEntry",
+      "mode": "list",
+      "liveSource": "results",
+      "fields": {
+        "title": "h3, [role=\"heading\"], a",
+        "url": "a[href]",
+        "display": ".TbwUpd, cite, [data-url]",
+        "snippet": ".st, .aCOpRe, .VwiC3b"
+      },
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "sidebar",
+      "selector": "#rhs, #related, #exRelatedDiv, aside, .related",
+      "itemSelector": ".related-item, .vEntry, .g",
+      "mode": "list",
+      "liveSource": "related",
+      "fields": {
+        "title": "h3, a, .title",
+        "url": "a[href]",
+        "display": ".metadata, .g, cite",
+        "snippet": ".snippet, .description, .st"
+      },
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "comments",
+      "selector": "#commentsDiv, #comments, .comments",
+      "itemSelector": ".commentEntry, .comment",
+      "mode": "list",
+      "liveSource": "comments",
+      "fields": {
+        "title": ".user, a",
+        "text": ".comment, .content, .body",
+        "url": "a[href]"
+      },
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "pagination",
+      "selector": "#navcnt, .pagination",
+      "itemSelector": "",
+      "mode": "links",
+      "liveSource": "pagination",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    }
+  ]
+}

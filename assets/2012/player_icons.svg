@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" width="180" height="40" role="img" aria-label="player_icons">
+  <path d="M8 10 L8 30 L24 20 Z" fill="#ffffff"/>
+  <path d="M34 10 h6 v20 h-6 z M44 10 h6 v20 h-6 z" fill="#ffffff"/>
+  <circle cx="92" cy="20" r="11" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="92" cy="20" r="4" fill="#ffffff"/>
+  <path d="M126 13 h30 v14 h-30 z" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M158 16 l10 4 -10 4 z" fill="#ffffff"/>
+  <text x="6" y="38" fill="#ffffff" font-family="Arial" font-size="6">2012</text>
+</svg>

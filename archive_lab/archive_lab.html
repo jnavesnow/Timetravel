@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Timetravel Capture Lab</title>
+  <link rel="stylesheet" href="archive_lab.css" />
+</head>
+<body>
+  <header class="lab-head">
+    <div>
+      <h1>Timetravel Capture Lab</h1>
+      <p>Multi-archive waterfall · raw Wayback assembly · locked reference viewport · synchronized compare</p>
+    </div>
+    <span id="providerChain" class="chain">Wayback → archive.today → Ghostarchive → Memento</span>
+  </header>
+
+  <main class="lab-main">
+    <aside class="lab-controls">
+      <section>
+        <h2>Capture</h2>
+        <label>Capture URL <input id="captureUrl" type="url" value="https://www.youtube.com/" /></label>
+        <label>Capture date <input id="captureDate" type="date" value="2007-01-01" /></label>
+        <div class="checks">
+          <label><input id="providerWayback" type="checkbox" checked /> Wayback</label>
+          <label><input id="providerArchiveToday" type="checkbox" checked /> archive.today</label>
+          <label><input id="providerGhostarchive" type="checkbox" checked /> Ghostarchive</label>
+          <label><input id="providerMementoweb" type="checkbox" checked /> Memento</label>
+        </div>
+        <button id="resolveCapture" type="button">Resolve via waterfall</button>
+      </section>
+
+      <section>
+        <h2>Reference viewport</h2>
+        <label>Resolution
+          <select id="viewportSelect">
+            <option value="auto-era">Auto-Era (by year)</option>
+            <option value="640x480">640 × 480</option>
+            <option value="800x600">800 × 600</option>
+            <option value="1024x768">1024 × 768</option>
+            <option value="1280x1024">1280 × 1024</option>
+            <option value="custom">Custom W × H</option>
+          </select>
+        </label>
+        <div class="two-col">
+          <label>Width <input id="customWidth" type="number" min="320" max="4096" value="1024" /></label>
+          <label>Height <input id="customHeight" type="number" min="320" max="4096" value="768" /></label>
+        </div>
+      </section>
+
+      <section>
+        <h2>Compare</h2>
+        <label>Mode
+          <select id="compareMode">
+            <option value="side-by-side">Side-by-Side</option>
+            <option value="split-curtain">Split-Curtain Slider</option>
+            <option value="onion-skin">Onion-Skin Overlay</option>
+          </select>
+        </label>
+        <label>Museum reference URL <input id="museumUrl" type="url" placeholder="https://webdesignmuseum.org/…" /></label>
+        <label><input id="syncScroll" type="checkbox" checked /> Synchronized scrolling</label>
+        <button id="renderCompare" type="button" class="primary">Render compare</button>
+      </section>
+
+      <section>
+        <h2>Routing log</h2>
+        <pre id="routingLog">Ready. Fixture-first resolution avoids archive rate limits.</pre>
+      </section>
+    </aside>
+
+    <section class="lab-stage" id="compareStage" aria-live="polite"></section>
+  </main>
+
+  <script src="../src/presets/presets.js"></script>
+  <script src="../src/message_bus.js"></script>
+  <script src="../src/archive/archive_router.js"></script>
+  <script src="../src/archive/raw_asset_assembler.js"></script>
+  <script src="../src/viewport/viewport_stage.js"></script>
+  <script src="../src/compare/compare_engine.js"></script>
+  <script src="archive_lab.js"></script>
+</body>
+</html>

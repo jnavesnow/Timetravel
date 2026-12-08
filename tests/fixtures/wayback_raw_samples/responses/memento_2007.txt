@@ -1,0 +1,4 @@
+<https://web.archive.org/web/20070103134232/https://www.youtube.com/>; rel="memento"; datetime="Wed, 03 Jan 2007 13:42:32 GMT"
+<https://web.archive.org/web/20070108182253/https://www.youtube.com/>; rel="memento"; datetime="Mon, 08 Jan 2007 18:22:53 GMT"
+<https://www.youtube.com/>; rel="original"
+<https://timetravel.mementoweb.org/timegate/https://www.youtube.com/>; rel="timegate"

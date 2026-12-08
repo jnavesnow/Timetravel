@@ -1,0 +1,716 @@
+{
+  "year": 2011,
+  "generatedAt": "2026-11-27T06:44:01.163Z",
+  "sourceCssCount": 6,
+  "htmlSourceCount": 10,
+  "sourceCssFiles": [
+    {
+      "url": "http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css",
+      "archiveUrl": "https://web.archive.org/web/20110101081219id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css",
+      "bytes": 217423
+    },
+    {
+      "url": "http://s.ytimg.com/yt/cssbin/www-core-vfl2KX0IE.css",
+      "archiveUrl": "https://web.archive.org/web/20110107191758id_/http://s.ytimg.com/yt/cssbin/www-core-vfl2KX0IE.css",
+      "bytes": 220604
+    },
+    {
+      "url": "http://s.ytimg.com/yts/cssbin/www-core-vflATBzc8.css",
+      "archiveUrl": "https://web.archive.org/web/20130710163141id_/http://s.ytimg.com/yts/cssbin/www-core-vflATBzc8.css",
+      "bytes": 277235
+    },
+    {
+      "url": "http://s.ytimg.com/yts/cssbin/www-results-vfln166Ad.css",
+      "archiveUrl": "https://web.archive.org/web/20130710070056id_/http://s.ytimg.com/yts/cssbin/www-results-vfln166Ad.css",
+      "bytes": 43726
+    },
+    {
+      "url": "http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css",
+      "archiveUrl": "https://web.archive.org/web/20110103081117id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css",
+      "bytes": 217423
+    },
+    {
+      "url": "http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css",
+      "archiveUrl": "https://web.archive.org/web/20110105032205id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css",
+      "bytes": 217423
+    }
+  ],
+  "rawFontFamilyDeclarations": {
+    "counts": [
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "count": 21
+      },
+      {
+        "declaration": "font-family: monospace",
+        "count": 5
+      },
+      {
+        "declaration": "font-family: \"lucida grande\",tahoma,verdana,arial,sans-serif",
+        "count": 4
+      },
+      {
+        "declaration": "font-family: courier,monospace",
+        "count": 4
+      },
+      {
+        "declaration": "font: 12px arial,sans-serif",
+        "count": 4
+      },
+      {
+        "declaration": "font: 14px arial",
+        "count": 1
+      },
+      {
+        "declaration": "font: bold 14px arial",
+        "count": 1
+      }
+    ],
+    "examples": [
+      {
+        "declaration": "font-family: courier,monospace",
+        "value": "courier,monospace",
+        "source": "https://web.archive.org/web/20110101081219id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110101081219id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110101081219id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110101081219id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110101081219id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110101081219id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: \"lucida grande\",tahoma,verdana,arial,sans-serif",
+        "value": "\"lucida grande\",tahoma,verdana,arial,sans-serif",
+        "source": "https://web.archive.org/web/20110101081219id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: monospace",
+        "value": "monospace",
+        "source": "https://web.archive.org/web/20110101081219id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font: 12px arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110101081219id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: courier,monospace",
+        "value": "courier,monospace",
+        "source": "https://web.archive.org/web/20110107191758id_/http://s.ytimg.com/yt/cssbin/www-core-vfl2KX0IE.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110107191758id_/http://s.ytimg.com/yt/cssbin/www-core-vfl2KX0IE.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110107191758id_/http://s.ytimg.com/yt/cssbin/www-core-vfl2KX0IE.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110107191758id_/http://s.ytimg.com/yt/cssbin/www-core-vfl2KX0IE.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110107191758id_/http://s.ytimg.com/yt/cssbin/www-core-vfl2KX0IE.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110107191758id_/http://s.ytimg.com/yt/cssbin/www-core-vfl2KX0IE.css"
+      },
+      {
+        "declaration": "font-family: \"lucida grande\",tahoma,verdana,arial,sans-serif",
+        "value": "\"lucida grande\",tahoma,verdana,arial,sans-serif",
+        "source": "https://web.archive.org/web/20110107191758id_/http://s.ytimg.com/yt/cssbin/www-core-vfl2KX0IE.css"
+      },
+      {
+        "declaration": "font-family: monospace",
+        "value": "monospace",
+        "source": "https://web.archive.org/web/20110107191758id_/http://s.ytimg.com/yt/cssbin/www-core-vfl2KX0IE.css"
+      },
+      {
+        "declaration": "font: 12px arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110107191758id_/http://s.ytimg.com/yt/cssbin/www-core-vfl2KX0IE.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20130710163141id_/http://s.ytimg.com/yts/cssbin/www-core-vflATBzc8.css"
+      },
+      {
+        "declaration": "font-family: monospace",
+        "value": "monospace",
+        "source": "https://web.archive.org/web/20130710163141id_/http://s.ytimg.com/yts/cssbin/www-core-vflATBzc8.css"
+      },
+      {
+        "declaration": "font: bold 14px arial",
+        "value": "arial",
+        "source": "https://web.archive.org/web/20130710163141id_/http://s.ytimg.com/yts/cssbin/www-core-vflATBzc8.css"
+      },
+      {
+        "declaration": "font: 14px arial",
+        "value": "arial",
+        "source": "https://web.archive.org/web/20130710163141id_/http://s.ytimg.com/yts/cssbin/www-core-vflATBzc8.css"
+      },
+      {
+        "declaration": "font-family: courier,monospace",
+        "value": "courier,monospace",
+        "source": "https://web.archive.org/web/20110103081117id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110103081117id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110103081117id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110103081117id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110103081117id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110103081117id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: \"lucida grande\",tahoma,verdana,arial,sans-serif",
+        "value": "\"lucida grande\",tahoma,verdana,arial,sans-serif",
+        "source": "https://web.archive.org/web/20110103081117id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: monospace",
+        "value": "monospace",
+        "source": "https://web.archive.org/web/20110103081117id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font: 12px arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110103081117id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: courier,monospace",
+        "value": "courier,monospace",
+        "source": "https://web.archive.org/web/20110105032205id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110105032205id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110105032205id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110105032205id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110105032205id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110105032205id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: \"lucida grande\",tahoma,verdana,arial,sans-serif",
+        "value": "\"lucida grande\",tahoma,verdana,arial,sans-serif",
+        "source": "https://web.archive.org/web/20110105032205id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font-family: monospace",
+        "value": "monospace",
+        "source": "https://web.archive.org/web/20110105032205id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      },
+      {
+        "declaration": "font: 12px arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20110105032205id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css"
+      }
+    ]
+  },
+  "fontSizes": [
+    {
+      "value": "11px",
+      "count": 334
+    },
+    {
+      "value": "13px",
+      "count": 182
+    },
+    {
+      "value": "12px",
+      "count": 124
+    },
+    {
+      "value": "14px",
+      "count": 85
+    },
+    {
+      "value": ".9166em",
+      "count": 71
+    },
+    {
+      "value": "1.0833em",
+      "count": 66
+    },
+    {
+      "value": "16px",
+      "count": 65
+    },
+    {
+      "value": "10px",
+      "count": 50
+    },
+    {
+      "value": "1.3333em",
+      "count": 32
+    },
+    {
+      "value": "100%",
+      "count": 31
+    },
+    {
+      "value": "0",
+      "count": 24
+    },
+    {
+      "value": "1em",
+      "count": 21
+    },
+    {
+      "value": "1.1666em",
+      "count": 17
+    },
+    {
+      "value": "90%",
+      "count": 14
+    },
+    {
+      "value": "15px",
+      "count": 13
+    },
+    {
+      "value": "20px",
+      "count": 12
+    },
+    {
+      "value": "24px",
+      "count": 12
+    },
+    {
+      "value": "18px",
+      "count": 10
+    },
+    {
+      "value": "1px",
+      "count": 9
+    },
+    {
+      "value": "1.5em",
+      "count": 8
+    },
+    {
+      "value": "1.8333em",
+      "count": 8
+    },
+    {
+      "value": "95%",
+      "count": 8
+    },
+    {
+      "value": "19px",
+      "count": 7
+    },
+    {
+      "value": "9px",
+      "count": 6
+    },
+    {
+      "value": "2em",
+      "count": 5
+    },
+    {
+      "value": "9pt",
+      "count": 5
+    },
+    {
+      "value": ".8333em",
+      "count": 4
+    },
+    {
+      "value": "0.1px",
+      "count": 4
+    },
+    {
+      "value": "0.9166em",
+      "count": 4
+    },
+    {
+      "value": "1.4em",
+      "count": 4
+    },
+    {
+      "value": "1.5833em",
+      "count": 4
+    },
+    {
+      "value": "1.6em",
+      "count": 4
+    },
+    {
+      "value": "1%",
+      "count": 4
+    },
+    {
+      "value": "110%",
+      "count": 4
+    },
+    {
+      "value": "150%",
+      "count": 4
+    },
+    {
+      "value": "32px",
+      "count": 4
+    },
+    {
+      "value": "inherit",
+      "count": 2
+    },
+    {
+      "value": "0.9em",
+      "count": 1
+    },
+    {
+      "value": "1.8em",
+      "count": 1
+    },
+    {
+      "value": "17px",
+      "count": 1
+    },
+    {
+      "value": "30px",
+      "count": 1
+    }
+  ],
+  "lineHeights": [
+    {
+      "value": "16px",
+      "count": 35
+    },
+    {
+      "value": "1.4em",
+      "count": 23
+    },
+    {
+      "value": "15px",
+      "count": 21
+    },
+    {
+      "value": "1.2",
+      "count": 18
+    },
+    {
+      "value": "14px",
+      "count": 18
+    },
+    {
+      "value": "17px",
+      "count": 16
+    },
+    {
+      "value": "1",
+      "count": 15
+    },
+    {
+      "value": "20px",
+      "count": 14
+    },
+    {
+      "value": "25px",
+      "count": 12
+    },
+    {
+      "value": "1.5em",
+      "count": 11
+    },
+    {
+      "value": "13px",
+      "count": 11
+    },
+    {
+      "value": "1em",
+      "count": 11
+    },
+    {
+      "value": "1.2em",
+      "count": 10
+    },
+    {
+      "value": "22px",
+      "count": 10
+    },
+    {
+      "value": "26px",
+      "count": 10
+    },
+    {
+      "value": "1.1",
+      "count": 9
+    },
+    {
+      "value": "1.3333em",
+      "count": 9
+    },
+    {
+      "value": "19px",
+      "count": 9
+    },
+    {
+      "value": "1.1em",
+      "count": 8
+    },
+    {
+      "value": "2.0833em",
+      "count": 8
+    },
+    {
+      "value": "23px",
+      "count": 8
+    },
+    {
+      "value": "18px",
+      "count": 6
+    },
+    {
+      "value": "normal",
+      "count": 6
+    },
+    {
+      "value": "0",
+      "count": 5
+    },
+    {
+      "value": "10px",
+      "count": 5
+    },
+    {
+      "value": "2em",
+      "count": 5
+    },
+    {
+      "value": "30px",
+      "count": 5
+    },
+    {
+      "value": "32px",
+      "count": 5
+    },
+    {
+      "value": "inherit",
+      "count": 5
+    },
+    {
+      "value": "0.6",
+      "count": 4
+    },
+    {
+      "value": "1.0em",
+      "count": 4
+    },
+    {
+      "value": "1.1363em",
+      "count": 4
+    },
+    {
+      "value": "1.1666em",
+      "count": 4
+    },
+    {
+      "value": "1.6",
+      "count": 4
+    },
+    {
+      "value": "1.6666em",
+      "count": 4
+    },
+    {
+      "value": "1.9231em",
+      "count": 4
+    },
+    {
+      "value": "107%",
+      "count": 4
+    },
+    {
+      "value": "11px",
+      "count": 4
+    },
+    {
+      "value": "120px",
+      "count": 4
+    },
+    {
+      "value": "12px",
+      "count": 4
+    },
+    {
+      "value": "2",
+      "count": 4
+    },
+    {
+      "value": "2.5em",
+      "count": 4
+    },
+    {
+      "value": "29px",
+      "count": 4
+    },
+    {
+      "value": "7em",
+      "count": 4
+    },
+    {
+      "value": "34px",
+      "count": 3
+    },
+    {
+      "value": "40px",
+      "count": 3
+    },
+    {
+      "value": "8.5em",
+      "count": 3
+    },
+    {
+      "value": "1.3em",
+      "count": 2
+    },
+    {
+      "value": "1.4",
+      "count": 2
+    },
+    {
+      "value": "1.25em",
+      "count": 1
+    },
+    {
+      "value": "1.3em!important",
+      "count": 1
+    },
+    {
+      "value": "135px",
+      "count": 1
+    },
+    {
+      "value": "2.2",
+      "count": 1
+    },
+    {
+      "value": "2.95em",
+      "count": 1
+    },
+    {
+      "value": "24px",
+      "count": 1
+    },
+    {
+      "value": "27px",
+      "count": 1
+    },
+    {
+      "value": "28px",
+      "count": 1
+    },
+    {
+      "value": "35px",
+      "count": 1
+    },
+    {
+      "value": "38px",
+      "count": 1
+    },
+    {
+      "value": "60px",
+      "count": 1
+    },
+    {
+      "value": "64px",
+      "count": 1
+    },
+    {
+      "value": "68px",
+      "count": 1
+    },
+    {
+      "value": "89px",
+      "count": 1
+    }
+  ],
+  "fontStack": "arial,sans-serif",
+  "bodyFontSize": "11px",
+  "bodyLineHeight": "16px",
+  "eraStack": {
+    "classification": "classic",
+    "expectedFamilies": [
+      "Arial",
+      "Helvetica",
+      "sans-serif"
+    ],
+    "expectedFontSizesPx": [
+      11,
+      12,
+      13
+    ],
+    "fontStack": "arial,sans-serif",
+    "bodyFontSize": "11px",
+    "bodyLineHeight": "16px",
+    "source": {
+      "fontStack": "archived font-family declarations",
+      "bodyFontSize": "archived font-size declarations",
+      "bodyLineHeight": "archived line-height declarations"
+    }
+  }
+}

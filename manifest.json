@@ -1,0 +1,144 @@
+{
+  "manifest_version": 3,
+  "name": "Timetravel",
+  "version": "2.0.0",
+  "description": "100% pre-baked 2005–2016 time machine for YouTube and Google Search, with ground-truth screenshots, time-locked search, and self-healing era layouts.",
+  "permissions": ["storage", "contextMenus", "downloads"],
+  "host_permissions": [
+    "*://*.youtube.com/*",
+    "*://*.google.com/*",
+    "*://*.facebook.com/*",
+    "*://web.archive.org/*",
+    "*://*.archive.today/*",
+    "*://*.archive.ph/*",
+    "*://*.archive.is/*",
+    "*://*.archive.md/*",
+    "*://*.ghostarchive.org/*",
+    "*://*.mementoweb.org/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "background": {
+    "service_worker": "background/background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Timetravel — choose your era"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "css": ["content/early.css"],
+      "js": ["content/bridge.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": false
+    },
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "css": [
+        "content/early.css",
+        "content/raw_suppression.css",
+        "eras/2007.css",
+        "eras/2009.css",
+        "eras/2012.css",
+        "assets/player/player_sprites.css",
+        "eras/player_skins.css",
+        "content/timetravel.css"
+      ],
+      "js": [
+        "assets/sites/site_templates.js",
+        "assets/year_assets.js",
+        "content/raw_site_slots.js",
+        "eras/2007.js",
+        "eras/2009.js",
+        "eras/2012.js",
+        "content/timetravel.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    },
+    {
+      "matches": ["*://*.google.com/*"],
+      "css": ["content/raw_suppression.css", "sites/google/google.css"],
+      "js": [
+        "assets/sites/site_assets.js",
+        "assets/sites/site_templates.js",
+        "content/raw_site_slots.js",
+        "sites/google/google.js",
+        "content/site_router.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/*",
+        "assets/sites/*",
+        "assets/sites/**/*",
+        "assets/2005/*",
+        "assets/2006/*",
+        "assets/2007/*",
+        "assets/2008/*",
+        "assets/2009/*",
+        "assets/2010/*",
+        "assets/2011/*",
+        "assets/2012/*",
+        "assets/2013/*",
+        "assets/2014/*",
+        "assets/2015/*",
+        "assets/2016/*",
+        "assets/2005/css/*",
+        "assets/2006/css/*",
+        "assets/2007/css/*",
+        "assets/2008/css/*",
+        "assets/2009/css/*",
+        "assets/2010/css/*",
+        "assets/2011/css/*",
+        "assets/2012/css/*",
+        "assets/2013/css/*",
+        "assets/2014/css/*",
+        "assets/2015/css/*",
+        "assets/2016/css/*",
+        "assets/yt_2005/*",
+        "assets/yt_2005/css/*",
+        "assets/yt_2005/media/*",
+        "assets/yt_2008/*",
+        "assets/yt_2008/css/*",
+        "assets/yt_2008/media/*",
+        "assets/yt_2011/*",
+        "assets/yt_2011/css/*",
+        "assets/yt_2011/media/*",
+        "assets/yt_2013/*",
+        "assets/yt_2013/css/*",
+        "assets/yt_2013/media/*",
+        "assets/yt_asset_manifest.json",
+        "assets/player/*",
+        "sites/*",
+        "sites/**/*",
+        "content/bridge.js",
+        "src/*",
+        "src/**/*",
+        "tests/fixtures/wayback_raw_samples/*",
+        "tests/fixtures/wayback_raw_samples/**/*",
+        "archive_lab/*",
+        "site_presets.json"
+      ],
+      "matches": [
+        "*://*.youtube.com/*",
+        "*://*.google.com/*",
+        "*://*.facebook.com/*",
+        "*://web.archive.org/*",
+        "*://*.archive.today/*",
+        "*://*.archive.ph/*",
+        "*://*.archive.is/*",
+        "*://*.archive.md/*",
+        "*://*.ghostarchive.org/*",
+        "*://*.mementoweb.org/*"
+      ]
+    }
+  ]
+}

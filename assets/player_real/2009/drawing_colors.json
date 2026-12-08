@@ -1,0 +1,60 @@
+{
+  "com.google.youtube.ui.BaseVideoControl": [
+    "#ffffff"
+  ],
+  "com.google.youtube.players.ui.SeekBar": [
+    "#cb9897",
+    "#c58989",
+    "#c81717",
+    "#ff3333",
+    "#cecece",
+    "#aeaeae",
+    "#eeeeee",
+    "#666666",
+    "#ffffff",
+    "#424242",
+    "#808080",
+    "#b22e2e",
+    "#f93030",
+    "#4d4d4d"
+  ],
+  "com.google.youtube.players.ui.PlayPauseButton": [
+    "#919191",
+    "#ff3333",
+    "#333333",
+    "#ba1010"
+  ],
+  "com.google.youtube.players.ui.FullscreenButton": [
+    "#949494",
+    "#ff3333",
+    "#414141",
+    "#ba1010",
+    "#333333",
+    "#393939",
+    "#be1212",
+    "#8b8b8b",
+    "#f52e2e",
+    "#c1c1c1",
+    "#faa0a0",
+    "#a5a5a5",
+    "#f65e5e",
+    "#efefef"
+  ],
+  "com.google.youtube.players.ui.VolumeControl": [
+    "#797979",
+    "#ff3333",
+    "#333333",
+    "#ba1010",
+    "#ffffff",
+    "#b1b1b1",
+    "#bcbcbc",
+    "#ebebeb",
+    "#ff9900",
+    "#ff0000"
+  ],
+  "com.google.youtube.players.ui.VideoControls": [
+    "#eeeeee",
+    "#0001d6"
+  ],
+  "com.google.youtube.event.VolumeControlEvent": []
+}

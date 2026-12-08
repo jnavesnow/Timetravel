@@ -1,0 +1,40 @@
+/* Exact player tokens harvested from 2012 archived stylesheets. */
+:root {
+  --tt-harvest-0: #fff; /* 620 uses */
+  --tt-harvest-1: #ccc; /* 252 uses */
+  --tt-harvest-2: #333; /* 232 uses */
+  --tt-harvest-3: #666; /* 197 uses */
+  --tt-harvest-4: #000; /* 181 uses */
+  --tt-harvest-5: #ffffff; /* 140 uses */
+  --tt-harvest-6: #999; /* 117 uses */
+  --tt-harvest-7: #e0e0e0; /* 86 uses */
+  --tt-harvest-8: #aaa; /* 69 uses */
+  --tt-harvest-9: #ddd; /* 68 uses */
+  --tt-harvest-10: #f0f0f0; /* 66 uses */
+  --tt-harvest-11: #efefef; /* 62 uses */
+  --tt-harvest-gradients: 24;
+  --tt-harvest-gradient-0: linear-gradient(center bottom,#d9d9d9 0%,#f0f0f0 40%);
+  --tt-harvest-gradient-1: linear-gradient(top,#ffffff,#efefef);
+  --tt-harvest-gradient-2: linear-gradient(top,#ffffff,#ebebeb);
+  --tt-harvest-gradient-3: linear-gradient(top,#cccccc,#ffffff);
+  --tt-harvest-gradient-4: linear-gradient(top,#595959,#a6a6a6);
+  --tt-harvest-gradient-5: linear-gradient(top,#f8fafd,#c3d5f1);
+  --tt-harvest-gradient-6: linear-gradient(top,#a3b5da,#ffffff);
+  --tt-harvest-gradient-7: linear-gradient(top,#fff9c1,#fed81c);
+  --tt-harvest-gradient-8: linear-gradient(top,#ffe667,#ffffff);
+  --tt-harvest-gradient-9: linear-gradient(top,#83a1d1,#2b59b2);
+  --tt-harvest-gradient-10: linear-gradient(top,#9abdf5,#2b59b2);
+  --tt-harvest-gradient-11: linear-gradient(top,#2b59b2,#9abdf5);
+  --tt-harvest-gradient-12: linear-gradient(top,#7fbb54,#5b982d);
+  --tt-harvest-gradient-13: linear-gradient(top,#93da60,#5b982d);
+  --tt-harvest-gradient-14: linear-gradient(top,#5b982d,#93da60);
+  --tt-harvest-gradient-15: linear-gradient(top,#c3d67d 0%,#90b30e 100%);
+  --tt-harvest-gradient-16: linear-gradient(top,#d9ed8b 0%,#a6cc10 100%);
+  --tt-harvest-gradient-17: linear-gradient(top,#fefefe 0,#f6f6f6 100%);
+  --tt-harvest-gradient-18: linear-gradient(to bottom,#fefefe 0,#f6f6f6 100%);
+  --tt-harvest-gradient-19: linear-gradient(top,#2c2c2c 0,#4d4d4d 100%);
+  --tt-harvest-gradient-20: linear-gradient(to bottom,#2c2c2c 0,#4d4d4d 100%);
+  --tt-harvest-gradient-21: linear-gradient(left,rgba(235,235,235,1) 0,rgba(246,246,246,0) 100%);
+  --tt-harvest-gradient-22: linear-gradient(to right,rgba(235,235,235,1) 0,rgba(246,246,246,0) 100%);
+  --tt-harvest-gradient-23: linear-gradient(right,rgba(235,235,235,1) 0,rgba(246,246,246,0) 100%);
+}

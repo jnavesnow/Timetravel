@@ -1,0 +1,33 @@
+/* Shared Timetravel overlay + optional classic player scrub-bar styling. */
+
+#timetravel-root {
+  position: relative;
+  z-index: 2147483000;
+  width: 100%;
+  min-height: 100vh;
+}
+
+body:not(.tt-active) #timetravel-root { display: none !important; }
+
+.tt-live-player {
+  display: block !important;
+  margin: 0 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  background: #000 !important;
+}
+
+.tt-live-player video {
+  background: #000 !important;
+  object-fit: contain;
+}
+
+.tt-live-player .ytp-chrome-bottom,
+.tt-live-player .ytp-chrome-top {
+  z-index: 2 !important;
+}
+
+/* Era-specific live-player chrome lives in eras/player_skins.css. */
+
+.tt-expanded { display: block !important; }
+[hidden] { display: none !important; }

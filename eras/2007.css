@@ -1,0 +1,388 @@
+/* Authentic 2005–2007 Classic YouTube — 875px table layout, #0033cc links,
+ * blue tab rows, grey boxes. Matched to Wayback captures of each year. */
+
+body.tt-era-2007 {
+  --tt-font-stack: Arial, Helvetica, sans-serif;
+  --tt-body-font-size: 13px;
+  --tt-body-line-height: 1.25;
+  --tt07-link: #0033cc;
+  background: #ffffff !important;
+  color: #000000 !important;
+  font: var(--tt-body-font-size)/var(--tt-body-line-height) var(--tt-font-stack) !important;
+  margin: 0 !important;
+  overflow-x: hidden !important;
+}
+
+body.tt-era-2007 ytd-app,
+body.tt-era-2007 ytd-popup-container,
+body.tt-era-2007 tp-yt-paper-dialog,
+body.tt-era-2007 tp-yt-iron-overlay-backdrop,
+body.tt-era-2007 yt-confirm-dialog-renderer,
+body.tt-era-2007 .ytp-ad-overlay-container,
+body.tt-era-2007 #consent-bump,
+body.tt-era-2007 ytd_consent_view,
+body.tt-era-2007 yt-tooltip-renderer,
+body.tt-era-2007 #guide,
+body.tt-era-2007 #masthead,
+body.tt-era-2007 ytd-masthead,
+body.tt-era-2007 ytd-browse,
+body.tt-era-2007 ytd-watch-flexy,
+body.tt-era-2007 yt-page-navigation-progress {
+  display: none !important;
+}
+
+.tt07-page { width: 875px; margin: 0 auto; padding-top: 8px; font: 12px/1.25 Arial, Helvetica, sans-serif; color: #000; }
+.tt07-page a { color: var(--tt07-link, #0033cc); }
+.tt07-page img { border: 0; }
+.tt07-y2005 { width: auto; max-width: 1264px; padding: 8px 8px 0; }
+.tt07-link-b { font-weight: bold; }
+.tt07-dim { color: #666666; font-size: 11px; }
+.tt07-dark { color: #333333; }
+.tt07-label { color: #666666; }
+.tt07-h2 { margin: 0 0 6px; font-size: 16px; font-weight: bold; color: #333; }
+.tt07-h2-big { font-size: 18px; color: #000; margin: 0; }
+.tt07-h3 { margin: 0 0 8px; font-size: 16px; font-weight: bold; }
+.tt07-empty { padding: 10px 4px; color: #666; font-style: italic; }
+
+/* ---------------------------------------------------------------- logo */
+.tt07-logo { display: inline-flex; flex-direction: column; text-decoration: none; overflow: visible !important; }
+/* The harvested GIF carries a baked "Broadcast Yourself" strip in its bottom
+ * 12px. 2005 and 2007 crop to the wordmark; 2006 shows the whole sprite. */
+.tt07-logo img { display: block; width: 123px; height: 51px; object-fit: cover; object-position: top center; }
+.tt07-logo span {
+  margin: 2px 0 0 8px;
+  color: #666666;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+  white-space: nowrap;
+}
+html[data-tt-year="2005"] .tt07-logo span,
+html[data-tt-year="2006"] .tt07-logo span { display: none !important; }
+html[data-tt-year="2007"] .tt07-logo span { text-shadow: none !important; filter: none !important; }
+html[data-tt-year="2006"] .tt07-logo img { height: 63px; }
+.tt07-mh05-hero .tt07-logo img { width: 180px; height: 75px; }
+
+/* -------------------------------------------------------- shared search */
+.tt07-search { display: inline-flex; align-items: center; gap: 4px; margin: 0; }
+.tt07-search input {
+  height: 20px;
+  padding: 1px 3px;
+  border: 1px solid #7f9db9;
+  font: 13px Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+.tt07-search button,
+.tt07-btn,
+.tt07-comment-form button,
+.tt07-reply-form button {
+  height: 22px;
+  padding: 0 7px;
+  border: 1px solid #8e8f8f;
+  border-radius: 3px;
+  background: linear-gradient(#ffffff, #e9e9e9 50%, #d8d8d8);
+  color: #000;
+  font: 13px Arial, Helvetica, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+/* Crisp, vertically centred controls. */
+.tt07-search button,
+.tt07-btn,
+.tt07-subscribe,
+.tt07-comment-form button,
+.tt07-reply-form button,
+.tt07-tab,
+.tt07-tab06,
+.tt07-actions a[data-tt-watch-action] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  vertical-align: middle !important;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+.tt07-toplinks { text-align: right; font-size: 12px; color: #000; }
+.tt07-toplinks a { padding: 0 2px; }
+
+/* -------------------------------------------------------------- 2005 */
+.tt07-mh05-pill {
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: #d3e3f5;
+  font-size: 12px;
+}
+.tt07-mh05-pill a { padding: 0 3px; }
+.tt07-mh05-links { margin: 4px 6px 0; text-align: right; font-size: 12px; }
+.tt07-mh05-hero { display: flex; flex-direction: column; align-items: center; gap: 12px; margin: 14px 0 24px; }
+.tt07-mh05-tagline { margin-top: -4px; font-size: 12px; }
+.tt07-search-05 { flex-direction: column; gap: 6px; }
+.tt07-mh05-hero .tt07-search-05 input { width: 364px; height: 30px; border: 2px solid #000; border-radius: 2px; }
+.tt07-upload-big { font-size: 16px; font-weight: bold; }
+.tt07-mh05-compact { display: flex; align-items: center; gap: 24px; width: 875px; margin: 8px auto 14px; }
+.tt07-mh05-compact .tt07-search-05 { flex-direction: row; }
+.tt07-mh05-compact .tt07-search-05 input { width: 300px; }
+.tt07-cloud { max-width: 640px; margin: 0 auto 20px; text-align: center; line-height: 20px; }
+.tt07-cloud a { font-size: 12px; }
+.tt07-cloud .tt07-cloud-1 { font-size: 17px; }
+.tt07-cloud .tt07-cloud-3 { font-size: 15px; }
+.tt07-cloud-more { display: inline-block; margin-top: 6px; font-size: 14px; }
+.tt07-box05 { max-width: 1010px; margin: 0 auto 30px; padding: 0 5px 5px; border-radius: 6px; background: #c8c8c8; }
+.tt07-box05-head { display: flex; justify-content: space-between; padding: 6px 6px 5px; font-size: 14px; color: #333; }
+.tt07-box05-head a { font-weight: bold; }
+.tt07-box05-row {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 4px 14px;
+  border-top: 1px dashed #999;
+  border-bottom: 1px dashed #999;
+  background: linear-gradient(#eeeeee, #dddddd);
+}
+.tt07-box05-item { width: 180px; text-align: center; font-size: 11px; }
+.tt07-box05-item .tt07-link-b { display: block; margin-top: 4px; }
+
+/* -------------------------------------------------------------- 2006 */
+.tt07-mh06-top { display: flex; justify-content: space-between; align-items: flex-start; }
+.tt07-mh06-right { display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
+.tt07-mh06-right .tt07-toplinks a { font-weight: normal; }
+.tt07-search-06 input { width: 288px; }
+.tt07-search-scope { height: 20px; font: 13px Arial, Helvetica, sans-serif; }
+.tt07-tabs06 { display: flex; gap: 6px; margin-top: 4px; }
+.tt07-tab06 {
+  flex: 1 1 0;
+  height: 24px;
+  border-radius: 5px 5px 0 0;
+  background: #c3d6f3;
+  font-size: 14px;
+  font-weight: bold;
+}
+.tt07-tab06-active { background: #dddddd; }
+.tt07-subnav06 {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 6px 0;
+  border-radius: 0 0 4px 4px;
+  background: #dddddd;
+  font-size: 12px;
+}
+.tt07-subnav06 span { color: #333; }
+
+/* -------------------------------------------------------------- 2007 */
+.tt07-mh07-top { display: flex; justify-content: space-between; align-items: flex-start; height: 58px; }
+.tt07-mh07-right { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+.tt07-search-07w input { width: 258px; }
+.tt07-tabs { display: flex; align-items: flex-end; gap: 6px; height: 28px; padding-left: 165px; }
+.tt07-tab {
+  width: 118px;
+  height: 28px;
+  border: 1px solid #a5bfe6;
+  border-bottom: 0;
+  border-radius: 4px 4px 0 0;
+  background: linear-gradient(#e2ebf9, #c5d6f2 55%, #b4c9ec);
+  color: #1c57b8 !important;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.tt07-tab-active { background: linear-gradient(#ffffff, #eeeeee 55%, #dddddd); border-color: #cccccc; color: #333 !important; }
+.tt07-upload {
+  margin-left: auto;
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  font-weight: bold;
+}
+.tt07-upload-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, #c9c9c9, #8a8a8a);
+  color: #fff;
+  font-size: 11px;
+  transform: rotate(-45deg);
+}
+.tt07-greybar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 36px;
+  border-radius: 8px 8px 0 0;
+  background: linear-gradient(#d9d9d9, #eeeeee);
+}
+.tt07-mh07-watch .tt07-greybar { height: 20px; background: linear-gradient(#cfcfcf, #ffffff); }
+.tt07-search-07 input { width: 258px; }
+
+/* -------------------------------------------------------------- home */
+.tt07-body { margin-top: 18px; }
+.tt07-home { width: 875px; border-collapse: collapse; }
+.tt07-home-left { width: 555px; vertical-align: top; padding-right: 20px; }
+.tt07-home-right { width: 300px; vertical-align: top; }
+.tt07-thumb { display: inline-block; line-height: 0; }
+.tt07-thumb img { object-fit: cover; background: #ddd; }
+.tt07-thumb-120 img { width: 120px; height: 90px; }
+.tt07-thumb-130 img { width: 130px; height: 97px; }
+.tt07-thumb-90 img { width: 90px; height: 70px; }
+.tt07-thumb-rel img { width: 90px; height: 70px; }
+.tt07-thumb-chan img { width: 78px; height: 58px; }
+.tt07-thumb-frame { padding: 2px; border: 1px solid #999; background: #fff; }
+
+.tt07-promo { display: flex; gap: 14px; margin-bottom: 18px; }
+.tt07-promo-item { width: 126px; text-align: center; font-size: 11px; }
+.tt07-promo-item .tt07-link-b { display: block; margin-top: 3px; font-size: 12px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.tt07-fv-head { display: flex; justify-content: space-between; align-items: flex-end; margin: 0 0 4px 20px; }
+.tt07-fv-box { margin-left: 20px; border-top: 1px solid #ccc; }
+.tt07-fv-tabs { display: flex; justify-content: flex-end; gap: 14px; padding: 6px 10px; background: #eeeeee; font-size: 12px; }
+.tt07-fv { display: flex; gap: 8px; padding: 10px 0; border-bottom: 1px dashed #999; }
+.tt07-fv .tt07-thumb-120 { padding: 2px; border: 1px solid #999; align-self: flex-start; }
+.tt07-fv-main { flex: 1 1 auto; min-width: 0; }
+.tt07-fv-title { display: block; font-size: 16px; font-weight: bold; }
+.tt07-fv-desc { margin-top: 2px; }
+.tt07-fv-time { margin-top: 3px; font-size: 11px; }
+.tt07-fv-side { width: 150px; flex: 0 0 150px; font-size: 11px; color: #333; }
+.tt07-stars { display: inline-flex; gap: 1px; margin-top: 2px; }
+.tt07-stars img { width: 13px; height: 13px; }
+
+.tt07-strip-head { color: #666; font-size: 14px; font-weight: bold; margin-bottom: 4px; }
+.tt07-strip { display: flex; gap: 40px; margin-bottom: 16px; font-size: 11px; }
+.tt07-mini { width: 92px; }
+.tt07-mini .tt07-link-b { display: block; font-size: 11px; }
+.tt07-greybox { border-radius: 6px; background: #eeeeee; overflow: hidden; }
+.tt07-greybox-head { display: flex; justify-content: space-between; padding: 5px 7px; background: #cccccc; font-size: 14px; }
+.tt07-greybox-head a { font-size: 12px; font-weight: bold; }
+.tt07-fv06 { display: flex; gap: 10px; margin: 0 7px; padding: 10px 0; border-bottom: 1px dashed #999; }
+.tt07-fv06:last-child { border-bottom: 0; }
+.tt07-fv06-main { line-height: 15px; }
+.tt07-fv06-desc { margin: 2px 0; }
+
+.tt07-sidebox { margin-bottom: 16px; border: 1px solid #cccccc; border-radius: 6px; overflow: hidden; }
+.tt07-sidebox-head { padding: 5px 7px; background: linear-gradient(#cccccc, #dddddd); font-size: 14px; font-weight: bold; }
+.tt07-sidebox-body { padding: 8px 9px; }
+.tt07-login { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 14px 9px; }
+.tt07-login-links { font-size: 11px; }
+.tt07-pitch div { display: flex; gap: 6px; margin-bottom: 8px; }
+.tt07-pitch a { flex: 0 0 52px; font-size: 14px; font-weight: bold; }
+.tt07-chan { display: flex; gap: 8px; margin-bottom: 6px; font-size: 11px; }
+.tt07-plainbox { margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px dashed #999; }
+.tt07-cats { display: grid; grid-template-columns: 1fr 1fr; gap: 1px 10px; padding-left: 26px; }
+.tt07-side-item { padding: 3px 0; }
+.tt07-side-item a { display: block; }
+.tt07-side-item span { color: #666; font-size: 11px; }
+
+/* -------------------------------------------------------------- watch */
+.tt07-title { margin: 0 0 10px; font-size: 18px; font-weight: bold; color: #000; }
+.tt07-watch { width: 875px; border-collapse: collapse; }
+.tt07-watch td { vertical-align: top; }
+.tt07-watch-left { padding-right: 15px; }
+.tt07-watch-mid { width: 300px; }
+.tt07-y2005 .tt07-watch,
+.tt07-y2005 .tt07-title { width: 875px; margin-left: auto; margin-right: auto; }
+.tt07-y2005 .tt07-watch-mid { width: 435px; }
+
+/* Exact archived player frame plus the real 34px control tray below it. */
+.tt07-player { background: #000; box-sizing: border-box; overflow: hidden; }
+.tt07-player #movie_player,
+.tt07-player .html5-video-player {
+  width: 100% !important;
+  height: 100% !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+}
+html[data-tt-year="2005"] .tt07-player,
+html[data-tt-year="2006"] .tt07-player,
+html[data-tt-year="2007"] .tt07-player,
+html[data-tt-year="2007"] .tt07-player #movie_player,
+html[data-tt-year="2007"] .tt07-player .html5-video-player,
+html[data-tt-year="2007"] .tt07-player .html5-video-container {
+  background: #000000 !important;
+  overflow: hidden !important;
+  isolation: isolate !important;
+}
+html[data-tt-year="2007"] [data-tt-slot~="player"],
+html[data-tt-year="2007"] [data-tt-slot~="primaryMedia"],
+html[data-tt-year="2007"] #playerDiv {
+  background: #000000 !important;
+  background-image: none !important;
+}
+
+.tt07-ratebox { margin-top: 10px; border: 1px solid #cccccc; background: #f6f6f6; }
+.tt07-ratebox-top { display: flex; gap: 14px; padding: 6px 10px; border-bottom: 1px solid #cccccc; }
+.tt07-rate { width: 110px; flex: 0 0 110px; text-align: center; font-size: 11px; }
+.tt07-rate .tt07-stars img { width: 17px; height: 17px; }
+.tt07-rate-count { font-size: 11px; }
+.tt07-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 14px; align-content: center; font-size: 12px; }
+.tt07-actions a { justify-content: flex-start !important; gap: 4px; }
+.tt07-actions a[hidden] { display: none !important; }
+.tt07-ico { font-style: normal; color: #666; width: 16px; text-align: center; }
+.tt07-ratebox-stats { display: flex; justify-content: center; gap: 14px; padding: 5px; font-size: 12px; }
+.tt07-ratebox-stats i { color: #ccc; font-style: normal; }
+
+.tt07-comments-box { margin-top: 20px; }
+.tt07-comments-head { display: flex; justify-content: space-between; align-items: baseline; margin: 14px 0 6px; font-size: 14px; }
+.tt07-post-link { font-size: 12px; font-weight: bold; }
+.tt07-comment-form { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; margin-bottom: 10px; }
+.tt07-comment-form textarea { width: 100%; box-sizing: border-box; border: 1px solid #999; font: 12px Arial, Helvetica, sans-serif; padding: 3px; }
+.tt07-comment { margin-bottom: 10px; }
+.tt07-comment-head { padding: 3px 4px; background: #eeeeee; }
+.tt07-comment-head .tt07-user { font-weight: bold; }
+.tt07-comment-date { color: #333; font-size: 11px; }
+.tt07-comment-text { padding: 5px 4px 0; white-space: pre-wrap; }
+.tt07-comment-foot { text-align: right; padding-right: 8px; font-size: 11px; }
+.tt07-replies { margin: 4px 0 0 16px; }
+.tt07-reply { padding: 3px 0; font-size: 11px; }
+.tt07-reply-form { display: flex; gap: 4px; margin-top: 4px; }
+.tt07-reply-form input { flex: 1; border: 1px solid #999; font: 11px Arial, Helvetica, sans-serif; padding: 2px; }
+.tt07-local-comment, .tt-local-comment { background: #ffffee; }
+
+.tt07-infobox { padding: 6px; border: 1px solid #cccccc; font-size: 12px; }
+.tt07-infobox-head { display: flex; justify-content: space-between; margin-bottom: 6px; }
+.tt07-sub { text-align: center; font-size: 11px; }
+.tt07-subscribe {
+  height: 16px;
+  padding: 0 8px;
+  border: 1px solid #e07a00;
+  border-radius: 3px;
+  background: linear-gradient(#ffb340, #ff8c00);
+  color: #ffffff;
+  font: bold 10px Arial, Helvetica, sans-serif;
+  cursor: pointer;
+}
+.tt07-desc-preview { margin: 6px 0; white-space: pre-wrap; }
+.tt07-desc-body { margin: 6px 0; white-space: pre-wrap; border-top: 1px dashed #ccc; padding-top: 6px; }
+.tt07-tags { margin: 6px 0; }
+.tt07-tags a { font-size: 11px; margin-right: 6px; }
+.tt07-field { display: flex; align-items: center; gap: 4px; margin-top: 3px; }
+.tt07-field .tt07-label { width: 38px; color: #333; }
+.tt07-field input { flex: 1; min-width: 0; height: 16px; border: 1px solid #999; font: 10px Arial, Helvetica, sans-serif; padding: 0 2px; }
+.tt07-reltabs { display: flex; align-items: flex-end; gap: 0; margin-top: 12px; border-bottom: 1px solid #cccccc; }
+.tt07-reltab { padding: 4px 8px; font-size: 13px; font-weight: bold; border-left: 1px solid #ccc; }
+.tt07-reltab:nth-child(2) { border-left: 0; }
+.tt07-reltab-active { border: 0; border-radius: 4px 4px 0 0; background: #dddddd; color: #333; padding: 4px 14px; }
+.tt07-relbox { border: 1px solid #cccccc; border-top: 0; background: #eeeeee; }
+.tt07-relbox-head { display: flex; justify-content: space-between; padding: 6px 8px; font-size: 11px; }
+.tt07-rel-list { max-height: 420px; overflow-y: auto; margin: 0 6px 6px; background: #ffffff; }
+.tt07-rel { display: flex; gap: 8px; padding: 5px; font-size: 11px; line-height: 14px; }
+.tt07-rel .tt07-link-b { font-size: 12px; }
+.tt07-rel-now { background: #ffffcc; }
+.tt07-now { font-size: 12px; font-weight: bold; color: #000; }
+
+.tt07-rail { width: 95px; padding-left: 15px; }
+.tt07-rail-head { color: #999; font-size: 12px; font-weight: bold; margin-bottom: 4px; }
+.tt07-rail-item { margin-bottom: 12px; font-size: 11px; line-height: 13px; }
+.tt07-rail-item .tt07-link-b { display: block; margin-top: 2px; }
+
+/* -------------------------------------------------------------- footer */
+.tt07-footer { margin: 26px 0 30px; padding-top: 10px; border-top: 1px solid #cccccc; text-align: center; font-size: 11px; }
+.tt07-footer-search { margin-bottom: 8px; }
+.tt07-footer-links a { padding: 0 3px; }
+.tt07-copyright { margin-top: 6px; color: #666; }
+.tt07-y2005 .tt07-footer { border-top: 0; }
+
+/* 2005/2006 logos are uncropped baked GIFs: scale whole, never crop.
+ * Kept last so no later rule re-crops them. */
+html[data-tt-year="2005"] .tt07-logo img,
+html[data-tt-year="2006"] .tt07-logo img { object-fit: contain !important; }
+html[data-tt-year="2006"] .tt07-logo img { object-fit: contain !important; }

@@ -1,0 +1,1957 @@
+{
+  "generatedAt": "2026-11-29T04:24:18.640Z",
+  "year": 2011,
+  "source": "Wayback Machine id_ raw captures with neighbor-year CDX fallback",
+  "mode": "live-cdx+id_",
+  "pages": [
+    {
+      "id": "home",
+      "original": "http://www.youtube.com/",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/www.youtube.com/",
+      "timestamp": "20110101023332",
+      "fetchMode": "live-id_",
+      "sha256": "f42c95e0a279f07426ddaabd378bc67e273b3b7e8221d933de856a52a1118c12",
+      "bytes": 84873,
+      "neighborYearFallback": false,
+      "file": "templates/youtube_2011_raw.html"
+    },
+    {
+      "id": "watch",
+      "original": "http://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "archiveUrl": "https://web.archive.org/web/20110108002541id_/http://www.youtube.com//watch?v=jNQXAC9IVRw",
+      "timestamp": "20110108002541",
+      "fetchMode": "live-id_",
+      "sha256": "c85fa39061add2f60e2930c2fdb873646aa21952624dd21b5077cac103d24c45",
+      "bytes": 132180,
+      "neighborYearFallback": false,
+      "file": "templates/watch_2011_raw.html"
+    }
+  ],
+  "assets": [
+    {
+      "original": "http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/cssbin/www-core-vfl3S2MwX.css",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/www-core-vfl3S2MwX.css",
+      "sha256": "4db0acd87f59a3e9fd58e0bae31049117b3fcd6657777abce545aa309746e7ad",
+      "bytes": 217423,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "4db0acd87f59": 1
+      }
+    },
+    {
+      "original": "http://i2.ytimg.com/vi/-U5jCWrPnrs/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i2.ytimg.com/vi/-U5jCWrPnrs/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default.jpg",
+      "sha256": "f55d2f7579490557681410c1cb02a3aa7255195adfccaab5ed8299b80863c117",
+      "bytes": 2499,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "f55d2f757949": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/pixel-vfl3z5WfW.gif",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/pixel-vfl3z5WfW.gif",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/pixel-vfl3z5WfW.gif",
+      "sha256": "548f2d6f4d0d820c6c5ffbeffcbd7f0e73193e2932eefe542accc84762deec87",
+      "bytes": 43,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "548f2d6f4d0d": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/favicon-vflZlzSbU.ico",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/favicon-vflZlzSbU.ico",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/favicon-vflZlzSbU.ico",
+      "sha256": "0857e7fe8d8410364a22657ef36fb5f34cee24edae353c406d735e7c73d4c463",
+      "bytes": 1150,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "0857e7fe8d84": 1
+      }
+    },
+    {
+      "original": "http://i2.ytimg.com/vi/IEAR76DcLuM/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i2.ytimg.com/vi/IEAR76DcLuM/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_2.jpg",
+      "sha256": "9e0dcd15571109cb926140bbbdb94d354b176d0d02620dbf755123385510b0c5",
+      "bytes": 3075,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "9e0dcd155711": 1
+      }
+    },
+    {
+      "original": "http://i4.ytimg.com/vi/g9gFPJAPEIE/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i4.ytimg.com/vi/g9gFPJAPEIE/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_3.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i2.ytimg.com/vi/eP2dvmEUvJ8/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i2.ytimg.com/vi/eP2dvmEUvJ8/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_4.jpg",
+      "sha256": "10f080b0b9936caa1538628df0819f29fc084a670a9bc236bba0357a30ed7978",
+      "bytes": 4818,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "10f080b0b993": 1
+      }
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/lwLz1lBleG8/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i1.ytimg.com/vi/lwLz1lBleG8/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_5.jpg",
+      "sha256": "b3fbe56e36703d2cba4c317bc4975dd260327bb36ba68b122ee4440495e03b4a",
+      "bytes": 3160,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b3fbe56e3670": 1
+      }
+    },
+    {
+      "original": "http://i3.ytimg.com/vi/F2DSqKnZPvw/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i3.ytimg.com/vi/F2DSqKnZPvw/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_6.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i3.ytimg.com/vi/J0N3OD2B9a4/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i3.ytimg.com/vi/J0N3OD2B9a4/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_7.jpg",
+      "sha256": "4604dd921a4f491768be1524c605f30bbc7cf559bb7958729f14e92a3652d040",
+      "bytes": 3611,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "4604dd921a4f": 1
+      }
+    },
+    {
+      "original": "http://i3.ytimg.com/vi/VekUJcbIhJg/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i3.ytimg.com/vi/VekUJcbIhJg/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_8.jpg",
+      "sha256": "3db00599bbe6d3417afb1f0ca8e258b5c8be0e4b0415fbe42a0015223dcd942e",
+      "bytes": 3324,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "3db00599bbe6": 1
+      }
+    },
+    {
+      "original": "http://i4.ytimg.com/vi/sj5s7W03xwE/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i4.ytimg.com/vi/sj5s7W03xwE/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_9.jpg",
+      "sha256": "9390e251e60c677ed18670a536754034bc5ab3dcd2729a4abc528498c22514c5",
+      "bytes": 3399,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "9390e251e60c": 1
+      }
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/8zwP9ErgIWs/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i1.ytimg.com/vi/8zwP9ErgIWs/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_10.jpg",
+      "sha256": "e7c886dc1729431276c90b2d36b60a2de62541ee30d68c31d308b81f2645fb73",
+      "bytes": 4849,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "e7c886dc1729": 1
+      }
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/ltM5jHIJFw4/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i1.ytimg.com/vi/ltM5jHIJFw4/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_11.jpg",
+      "sha256": "b82526a54803da1a086f2d87c0dda566a5b51cf54d1756caf43e896c2f7abf01",
+      "bytes": 2925,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b82526a54803": 1
+      }
+    },
+    {
+      "original": "http://i3.ytimg.com/vi/jqMixeRhGfg/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i3.ytimg.com/vi/jqMixeRhGfg/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_12.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i4.ytimg.com/vi/cL_qGMfbtAk/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i4.ytimg.com/vi/cL_qGMfbtAk/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_13.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i2.ytimg.com/vi/YTeN0B6cICU/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i2.ytimg.com/vi/YTeN0B6cICU/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_14.jpg",
+      "sha256": "164e6d850e4acf751ae90584e719df6270baa1f7a04b6fd34a1d1a5c04d73197",
+      "bytes": 2450,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "164e6d850e4a": 1
+      }
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/pgBVrpI-4Ww/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i1.ytimg.com/vi/pgBVrpI-4Ww/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_15.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/DKWdSCt4jGE/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i1.ytimg.com/vi/DKWdSCt4jGE/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_16.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/HwCScDMw53U/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i1.ytimg.com/vi/HwCScDMw53U/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_17.jpg",
+      "sha256": "175e3e7cc0b609cbe3f8f941095327d2f4ce088263c442e03cf99ec31cc3138c",
+      "bytes": 2547,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "175e3e7cc0b6": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/cssbin/www-core-vfl2KX0IE.css",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/cssbin/www-core-vfl2KX0IE.css",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/www-core-vfl2KX0IE.css",
+      "sha256": "fceda14f4945a56344b6562bf354970ee58fa33edc579bda0564cce5400ca785",
+      "bytes": 220604,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "fceda14f4945": 1
+      }
+    },
+    {
+      "original": "http://i3.ytimg.com/vi/nssfmTo7SZg/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i3.ytimg.com/vi/nssfmTo7SZg/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_18.jpg",
+      "sha256": "62d7412a447f3478e11200b168af8eceaefbd98b5ccf4e46b684c5d6417c97cc",
+      "bytes": 1460,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "62d7412a447f": 1
+      }
+    },
+    {
+      "original": "http://i4.ytimg.com/vi/3H8bnKdf654/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i4.ytimg.com/vi/3H8bnKdf654/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_19.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/LLA7JMPE_xU/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i1.ytimg.com/vi/LLA7JMPE_xU/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_20.jpg",
+      "sha256": "36e5453578c402ce93f140090cd7bb8833328c30cb01166a1487164f214e1ac0",
+      "bytes": 4818,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "36e5453578c4": 1
+      }
+    },
+    {
+      "original": "http://i4.ytimg.com/vi/7hsVjjUJb7A/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i4.ytimg.com/vi/7hsVjjUJb7A/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_21.jpg",
+      "sha256": "39a8f0113afd07a806d73fc02a1976df00b28f5ffd9602b5fec47a44f02e3a0e",
+      "bytes": 3501,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "39a8f0113afd": 1
+      }
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/p7PqUdTOqSM/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i1.ytimg.com/vi/p7PqUdTOqSM/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_22.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i2.ytimg.com/vi/uImk2RgCq_U/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i2.ytimg.com/vi/uImk2RgCq_U/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_23.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i2.ytimg.com/vi/Y7dpJ0oseIA/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i2.ytimg.com/vi/Y7dpJ0oseIA/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_24.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i3.ytimg.com/vi/BzHCDknFbDU/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i3.ytimg.com/vi/BzHCDknFbDU/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_25.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i4.ytimg.com/vi/Cj6er6dwjDI/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i4.ytimg.com/vi/Cj6er6dwjDI/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_26.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i2.ytimg.com/vi/uelHwf8o7_U/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i2.ytimg.com/vi/uelHwf8o7_U/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_27.jpg",
+      "sha256": "13ad017941424daebc96c949afcbed79fa68b8a9b87d08fee74dcd6f32b8fcc6",
+      "bytes": 3515,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "13ad01794142": 1
+      }
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/l2lnMbnBzuM/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i1.ytimg.com/vi/l2lnMbnBzuM/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_28.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i2.ytimg.com/vi/embdtwW-sSE/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i2.ytimg.com/vi/embdtwW-sSE/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_29.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i3.ytimg.com/vi/J1aXCN6Dl6g/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i3.ytimg.com/vi/J1aXCN6Dl6g/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_30.jpg",
+      "sha256": "e89340a41993584808f1e1b3ba5b6ab3d77e27c0adaba7b9fc2ae18400611085",
+      "bytes": 1985,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "e89340a41993": 1
+      }
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/dMH0bHeiRNg/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i1.ytimg.com/vi/dMH0bHeiRNg/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_31.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i2.ytimg.com/vi/MrVlLja-Mik/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i2.ytimg.com/vi/MrVlLja-Mik/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_32.jpg",
+      "sha256": "731c35acf8df663d8413c189ac1565c1bd30be92cf5a5648072360c2883a6fd7",
+      "bytes": 3697,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "731c35acf8df": 1
+      }
+    },
+    {
+      "original": "http://i2.ytimg.com/vi/miBIEIehxDE/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i2.ytimg.com/vi/miBIEIehxDE/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_33.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/DAYrBLjLd88/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i1.ytimg.com/vi/DAYrBLjLd88/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_34.jpg",
+      "sha256": "a52b382164a49ba43b5a109cef6a183c1e281f57e19bd76f16f210d58f5c8cd1",
+      "bytes": 2576,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "a52b382164a4": 1
+      }
+    },
+    {
+      "original": "http://i2.ytimg.com/vi/QCVxQ_3Ejkg/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i2.ytimg.com/vi/QCVxQ_3Ejkg/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_35.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i3.ytimg.com/vi/jph-b_wPQfY/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i3.ytimg.com/vi/jph-b_wPQfY/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_36.jpg",
+      "sha256": "6c636b4bd0b7e02b35d28eef63345867297a3b18f005307b271a704fc9944577",
+      "bytes": 2027,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "6c636b4bd0b7": 1
+      }
+    },
+    {
+      "original": "http://i3.ytimg.com/vi/feGZ4l5fk4Q/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i3.ytimg.com/vi/feGZ4l5fk4Q/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_37.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/LLyldQ9u0o4/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i1.ytimg.com/vi/LLyldQ9u0o4/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_38.jpg",
+      "sha256": "0e707d6186b978970926cf531df847f5ed1994fe06b92b254ff7df12a0f69451",
+      "bytes": 1588,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "0e707d6186b9": 1
+      }
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/PazFKj_aIpA/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i1.ytimg.com/vi/PazFKj_aIpA/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_39.jpg",
+      "sha256": "b6ef7f01284b75d68b62a4ea21458369b47363edccdca50eef0651805c4f9936",
+      "bytes": 292,
+      "sourcePage": "home+watch",
+      "status": "fallback-no-archive",
+      "provenance": "neutral-period-still",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b6ef7f01284b": 1
+      },
+      "note": "No valid id_/im_ snapshot; neutral period still keeps the era page image-complete."
+    },
+    {
+      "original": "http://www.youtube.com/img/transcript_icon.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://www.youtube.com/img/transcript_icon.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/transcript_icon.png",
+      "sha256": "b76133127f701b08d8af37eeac935f940bcd513cb7d393b41c888fe792b8f423",
+      "bytes": 307,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b76133127f70": 1
+      }
+    },
+    {
+      "original": "http://i2.ytimg.com/vi/i7-p15xbXB4/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://i2.ytimg.com/vi/i7-p15xbXB4/default.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/default_40.jpg",
+      "sha256": "463c6cf483071490354f5766293a3ffb89741d2d71e1b9c9675ef1203ecbaf30",
+      "bytes": 3613,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "463c6cf48307": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/video_bar_arrows-vflqJ79zG.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/video_bar_arrows-vflqJ79zG.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/video_bar_arrows-vflqJ79zG.png",
+      "sha256": "b2b4fa8e4996f28bfaee563d75903cbdb9e803a6b7ef2e3704d74d58a6abd8cc",
+      "bytes": 553,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b2b4fa8e4996": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/cart_icons-vfl185eds.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/cart_icons-vfl185eds.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/cart_icons-vfl185eds.png",
+      "sha256": "c4f6e5cc3d55f507afd2d95688c2c469d1dbec88194067f22095b81621708228",
+      "bytes": 985,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "c4f6e5cc3d55": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/master-vflYrvczw.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/master-vflYrvczw.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/master-vflYrvczw.png",
+      "sha256": "4b1b4d71cbfc98d58baad87e395b2551c20857ea297d26f932f2ac06e8f1baec",
+      "bytes": 32061,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "4b1b4d71cbfc": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/masthead_arrow-vflpnELXd.gif",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/masthead_arrow-vflpnELXd.gif",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/masthead_arrow-vflpnELXd.gif",
+      "sha256": "1f83ba9d7b0855a76dbb04db3a2818f3cbcdd64402ff88ac6342eb21975e089e",
+      "bytes": 218,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "1f83ba9d7b08": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/comment-vote-up-vflabMCew.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/comment-vote-up-vflabMCew.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/comment-vote-up-vflabMCew.png",
+      "sha256": "7abe0fbc37f53f4d97639da237a1b44129a1a318596010bdf70bfeb4565d9965",
+      "bytes": 214,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "7abe0fbc37f5": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/video_cluster_border-vflZPPosM.gif",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/video_cluster_border-vflZPPosM.gif",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/video_cluster_border-vflZPPosM.gif",
+      "sha256": "b0462839f7a6667a0bc624c38233979ff327383a97df6fccb25d0dca1b1af8f3",
+      "bytes": 328,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b0462839f7a6": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/comment-vote-down-vfl9B-kNd.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/comment-vote-down-vfl9B-kNd.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/comment-vote-down-vfl9B-kNd.png",
+      "sha256": "bd3b000d1c24d39e29b52a5f442285d290720ab1faf0f816bf300533295365a9",
+      "bytes": 206,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "bd3b000d1c24": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/comment-share-vflrkVrZm.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/comment-share-vflrkVrZm.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/comment-share-vflrkVrZm.png",
+      "sha256": "f2014a7c31c2d4a15e4d8cad9f0eea2415806a7ac43f81347f1de032e3900218",
+      "bytes": 131,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "f2014a7c31c2": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/sharing_icons-vflOXzRbn.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/sharing_icons-vflOXzRbn.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/sharing_icons-vflOXzRbn.png",
+      "sha256": "7d328ae9959ed40cbfaeb6dce5815ef124e2b268fb5379e9e5d809125fbac4b0",
+      "bytes": 27216,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "7d328ae9959e": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/subscription_arrow-vflVeeo9t.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/subscription_arrow-vflVeeo9t.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/subscription_arrow-vflVeeo9t.png",
+      "sha256": "e2efd099fd84e24402cf3687501c24587ccaae6220d34c15acafa42a04c262cd",
+      "bytes": 137,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "e2efd099fd84": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/comment-vote-down-disabled-vflbxiFy5.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/comment-vote-down-disabled-vflbxiFy5.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/comment-vote-down-disabled-vflbxiFy5.png",
+      "sha256": "c4a3432922a485219e81f08dff0ff79e2e2d5b85f8c71eb48a97696c8f3aa1ea",
+      "bytes": 191,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "c4a3432922a4": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/comment-vote-up-disabled-vflHw7TDv.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/comment-vote-up-disabled-vflHw7TDv.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/comment-vote-up-disabled-vflHw7TDv.png",
+      "sha256": "27dc207949ae60df20abf8637b0e32f828fccaf6deda714b5f984c7886543b53",
+      "bytes": 196,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "27dc207949ae": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/activity_indicator-vfl6QjGyi.gif",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/activity_indicator-vfl6QjGyi.gif",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/activity_indicator-vfl6QjGyi.gif",
+      "sha256": "e67ebaadef815e43c21cdea9f53c1b251b607b4bc8e49e22613f7ce8e8a21c00",
+      "bytes": 1780,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "e67ebaadef81": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/loader-vflff1Mjj.gif",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/loader-vflff1Mjj.gif",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/loader-vflff1Mjj.gif",
+      "sha256": "ac5dd6615f1c4bbb3125c7227bca09b47cd969546247bafbac3d98a4483958cc",
+      "bytes": 433,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "ac5dd6615f1c": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/comment-reply-vfljcuEGA.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/comment-reply-vfljcuEGA.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/comment-reply-vfljcuEGA.png",
+      "sha256": "10941109082bff4eb4c2d52976287604a00b385867dd7a1fc3fc272fb050930d",
+      "bytes": 155,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "10941109082b": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/LoadingGraphic-vflWwzqsa.gif",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/LoadingGraphic-vflWwzqsa.gif",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/LoadingGraphic-vflWwzqsa.gif",
+      "sha256": "664df30a38db71b4359525d805e7f818d47ea7f09f32b561c4ae291d987c76ec",
+      "bytes": 621,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "664df30a38db": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/search_tip_lightbulb-vflUfu55a.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/search_tip_lightbulb-vflUfu55a.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/search_tip_lightbulb-vflUfu55a.png",
+      "sha256": "1b9bbcec56886e3d56057dada0210c75e94c18137df9c1a122a4680efa2f3a05",
+      "bytes": 256,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "1b9bbcec5688": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/link_icon_21x21-vflE8C8tj.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/link_icon_21x21-vflE8C8tj.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/link_icon_21x21-vflE8C8tj.png",
+      "sha256": "7ade7a4825e97751647e5fd1a2427091fa72af20618460227dd6705977664a83",
+      "bytes": 310,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "7ade7a4825e9": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/small_play_icon-vflc_59C4.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/small_play_icon-vflc_59C4.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/small_play_icon-vflc_59C4.png",
+      "sha256": "c48e5d9eabd37a30b8e25c901b7b2ae2e520d1fff3d15c9569d81e4526a73638",
+      "bytes": 47012,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "c48e5d9eabd3": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/forums_master-vflvef4Pq.gif",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/forums_master-vflvef4Pq.gif",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/forums_master-vflvef4Pq.gif",
+      "sha256": "b769ac8340dacf8daf87a29571adb9efed018f24b17d87301b67d8fed78292e4",
+      "bytes": 33769,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b769ac8340da": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/check-grn-circle-vflbAZWvU.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/check-grn-circle-vflbAZWvU.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/check-grn-circle-vflbAZWvU.png",
+      "sha256": "67ef3de06d6cf53a260a77007e89a5872044e1cbaf21eb0a879d67802b93612c",
+      "bytes": 695,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "67ef3de06d6c": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/iyt-vflYFZZ68.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/iyt-vflYFZZ68.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/iyt-vflYFZZ68.png",
+      "sha256": "c6dd332c2f4279d8fe7cf6e946aa86f1946906f99fa7a34e1139324b36712e17",
+      "bytes": 3449,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "c6dd332c2f42": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/flags/flags-vfl29zvlY.gif",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/flags/flags-vfl29zvlY.gif",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/flags-vfl29zvlY.gif",
+      "sha256": "c9379e1c9e458800957979004bff2088472c70e743009352c45c55559b542ddf",
+      "bytes": 16625,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "c9379e1c9e45": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/icn_loading_animated-vflff1Mjj.gif",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/icn_loading_animated-vflff1Mjj.gif",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/icn_loading_animated-vflff1Mjj.gif",
+      "sha256": "ac5dd6615f1c4bbb3125c7227bca09b47cd969546247bafbac3d98a4483958cc",
+      "bytes": 433,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "ac5dd6615f1c": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/icons/lego-append-actions-vfltpl3wu.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/icons/lego-append-actions-vfltpl3wu.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/lego-append-actions-vfltpl3wu.png",
+      "sha256": "2252e3818db19a6c0194c61532ec95cbb4640d9b511a5dfebc91183d102a2513",
+      "bytes": 709,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "2252e3818db1": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/autoshare-vflhXH0Mt.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/autoshare-vflhXH0Mt.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/autoshare-vflhXH0Mt.png",
+      "sha256": "0ab89e245049c9dbb7dcc8ff8c3d507dc952e2050e68a781eace2ebd902a5c65",
+      "bytes": 3792,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "0ab89e245049": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/close-vflxnTNTT.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/close-vflxnTNTT.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/close-vflxnTNTT.png",
+      "sha256": "b77c51c9f0180ca93bc04d3b194b3a565a8d495cf4566339fb8a3859d7fa2d4e",
+      "bytes": 172,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b77c51c9f018": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/arrow_dropdown-vflP7KG2_.gif",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/arrow_dropdown-vflP7KG2_.gif",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/arrow_dropdown-vflP7KG2_.gif",
+      "sha256": "ef16a3f4c98d74ce6de78837c9cf82e64cf372dd6037f2efcd4fb1833aea1935",
+      "bytes": 114,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "ef16a3f4c98d": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/browsers-vflEIu6dD.jpg",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/browsers-vflEIu6dD.jpg",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/browsers-vflEIu6dD.jpg",
+      "sha256": "dc6bb81f1d31cbd504256edbc03de5a3fa0da63e8b2701f9bcb3016c20ed0f6a",
+      "bytes": 25612,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "dc6bb81f1d31": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/tiny_white_video_icon-vflkS3jA-.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/tiny_white_video_icon-vflkS3jA-.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/tiny_white_video_icon-vflkS3jA-.png",
+      "sha256": "e94a7d3908b57c08fc1d6da2956664adbbc04f1795dfc23edf77028d4e6850c5",
+      "bytes": 107,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "e94a7d3908b5": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/annotations_icon-vflyt3jqU.gif",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/annotations_icon-vflyt3jqU.gif",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/annotations_icon-vflyt3jqU.gif",
+      "sha256": "d5bcb1db1b351c537d9c82cc7af56248d2a4dbb9e4af7d0a2a37f30e37a31b35",
+      "bytes": 340,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "d5bcb1db1b35": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/cms/loader_large-vflin3vnt.gif",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/cms/loader_large-vflin3vnt.gif",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/loader_large-vflin3vnt.gif",
+      "sha256": "d1404a31b70dfd46c34366381bc5f0189421d8121f05c4ef804363057d90afe0",
+      "bytes": 5441,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "d1404a31b70d": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/themes/embed_selection-vflwL0rS2.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/themes/embed_selection-vflwL0rS2.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/embed_selection-vflwL0rS2.png",
+      "sha256": "3b2f60c65e6af08ae1eecb84bc86e14ef9e7af523de8f5957fe7d57ed739dd33",
+      "bytes": 1692,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "3b2f60c65e6a": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/playlist_row_deleter-vflazx3aI.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/playlist_row_deleter-vflazx3aI.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/playlist_row_deleter-vflazx3aI.png",
+      "sha256": "540b6f050c0ca9edb76c9a378aceea56e229ba26daa8549644779f6ae7bb57d8",
+      "bytes": 110,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "540b6f050c0c": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/annotations_editor_switch-vfl9iaQGk.gif",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/annotations_editor_switch-vfl9iaQGk.gif",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/annotations_editor_switch-vfl9iaQGk.gif",
+      "sha256": "45381552031b82f84013b0a4959e81c2c7222db32285e288d097dc4b4cce2a70",
+      "bytes": 1121,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "45381552031b": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/addto_button_help-vflv4TcqQ.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/addto_button_help-vflv4TcqQ.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/addto_button_help-vflv4TcqQ.png",
+      "sha256": "af4604f0093a88d6d57b39147c1bd7beb886fcfb1dcc47e24749b5728b6166ae",
+      "bytes": 679,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "af4604f0093a": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/annotations_editor_switch-vfl9iaQGk.gif",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/annotations_editor_switch-vfl9iaQGk.gif",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/annotations_editor_switch-vfl9iaQGk_2.gif",
+      "sha256": "45381552031b82f84013b0a4959e81c2c7222db32285e288d097dc4b4cce2a70",
+      "bytes": 1121,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "45381552031b": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/playlist_row_deleter-vflazx3aI.png",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/playlist_row_deleter-vflazx3aI.png",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/playlist_row_deleter-vflazx3aI_2.png",
+      "sha256": "540b6f050c0ca9edb76c9a378aceea56e229ba26daa8549644779f6ae7bb57d8",
+      "bytes": 110,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "540b6f050c0c": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/icn_loading_animated_black-vflG-2N8G.gif",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/icn_loading_animated_black-vflG-2N8G.gif",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/icn_loading_animated_black-vflG-2N8G.gif",
+      "sha256": "b18ce21ec16f300b7f1e5e4ac2db5d6439559462f50074cf74a0436c48a38159",
+      "bytes": 2962,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b18ce21ec16f": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/icn_loading_animated_black-vflG-2N8G.gif",
+      "archiveUrl": "https://web.archive.org/web/20110101023332id_/http://s.ytimg.com/yt/img/icn_loading_animated_black-vflG-2N8G.gif",
+      "timestamp": "20110101023332",
+      "modifier": "id_",
+      "file": "assets/2011/icn_loading_animated_black-vflG-2N8G_2.gif",
+      "sha256": "b18ce21ec16f300b7f1e5e4ac2db5d6439559462f50074cf74a0436c48a38159",
+      "bytes": 2962,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20110101023332"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b18ce21ec16f": 1
+      }
+    }
+  ],
+  "failures": [
+    {
+      "original": "http://i4.ytimg.com/vi/g9gFPJAPEIE/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i3.ytimg.com/vi/F2DSqKnZPvw/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i3.ytimg.com/vi/jqMixeRhGfg/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i4.ytimg.com/vi/cL_qGMfbtAk/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/pgBVrpI-4Ww/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/DKWdSCt4jGE/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i4.ytimg.com/vi/3H8bnKdf654/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/p7PqUdTOqSM/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i2.ytimg.com/vi/uImk2RgCq_U/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i2.ytimg.com/vi/Y7dpJ0oseIA/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i3.ytimg.com/vi/BzHCDknFbDU/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i4.ytimg.com/vi/Cj6er6dwjDI/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/l2lnMbnBzuM/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i2.ytimg.com/vi/embdtwW-sSE/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/dMH0bHeiRNg/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i2.ytimg.com/vi/miBIEIehxDE/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i2.ytimg.com/vi/QCVxQ_3Ejkg/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i3.ytimg.com/vi/feGZ4l5fk4Q/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    },
+    {
+      "original": "http://i1.ytimg.com/vi/PazFKj_aIpA/default.jpg",
+      "page": "home+watch",
+      "error": "no valid Wayback id_ capture",
+      "resolvedAs": "fallback-no-archive"
+    }
+  ],
+  "seed": {
+    "file": "content-pipe/seed_data_2011.json",
+    "featured": 10,
+    "related": 20
+  }
+}

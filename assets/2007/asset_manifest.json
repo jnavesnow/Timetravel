@@ -1,0 +1,472 @@
+{
+  "era": 2007,
+  "cdxQuery": {
+    "limit": 60,
+    "from": 2007,
+    "to": 2008,
+    "count": 60
+  },
+  "cdxTimestamps": [
+    "20070103134232",
+    "20070103134232",
+    "20070104102404",
+    "20070104102404",
+    "20070108050528",
+    "20070108050528",
+    "20070109020034",
+    "20070109020034",
+    "20070112191737",
+    "20070112191737",
+    "20070113004251",
+    "20070113184146",
+    "20070113184146",
+    "20070114042939",
+    "20070114042939",
+    "20070115185031",
+    "20070117180604",
+    "20070117180604",
+    "20070119045341",
+    "20070119045341",
+    "20070123001802",
+    "20070123001802",
+    "20070123004357",
+    "20070123004827",
+    "20070123035840",
+    "20070123035840",
+    "20070124060040",
+    "20070124060040",
+    "20070128054818",
+    "20070128054818",
+    "20070131215857",
+    "20070131215857",
+    "20070202002655",
+    "20070202002655",
+    "20070202152656",
+    "20070202152656",
+    "20070202180509",
+    "20070202180509",
+    "20070204011500",
+    "20070204011500",
+    "20070207153452",
+    "20070210111259",
+    "20070210111259",
+    "20070213121148",
+    "20070214121244",
+    "20070215121245",
+    "20070216122109",
+    "20070217121137",
+    "20070218084403",
+    "20070218084403",
+    "20070218120914",
+    "20070219122601",
+    "20070220121220",
+    "20070221121308",
+    "20070222121602",
+    "20070223121526",
+    "20070225121723",
+    "20070226121435",
+    "20070227122147",
+    "20070228122315"
+  ],
+  "snapshots": [
+    {
+      "id": "home",
+      "original": "http://www.youtube.com/",
+      "archiveUrl": "https://web.archive.org/web/20070103134232id_/www.youtube.com/",
+      "timestamp": "20070103134232"
+    },
+    {
+      "id": "watch",
+      "original": "http://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "archiveUrl": "https://web.archive.org/web/20070101182848id_/http://www.youtube.com/watch%3Fv%3DjNQXAC9IVRw",
+      "timestamp": "20070101182848"
+    },
+    {
+      "id": "watch",
+      "original": "http://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "archiveUrl": "https://web.archive.org/web/20070111052101id_/http://www.youtube.com/watch%3Fv%3DjNQXAC9IVRw",
+      "timestamp": "20070111052101"
+    },
+    {
+      "id": "home",
+      "original": "http://www.youtube.com/",
+      "archiveUrl": "https://web.archive.org/web/20070117180604id_/www.youtube.com/",
+      "timestamp": "20070117180604"
+    },
+    {
+      "id": "watch",
+      "original": "http://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "archiveUrl": "https://web.archive.org/web/20070120230246id_/http://www.youtube.com/watch%3Fv%3DjNQXAC9IVRw",
+      "timestamp": "20070120230246"
+    },
+    {
+      "id": "home",
+      "original": "http://www.youtube.com/",
+      "archiveUrl": "https://web.archive.org/web/20070202152656id_/www.youtube.com/",
+      "timestamp": "20070202152656"
+    },
+    {
+      "id": "watch",
+      "original": "http://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "archiveUrl": "https://web.archive.org/web/20070126081752id_/http://www.youtube.com/watch%3Fv%3DjNQXAC9IVRw",
+      "timestamp": "20070126081752"
+    },
+    {
+      "id": "home",
+      "original": "http://www.youtube.com/",
+      "archiveUrl": "https://web.archive.org/web/20070219122601id_/www.youtube.com/",
+      "timestamp": "20070219122601"
+    },
+    {
+      "id": "watch",
+      "original": "http://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "archiveUrl": "https://web.archive.org/web/20070302090646id_/http://www.youtube.com/watch%3Fv%3DjNQXAC9IVRw",
+      "timestamp": "20070302090646"
+    }
+  ],
+  "harvestedCssFiles": 3,
+  "assets": [
+    {
+      "id": "logo_main",
+      "kind": "logo",
+      "era": 2007,
+      "year": 2007,
+      "originalUrl": "http://www.youtube.com/img/pic_youtubelogo_123x63.gif",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.youtube.com%2Fimg%2Fpic_youtubelogo_123x63.gif&output=json&filter=statuscode:200",
+      "archiveUrl": "https://web.archive.org/web/20070101023828id_/www.youtube.com/img/pic_youtubelogo_123x63.gif",
+      "archiveTimestamp": "20070101023828",
+      "cdxSource": "cdx-majority",
+      "digest": "LS6E5PHE6QICAEV6YSKZY3UO77NFOHAG",
+      "snapshotTimestamps": [
+        "20070103134232",
+        "20070112191737",
+        "20070117180604",
+        "20070123035840",
+        "20070202152656",
+        "20070210111259",
+        "20070219122601",
+        "20070228122315"
+      ],
+      "majority": {
+        "method": "exact-sha256-majority",
+        "winningHash": "1f9702c1f47eca4964c0490a5b9326d3593cd8765aad819b9796324df5056a08",
+        "occurrenceCount": 4,
+        "sampledSnapshots": 8,
+        "eligibleSnapshots": 4,
+        "distribution": [
+          {
+            "hash": "1f9702c1f47eca4964c0490a5b9326d3593cd8765aad819b9796324df5056a08",
+            "count": 4,
+            "preferredCount": 4,
+            "bytes": 3457,
+            "mime": "image/gif",
+            "archiveTimestamp": "20070101023828"
+          }
+        ],
+        "candidateUrls": [
+          "http://www.youtube.com/img/pic_youtubelogo_123x63.gif",
+          "https://web.archive.org/img/pic_youtubelogo_123x63.gif"
+        ]
+      },
+      "status": "fetched",
+      "localPath": "assets/2007/logo_main.gif",
+      "verifiedLocalPath": "assets/2007/logo_main.gif",
+      "mime": "image/gif",
+      "bytes": 3457,
+      "sha256": "1f9702c1f47eca4964c0490a5b9326d3593cd8765aad819b9796324df5056a08"
+    },
+    {
+      "id": "star_full",
+      "kind": "star",
+      "era": 2007,
+      "year": 2007,
+      "originalUrl": "http://www.youtube.com/img/icn_star_full_19x20.png",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.youtube.com%2Fimg%2Ficn_star_full_19x20.png&output=json&filter=statuscode:200",
+      "archiveUrl": "https://web.archive.org/web/20070222084801id_/www.youtube.com/img/icn_star_full_19x20.png",
+      "archiveTimestamp": "20070222084801",
+      "cdxSource": "cdx-majority",
+      "digest": "AZ23JEFCWJXDCZPKWF634QUVOVVBCJTO",
+      "snapshotTimestamps": [
+        "20070103134232",
+        "20070112191737",
+        "20070117180604",
+        "20070123035840",
+        "20070202152656",
+        "20070210111259",
+        "20070219122601",
+        "20070228122315"
+      ],
+      "majority": {
+        "method": "exact-sha256-majority",
+        "winningHash": "7a16ab0ec5b9d391386fc6bf1fb37913c43d833600bb9f63c574279b84e30ba4",
+        "occurrenceCount": 4,
+        "sampledSnapshots": 8,
+        "eligibleSnapshots": 4,
+        "distribution": [
+          {
+            "hash": "7a16ab0ec5b9d391386fc6bf1fb37913c43d833600bb9f63c574279b84e30ba4",
+            "count": 4,
+            "preferredCount": 0,
+            "bytes": 958,
+            "mime": "image/png",
+            "archiveTimestamp": "20070222084801"
+          }
+        ],
+        "candidateUrls": [
+          "https://web.archive.org/img/pic_star_on_11x11.gif",
+          "http://www.youtube.com/img/icn_star_full_19x20.png"
+        ]
+      },
+      "status": "fetched",
+      "localPath": "assets/2007/star_full.png",
+      "verifiedLocalPath": "assets/2007/star_full.png",
+      "mime": "image/png",
+      "bytes": 958,
+      "sha256": "7a16ab0ec5b9d391386fc6bf1fb37913c43d833600bb9f63c574279b84e30ba4"
+    },
+    {
+      "id": "star_empty",
+      "kind": "star",
+      "era": 2007,
+      "year": 2007,
+      "originalUrl": "http://www.youtube.com/img/icn_star_empty_19x20.png",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.youtube.com%2Fimg%2Ficn_star_empty_19x20.png&output=json&filter=statuscode:200",
+      "archiveUrl": "https://web.archive.org/web/20070222084825id_/www.youtube.com/img/icn_star_empty_19x20.png",
+      "archiveTimestamp": "20070222084825",
+      "cdxSource": "cdx-majority",
+      "digest": "FCOPWGLQZEXD5RBIPJUNWICNLZMHSNVU",
+      "snapshotTimestamps": [
+        "20070103134232",
+        "20070112191737",
+        "20070117180604",
+        "20070123035840",
+        "20070202152656",
+        "20070210111259",
+        "20070219122601",
+        "20070228122315"
+      ],
+      "majority": {
+        "method": "exact-sha256-majority",
+        "winningHash": "43629b0dfdf32fe612460e8b602b661a157537cdab4f108b4d2f2d2483b24d6d",
+        "occurrenceCount": 4,
+        "sampledSnapshots": 8,
+        "eligibleSnapshots": 4,
+        "distribution": [
+          {
+            "hash": "43629b0dfdf32fe612460e8b602b661a157537cdab4f108b4d2f2d2483b24d6d",
+            "count": 4,
+            "preferredCount": 0,
+            "bytes": 889,
+            "mime": "image/png",
+            "archiveTimestamp": "20070222084825"
+          }
+        ],
+        "candidateUrls": [
+          "https://web.archive.org/img/pic_star_off_11x11.gif",
+          "http://www.youtube.com/img/icn_star_empty_19x20.png"
+        ]
+      },
+      "status": "fetched",
+      "localPath": "assets/2007/star_empty.png",
+      "verifiedLocalPath": "assets/2007/star_empty.png",
+      "mime": "image/png",
+      "bytes": 889,
+      "sha256": "43629b0dfdf32fe612460e8b602b661a157537cdab4f108b4d2f2d2483b24d6d"
+    },
+    {
+      "id": "like_icon",
+      "kind": "like",
+      "era": 2007,
+      "year": 2007,
+      "originalUrl": "http://s.ytimg.com/yt/img/icn_like.png",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fs.ytimg.com%2Fyt%2Fimg%2Ficn_like.png&output=json&filter=statuscode:200",
+      "archiveUrl": "https://web.archive.org/web/20070103134232id_/s.ytimg.com/yt/img/icn_like.png",
+      "archiveTimestamp": "20070103134232",
+      "cdxSource": "snapshot",
+      "digest": null,
+      "snapshotTimestamps": [
+        "20070103134232",
+        "20070112191737",
+        "20070117180604",
+        "20070123035840",
+        "20070202152656",
+        "20070210111259",
+        "20070219122601",
+        "20070228122315"
+      ],
+      "majority": {
+        "method": "exact-sha256-majority",
+        "winningHash": null,
+        "occurrenceCount": 0,
+        "sampledSnapshots": 6,
+        "eligibleSnapshots": 0,
+        "distribution": [],
+        "candidateUrls": [
+          "http://s.ytimg.com/yt/img/icn_like.png"
+        ]
+      },
+      "status": "fallback",
+      "reason": "no valid majority snapshot among 6 candidates",
+      "localPath": "assets/2007/like_icon.svg",
+      "verifiedLocalPath": "assets/2007/like_icon.svg",
+      "mime": "image/svg+xml",
+      "bytes": 266,
+      "sha256": "f98aa2687275175538ebdc7ae9719e5d351ea276061c0079ba750acbc276a951",
+      "vectorRecreation": true
+    },
+    {
+      "id": "player_bar",
+      "kind": "player-bar",
+      "era": 2007,
+      "year": 2007,
+      "originalUrl": "http://s.ytimg.com/yt/img/player/player_bar_2007.gif",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fs.ytimg.com%2Fyt%2Fimg%2Fplayer%2Fplayer_bar_2007.gif&output=json&filter=statuscode:200",
+      "archiveUrl": "https://web.archive.org/web/20070103134232id_/s.ytimg.com/yt/img/player/player_bar_2007.gif",
+      "archiveTimestamp": "20070103134232",
+      "cdxSource": "snapshot",
+      "digest": null,
+      "snapshotTimestamps": [
+        "20070103134232",
+        "20070112191737",
+        "20070117180604",
+        "20070123035840",
+        "20070202152656",
+        "20070210111259",
+        "20070219122601",
+        "20070228122315"
+      ],
+      "majority": {
+        "method": "exact-sha256-majority",
+        "winningHash": null,
+        "occurrenceCount": 0,
+        "sampledSnapshots": 6,
+        "eligibleSnapshots": 0,
+        "distribution": [],
+        "candidateUrls": [
+          "http://s.ytimg.com/yt/img/player/player_bar_2007.gif"
+        ]
+      },
+      "status": "fallback",
+      "reason": "no valid majority snapshot among 6 candidates",
+      "localPath": "assets/2007/player_bar.svg",
+      "verifiedLocalPath": "assets/2007/player_bar.svg",
+      "mime": "image/svg+xml",
+      "bytes": 941,
+      "sha256": "6f47e6cc0d302efe38021b22a34d4d4301e0435e1377ec7cce8c15fa2ba82400",
+      "vectorRecreation": true
+    },
+    {
+      "id": "player_icons",
+      "kind": "player-icons",
+      "era": 2007,
+      "year": 2007,
+      "originalUrl": "http://s.ytimg.com/yt/img/player/player_icons_2007.gif",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fs.ytimg.com%2Fyt%2Fimg%2Fplayer%2Fplayer_icons_2007.gif&output=json&filter=statuscode:200",
+      "archiveUrl": "https://web.archive.org/web/20070103134232id_/s.ytimg.com/yt/img/player/player_icons_2007.gif",
+      "archiveTimestamp": "20070103134232",
+      "cdxSource": "snapshot",
+      "digest": null,
+      "snapshotTimestamps": [
+        "20070103134232",
+        "20070112191737",
+        "20070117180604",
+        "20070123035840",
+        "20070202152656",
+        "20070210111259",
+        "20070219122601",
+        "20070228122315"
+      ],
+      "majority": {
+        "method": "exact-sha256-majority",
+        "winningHash": null,
+        "occurrenceCount": 0,
+        "sampledSnapshots": 6,
+        "eligibleSnapshots": 0,
+        "distribution": [],
+        "candidateUrls": [
+          "http://s.ytimg.com/yt/img/player/player_icons_2007.gif"
+        ]
+      },
+      "status": "fallback",
+      "reason": "no valid majority snapshot among 6 candidates",
+      "localPath": "assets/2007/player_icons.svg",
+      "verifiedLocalPath": "assets/2007/player_icons.svg",
+      "mime": "image/svg+xml",
+      "bytes": 594,
+      "sha256": "39ddb057addcc39f33fac7fc795a949f13de9d6a09a9b3bf08357805fd0eed7f",
+      "vectorRecreation": true
+    },
+    {
+      "id": "player_swf",
+      "kind": "player-flash",
+      "era": 2007,
+      "year": 2007,
+      "originalUrl": "https://web.archive.org/admp.swf?vids=EqYiSlkvRuw&eurl=/index&iurl=http%3A//sjl-static16.sjl.youtube.com/vi/EqYiSlkvRuw/2.jpg&t=OEgsToPDskIOviov5L5gExAXU2RudNhf",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fweb.archive.org%2Fadmp.swf%3Fvids%3DEqYiSlkvRuw%26eurl%3D%2Findex%26iurl%3Dhttp%253A%2F%2Fsjl-static16.sjl.youtube.com%2Fvi%2FEqYiSlkvRuw%2F2.jpg%26t%3DOEgsToPDskIOviov5L5gExAXU2RudNhf&output=json&filter=statuscode:200",
+      "archiveUrl": "https://web.archive.org/web/20070103134232id_/web.archive.org/admp.swf?vids=EqYiSlkvRuw&eurl=/index&iurl=http%3A//sjl-static16.sjl.youtube.com/vi/EqYiSlkvRuw/2.jpg&t=OEgsToPDskIOviov5L5gExAXU2RudNhf",
+      "archiveTimestamp": "20070103134232",
+      "cdxSource": "snapshot",
+      "digest": null,
+      "snapshotTimestamps": [
+        "20070103134232",
+        "20070112191737",
+        "20070117180604",
+        "20070123035840",
+        "20070202152656",
+        "20070210111259",
+        "20070219122601",
+        "20070228122315"
+      ],
+      "majority": {
+        "method": "exact-sha256-majority",
+        "winningHash": null,
+        "occurrenceCount": 0,
+        "sampledSnapshots": 8,
+        "eligibleSnapshots": 0,
+        "distribution": [],
+        "candidateUrls": [
+          "https://web.archive.org/admp.swf?vids=EqYiSlkvRuw&eurl=/index&iurl=http%3A//sjl-static16.sjl.youtube.com/vi/EqYiSlkvRuw/2.jpg&t=OEgsToPDskIOviov5L5gExAXU2RudNhf",
+          "http://www.youtube.com/swf/player.swf"
+        ]
+      },
+      "status": "fallback",
+      "reason": "no valid majority snapshot among 8 candidates",
+      "localPath": "assets/2007/player_swf.svg",
+      "verifiedLocalPath": "assets/2007/player_swf.svg",
+      "mime": "image/svg+xml",
+      "bytes": 941,
+      "sha256": "28a0a78c425199824605d113c01e3885c449ed69f27d228fca7a66ef171a4464",
+      "vectorRecreation": true
+    }
+  ],
+  "tokens": {
+    "catalog": "assets/2007/color_tokens.json",
+    "pureCss": "assets/2007/tokens.css",
+    "playerCatalog": "assets/2007/player_tokens.json",
+    "playerCss": "assets/2007/player_tokens.css"
+  },
+  "cssCandidateSnapshots": 3,
+  "cssHashes": [
+    {
+      "file": "assets/2005/css/2005_1_watch_yts1165475067.css",
+      "hash": "81fed42bed4214d53a357687e0593fd65b3c9c422fce202b0a3c96da0aa65682",
+      "url": "",
+      "occurrences": 168,
+      "bytes": 6334
+    },
+    {
+      "file": "assets/2007/css/2007_5_styles_yts1172198039.css",
+      "hash": "fe8b25be20a30cf2bb95e8158d6002f63848f92efbb0c5e9c113152d32f8139b",
+      "url": "",
+      "occurrences": 10,
+      "bytes": 13328
+    },
+    {
+      "file": "assets/2007/css/2007_6_watch_yts1170986901.css",
+      "hash": "15c0800f062b4e6840dceab1b69a38b3ffab78b670b934f34a90cfce492609f8",
+      "url": "",
+      "occurrences": 10,
+      "bytes": 6484
+    }
+  ]
+}

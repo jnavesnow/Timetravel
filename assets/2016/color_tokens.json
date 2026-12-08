@@ -1,0 +1,452 @@
+{
+  "era": 2016,
+  "harvestedCssFiles": 39,
+  "palette": {
+    "red": "#ff0000",
+    "dark": "#cc181e",
+    "gold": "#f1f1f1",
+    "blue": "#065fd4",
+    "paper": "#ffffff",
+    "source": " harvested CSS frequency analysis",
+    "playerBar": "flat",
+    "logoStyle": "flat"
+  },
+  "topColours": [
+    {
+      "token": "#fff",
+      "uses": 1427
+    },
+    {
+      "token": "#333",
+      "uses": 597
+    },
+    {
+      "token": "#767676",
+      "uses": 596
+    },
+    {
+      "token": "#167ac6",
+      "uses": 555
+    },
+    {
+      "token": "#000",
+      "uses": 543
+    },
+    {
+      "token": "#f8f8f8",
+      "uses": 352
+    },
+    {
+      "token": "#666",
+      "uses": 344
+    },
+    {
+      "token": "#555",
+      "uses": 308
+    },
+    {
+      "token": "#e2e2e2",
+      "uses": 304
+    },
+    {
+      "token": "#ccc",
+      "uses": 292
+    },
+    {
+      "token": "#f0f0f0",
+      "uses": 281
+    },
+    {
+      "token": "#ddd",
+      "uses": 171
+    },
+    {
+      "token": "#c95145",
+      "uses": 156
+    },
+    {
+      "token": "#913d37",
+      "uses": 156
+    },
+    {
+      "token": "#222",
+      "uses": 149
+    },
+    {
+      "token": "#999",
+      "uses": 145
+    },
+    {
+      "token": "#fcfcfc",
+      "uses": 140
+    },
+    {
+      "token": "#b8b8b8",
+      "uses": 120
+    },
+    {
+      "token": "#eee",
+      "uses": 117
+    },
+    {
+      "token": "#2793e6",
+      "uses": 105
+    },
+    {
+      "token": "#444",
+      "uses": 80
+    },
+    {
+      "token": "#f1f1f1",
+      "uses": 79
+    },
+    {
+      "token": "#c6c6c6",
+      "uses": 78
+    },
+    {
+      "token": "#e62117",
+      "uses": 75
+    },
+    {
+      "token": "#aaa",
+      "uses": 70
+    },
+    {
+      "token": "#c03636",
+      "uses": 62
+    },
+    {
+      "token": "#cc181e",
+      "uses": 61
+    },
+    {
+      "token": "#888",
+      "uses": 55
+    },
+    {
+      "token": "#f12b24",
+      "uses": 55
+    },
+    {
+      "token": "#bbb",
+      "uses": 54
+    },
+    {
+      "token": "#74a446",
+      "uses": 54
+    },
+    {
+      "token": "#4d7730",
+      "uses": 54
+    },
+    {
+      "token": "#126db3",
+      "uses": 53
+    },
+    {
+      "token": "#d3d3d3",
+      "uses": 53
+    },
+    {
+      "token": "#f00",
+      "uses": 53
+    },
+    {
+      "token": "#3a3a3a",
+      "uses": 50
+    },
+    {
+      "token": "#128ee9",
+      "uses": 48
+    },
+    {
+      "token": "#0f0",
+      "uses": 45
+    },
+    {
+      "token": "#00f",
+      "uses": 45
+    },
+    {
+      "token": "#f0f",
+      "uses": 45
+    }
+  ],
+  "cssCandidateSnapshots": 39,
+  "cssHashes": [
+    {
+      "file": "assets/2005/css/2005_1_watch_yts1165475067.css",
+      "hash": "81fed42bed4214d53a357687e0593fd65b3c9c422fce202b0a3c96da0aa65682",
+      "url": "",
+      "occurrences": 168,
+      "bytes": 6334
+    },
+    {
+      "file": "assets/2007/css/2007_5_styles_yts1172198039.css",
+      "hash": "fe8b25be20a30cf2bb95e8158d6002f63848f92efbb0c5e9c113152d32f8139b",
+      "url": "",
+      "occurrences": 10,
+      "bytes": 13328
+    },
+    {
+      "file": "assets/2007/css/2007_6_watch_yts1170986901.css",
+      "hash": "15c0800f062b4e6840dceab1b69a38b3ffab78b670b934f34a90cfce492609f8",
+      "url": "",
+      "occurrences": 10,
+      "bytes": 6484
+    },
+    {
+      "file": "assets/2008/css/2008_1_base_all-vfl31986.css",
+      "hash": "6f05f05fa8a4c6d4f50709716e6715db54f8336db1c0548e594cfe65eb26bb03",
+      "url": "",
+      "occurrences": 9,
+      "bytes": 89833
+    },
+    {
+      "file": "assets/2008/css/2008_2_base_all-vfl33399.css",
+      "hash": "280d2503c67edd350aefcbfb0a38c25a961b8bac12839c5b8080f10a815dc71a",
+      "url": "",
+      "occurrences": 9,
+      "bytes": 129624
+    },
+    {
+      "file": "assets/2008/css/2008_3_base_all-vfl40247.css",
+      "hash": "6f8d012288573daa1ea8abc8987afeb576862ff5e1ec43d8f1cf0a59167e148b",
+      "url": "",
+      "occurrences": 18,
+      "bytes": 101013
+    },
+    {
+      "file": "assets/2008/css/2008_4_base_all-vfl34848.css",
+      "hash": "b9c2b0b540b995a3a5586a91ffea82d22c4569f664a6c038dd0d47a1fa4c0336",
+      "url": "",
+      "occurrences": 9,
+      "bytes": 133157
+    },
+    {
+      "file": "assets/2009/css/2009_1_base_all-vfl70436.css",
+      "hash": "c34c3974cd7981af5591a33b732b5466f0c74aad176fa807284aa60fa2ca5e4d",
+      "url": "",
+      "occurrences": 16,
+      "bytes": 126572
+    },
+    {
+      "file": "assets/2009/css/2009_2_base_all-vfl68454.css",
+      "hash": "e3ac85472daafa98716211aef97a9232c0822a3a5c1fea7d4512790d8beea9ea",
+      "url": "",
+      "occurrences": 40,
+      "bytes": 124907
+    },
+    {
+      "file": "assets/2009/css/2009_6_base_all-vfl72006.css",
+      "hash": "e1b46fe4e27dbd4e24a837151666ba980f610cf8c5fa0c9698366ecc2be6488c",
+      "url": "",
+      "occurrences": 8,
+      "bytes": 126577
+    },
+    {
+      "file": "assets/2009/css/2009_8_www-core-vfl1231994216.css",
+      "hash": "902682847db57b93e4c24d254509e39c569bfa3fe1191bf97ae44cfcb0ff9159",
+      "url": "",
+      "occurrences": 8,
+      "bytes": 69140
+    },
+    {
+      "file": "assets/2010/css/2010_1_www-core-vfl138942.css",
+      "hash": "9038b4a370b734ac6a015b23e07e5c657e09591e0127f85b941b82c78927629d",
+      "url": "",
+      "occurrences": 7,
+      "bytes": 126859
+    },
+    {
+      "file": "assets/2010/css/2010_2_www-core-vfl138669.css",
+      "hash": "66b6621089031e771d1d437075b813558c158bdd731e7b11f94be3de4d2e3d3f",
+      "url": "",
+      "occurrences": 28,
+      "bytes": 126533
+    },
+    {
+      "file": "assets/2010/css/2010_4_www-core-vfl139902.css",
+      "hash": "6224262874680b1fb46e15dbe231193bbd16bf8093764f1a12c42d3d64ee65dd",
+      "url": "",
+      "occurrences": 7,
+      "bytes": 127087
+    },
+    {
+      "file": "assets/2010/css/2010_6_www-core-vfl141111.css",
+      "hash": "cf1334ce0ed993d3c676ccf403c2d1b89146985adcdd41003ca358f36e6a0ba0",
+      "url": "",
+      "occurrences": 7,
+      "bytes": 127285
+    },
+    {
+      "file": "assets/2010/css/2010_8_www-core-vfl141990.css",
+      "hash": "2f40c878697876d51f0126d8cf426c49045a39eb44c0574b6194d9d48f43f126",
+      "url": "",
+      "occurrences": 7,
+      "bytes": 131162
+    },
+    {
+      "file": "assets/2010/css/2010_9_www-core-vfl150042.css",
+      "hash": "8d234aeb32baa0972603b4019d74b31067c3249b268b3cf8d4d9d0d944d66f64",
+      "url": "",
+      "occurrences": 7,
+      "bytes": 138103
+    },
+    {
+      "file": "assets/2011/css/2011_1_www-core-vfl3S2MwX.css",
+      "hash": "4db0acd87f59a3e9fd58e0bae31049117b3fcd6657777abce545aa309746e7ad",
+      "url": "",
+      "occurrences": 24,
+      "bytes": 217423
+    },
+    {
+      "file": "assets/2011/css/2011_2_www-core-vfl2KX0IE.css",
+      "hash": "fceda14f4945a56344b6562bf354970ee58fa33edc579bda0564cce5400ca785",
+      "url": "",
+      "occurrences": 30,
+      "bytes": 220604
+    },
+    {
+      "file": "assets/2012/css/2012_10_www-refresh-datauri-vflKEEucy.css",
+      "hash": "40d369d39dcdcf9dad4a129b6b6cb1f4f28b57e42445a332f7a22f5fc04e65e9",
+      "url": "",
+      "occurrences": 25,
+      "bytes": 328967
+    },
+    {
+      "file": "assets/2012/css/2012_11_www-refresh-datauri-vflJkAFPr.css",
+      "hash": "17ae56888d5d75e1086800fe3eb3e3aa3a46ef347023df5000316e5336477392",
+      "url": "",
+      "occurrences": 20,
+      "bytes": 328911
+    },
+    {
+      "file": "assets/2012/css/2012_12_www-guide-vflqwNSk7.css",
+      "hash": "f8b5d85b700b63ba94cd212706d22c3f071f69478142ee951c4841338e6fb073",
+      "url": "",
+      "occurrences": 20,
+      "bytes": 39360
+    },
+    {
+      "file": "assets/2013/css/2013_10_www-watch-transcript-vfl-zKZyz.css",
+      "hash": "07c94b6dab22a1b7ef7d27d1570b1722596d3e801edeb59191838dcc16afee73",
+      "url": "",
+      "occurrences": 20,
+      "bytes": 1747
+    },
+    {
+      "file": "assets/2013/css/2013_11_www-hitchhiker-vfl_sDVM_.css",
+      "hash": "b2b55659acf0a54113404e37fa90ba18b8b5cd29be03f2408a13b7e04ab38b04",
+      "url": "",
+      "occurrences": 36,
+      "bytes": 301513
+    },
+    {
+      "file": "assets/2013/css/2013_12_www-home-c4-vfl7bPgdG.css",
+      "hash": "e6b7aa12e01ecac20105b78be170fa8230af7d45c92f4fbb0294f28782658b5d",
+      "url": "",
+      "occurrences": 16,
+      "bytes": 87680
+    },
+    {
+      "file": "assets/2014/css/2014_10_www-home-c4-vflv6CCQJ.css",
+      "hash": "68b98aec627fff50a233ae90179555ac1b2eb8409be9e5f6c7c21a86381fb892",
+      "url": "",
+      "occurrences": 12,
+      "bytes": 151867
+    },
+    {
+      "file": "assets/2014/css/2014_11_www-core-vfl4DqC20.css",
+      "hash": "2c2471db74faafb969fc8dd7ea5c50b4e5301bdef4907771a35f2ba9b2198d04",
+      "url": "",
+      "occurrences": 24,
+      "bytes": 271232
+    },
+    {
+      "file": "assets/2014/css/2014_12_www-watch-transcript-vflp-Zp3x.css",
+      "hash": "5fc9b7580eebaec81ab5d43bd2a611167798c563cfc45e5fce3bc0c7544b5107",
+      "url": "",
+      "occurrences": 12,
+      "bytes": 1656
+    },
+    {
+      "file": "assets/2015/css/2015_10_www-core-vflteb65u.css",
+      "hash": "ba480972680090634a39a78060d1009867ea9234e928874e11b2a97c6d46310d",
+      "url": "",
+      "occurrences": 18,
+      "bytes": 188665
+    },
+    {
+      "file": "assets/2015/css/2015_11_www-home-c4-vfl7Iucyt.css",
+      "hash": "fe7ea2a0d2fc2d0628b301e291b704ec9beb56248d8f777b0bfe79d4d2671b21",
+      "url": "",
+      "occurrences": 8,
+      "bytes": 102615
+    },
+    {
+      "file": "assets/2015/css/2015_12_www-pageframe-vflzoAA5R.css",
+      "hash": "2a4076a9a7c005728be7b6a8c02415b1270aef00a32ae0a8a218fcde552e0f4e",
+      "url": "",
+      "occurrences": 18,
+      "bytes": 52844
+    },
+    {
+      "file": "assets/2015/css/2015_15_www-watch-transcript-vfl9-k0Vc.css",
+      "hash": "f4e23f3ec67751adad54a104ba4c79f3a59993be3a98c4023012d68054d6ec69",
+      "url": "",
+      "occurrences": 10,
+      "bytes": 1694
+    },
+    {
+      "file": "assets/2016/css/2016_10_www-home-c4-vflczuffx.css",
+      "hash": "2225eceae9080f52b177adfe14d0b9c477a440ffd0fd5d7b69b5ecdab9b8daa9",
+      "url": "",
+      "occurrences": 3,
+      "bytes": 122198
+    },
+    {
+      "file": "assets/2016/css/2016_11_www-pageframe-vflJzNuUo.css",
+      "hash": "0f85a738cab4b25571d65acb0c740046ff7f7c8b6366c9e7645c7fee75e334cd",
+      "url": "",
+      "occurrences": 3,
+      "bytes": 52353
+    },
+    {
+      "file": "assets/2016/css/2016_12_www-core-webp-vflgL1eh_.css",
+      "hash": "cbef73ee671acb4d3fd818c84152352a2a16a4cd9f89867504dd2ad0bbb4eea4",
+      "url": "",
+      "occurrences": 6,
+      "bytes": 234338
+    },
+    {
+      "file": "assets/2016/css/2016_13_www-player-webp-vfld-mKGE.css",
+      "hash": "72ffdc64f686c855d35da6bb9b9affaa03625f03bcf815956b3531e3cb41bbd9",
+      "url": "",
+      "occurrences": 5,
+      "bytes": 205023
+    },
+    {
+      "file": "assets/2016/css/2016_14_www-pageframe-webp-vflEAINd_.css",
+      "hash": "b2a018aa7f4e6974b4806b3358b1cc35659a5e3b899dced790000bb73d2dda67",
+      "url": "",
+      "occurrences": 6,
+      "bytes": 52418
+    },
+    {
+      "file": "assets/2016/css/2016_15_www-core-vflvpbBB7.css",
+      "hash": "055bc56aa29da5e75fed0f36f3f4360cb25842a572671a9fa42202d2766e917e",
+      "url": "",
+      "occurrences": 2,
+      "bytes": 234144
+    },
+    {
+      "file": "assets/2016/css/2016_2_www-home-c4-webp-vfl5OFJR4.css",
+      "hash": "945499f9b4761f44a6f8b147a0e45c015a136dbc39b9dbbfc8af377e5d55fa93",
+      "url": "",
+      "occurrences": 1,
+      "bytes": 122281
+    }
+  ]
+}

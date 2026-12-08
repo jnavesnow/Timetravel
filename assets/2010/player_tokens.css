@@ -1,0 +1,16 @@
+/* Exact player tokens harvested from 2010 archived stylesheets. */
+:root {
+  --tt-harvest-0: #ccc; /* 526 uses */
+  --tt-harvest-1: #000; /* 399 uses */
+  --tt-harvest-2: #666; /* 395 uses */
+  --tt-harvest-3: #fff; /* 314 uses */
+  --tt-harvest-4: #999; /* 177 uses */
+  --tt-harvest-5: #03c; /* 154 uses */
+  --tt-harvest-6: #333; /* 103 uses */
+  --tt-harvest-7: #ffc; /* 81 uses */
+  --tt-harvest-8: #cccccc; /* 75 uses */
+  --tt-harvest-9: #eee; /* 73 uses */
+  --tt-harvest-10: #f3f3f3; /* 56 uses */
+  --tt-harvest-11: #fc3; /* 45 uses */
+  --tt-harvest-gradients: 7;
+}

@@ -1,0 +1,456 @@
+{
+  "era": 2005,
+  "cdxQuery": {
+    "limit": 60,
+    "from": 2005,
+    "to": 2006,
+    "count": 60
+  },
+  "cdxTimestamps": [
+    "20050428014715",
+    "20050428014715",
+    "20050428014715",
+    "20050428014715",
+    "20050429024525",
+    "20050429024525",
+    "20050429024525",
+    "20050505071842",
+    "20050505071842",
+    "20050507021216",
+    "20050507021216",
+    "20050507021216",
+    "20050507102629",
+    "20050507102629",
+    "20050507102629",
+    "20050510013321",
+    "20050510013321",
+    "20050511084732",
+    "20050511084732",
+    "20050516075352",
+    "20050516075352",
+    "20050614234128",
+    "20050614234128",
+    "20050616004243",
+    "20050617015149",
+    "20050617015149",
+    "20050618025635",
+    "20050618025635",
+    "20050619024724",
+    "20050619024724",
+    "20050622045250",
+    "20050622045250",
+    "20050623004326",
+    "20050623004326",
+    "20050625004837",
+    "20050625004837",
+    "20050626010207",
+    "20050626010207",
+    "20050627011231",
+    "20050627011231",
+    "20050628014046",
+    "20050628014046",
+    "20050629030521",
+    "20050629030521",
+    "20050630013537",
+    "20050630013537",
+    "20050701000942",
+    "20050701000942",
+    "20050701080535",
+    "20050701080535",
+    "20050703024500",
+    "20050703024500",
+    "20050710014302",
+    "20050710014302",
+    "20050712015747",
+    "20050712015747",
+    "20050714000327",
+    "20050714000327",
+    "20050715011341",
+    "20050715011341"
+  ],
+  "snapshots": [
+    {
+      "id": "home",
+      "original": "http://www.youtube.com/",
+      "archiveUrl": "https://web.archive.org/web/20050428014715id_/www.youtube.com/",
+      "timestamp": "20050428014715"
+    },
+    {
+      "id": "watch",
+      "original": "http://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "archiveUrl": "https://web.archive.org/web/20061208083125id_/http://www.youtube.com/watch%3Fv%3DjNQXAC9IVRw",
+      "timestamp": "20061208083125"
+    },
+    {
+      "id": "watch",
+      "original": "http://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "archiveUrl": "https://web.archive.org/web/20061208083125id_/http://www.youtube.com/watch%3Fv%3DjNQXAC9IVRw",
+      "timestamp": "20061208083125"
+    },
+    {
+      "id": "home",
+      "original": "http://www.youtube.com/",
+      "archiveUrl": "https://web.archive.org/web/20050511084732id_/www.youtube.com/",
+      "timestamp": "20050511084732"
+    },
+    {
+      "id": "watch",
+      "original": "http://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "archiveUrl": "https://web.archive.org/web/20061208083125id_/http://www.youtube.com/watch%3Fv%3DjNQXAC9IVRw",
+      "timestamp": "20061208083125"
+    },
+    {
+      "id": "home",
+      "original": "http://www.youtube.com/",
+      "archiveUrl": "https://web.archive.org/web/20050625004837id_/www.youtube.com/",
+      "timestamp": "20050625004837"
+    },
+    {
+      "id": "watch",
+      "original": "http://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "archiveUrl": "https://web.archive.org/web/20061208083125id_/http://www.youtube.com/watch%3Fv%3DjNQXAC9IVRw",
+      "timestamp": "20061208083125"
+    },
+    {
+      "id": "home",
+      "original": "http://www.youtube.com/",
+      "archiveUrl": "https://web.archive.org/web/20050703024500id_/www.youtube.com/",
+      "timestamp": "20050703024500"
+    },
+    {
+      "id": "watch",
+      "original": "http://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "archiveUrl": "https://web.archive.org/web/20061208083125id_/http://www.youtube.com/watch%3Fv%3DjNQXAC9IVRw",
+      "timestamp": "20061208083125"
+    }
+  ],
+  "harvestedCssFiles": 1,
+  "assets": [
+    {
+      "id": "logo_main",
+      "kind": "logo",
+      "era": 2005,
+      "year": 2005,
+      "originalUrl": "http://www.youtube.com/img/pic_youtubelogo_123x63.gif",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.youtube.com%2Fimg%2Fpic_youtubelogo_123x63.gif&output=json&filter=statuscode:200",
+      "archiveUrl": "https://web.archive.org/web/20061207095834id_/www.youtube.com/img/pic_youtubelogo_123x63.gif",
+      "archiveTimestamp": "20061207095834",
+      "cdxSource": "cdx-majority",
+      "digest": "GHZJX6U5DPNQCOCBPTU72XQ2S2BUKGM2",
+      "snapshotTimestamps": [
+        "20050428014715",
+        "20050505071842",
+        "20050511084732",
+        "20050617015149",
+        "20050625004837",
+        "20050629030521",
+        "20050703024500",
+        "20050715011341"
+      ],
+      "majority": {
+        "method": "exact-sha256-majority",
+        "winningHash": "1f9702c1f47eca4964c0490a5b9326d3593cd8765aad819b9796324df5056a08",
+        "occurrenceCount": 8,
+        "sampledSnapshots": 8,
+        "eligibleSnapshots": 8,
+        "distribution": [
+          {
+            "hash": "1f9702c1f47eca4964c0490a5b9326d3593cd8765aad819b9796324df5056a08",
+            "count": 8,
+            "preferredCount": 8,
+            "bytes": 3457,
+            "mime": "image/gif",
+            "archiveTimestamp": "20061207095834"
+          }
+        ],
+        "candidateUrls": [
+          "http://www.youtube.com/img/pic_youtubelogo_123x63.gif"
+        ]
+      },
+      "status": "fetched",
+      "localPath": "assets/2005/logo_main.gif",
+      "verifiedLocalPath": "assets/2005/logo_main.gif",
+      "mime": "image/gif",
+      "bytes": 3457,
+      "sha256": "1f9702c1f47eca4964c0490a5b9326d3593cd8765aad819b9796324df5056a08"
+    },
+    {
+      "id": "star_full",
+      "kind": "star",
+      "era": 2005,
+      "year": 2005,
+      "originalUrl": "http://www.youtube.com/img/icn_star_full_19x20.png",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.youtube.com%2Fimg%2Ficn_star_full_19x20.png&output=json&filter=statuscode:200",
+      "archiveUrl": "https://web.archive.org/web/20070222084801id_/www.youtube.com/img/icn_star_full_19x20.png",
+      "archiveTimestamp": "20070222084801",
+      "cdxSource": "cdx-majority",
+      "digest": "AZ23JEFCWJXDCZPKWF634QUVOVVBCJTO",
+      "snapshotTimestamps": [
+        "20050428014715",
+        "20050505071842",
+        "20050511084732",
+        "20050617015149",
+        "20050625004837",
+        "20050629030521",
+        "20050703024500",
+        "20050715011341"
+      ],
+      "majority": {
+        "method": "exact-sha256-majority",
+        "winningHash": "7a16ab0ec5b9d391386fc6bf1fb37913c43d833600bb9f63c574279b84e30ba4",
+        "occurrenceCount": 8,
+        "sampledSnapshots": 8,
+        "eligibleSnapshots": 8,
+        "distribution": [
+          {
+            "hash": "7a16ab0ec5b9d391386fc6bf1fb37913c43d833600bb9f63c574279b84e30ba4",
+            "count": 8,
+            "preferredCount": 8,
+            "bytes": 958,
+            "mime": "image/png",
+            "archiveTimestamp": "20070222084801"
+          }
+        ],
+        "candidateUrls": [
+          "http://www.youtube.com/img/icn_star_full_19x20.png"
+        ]
+      },
+      "status": "fetched",
+      "localPath": "assets/2005/star_full.png",
+      "verifiedLocalPath": "assets/2005/star_full.png",
+      "mime": "image/png",
+      "bytes": 958,
+      "sha256": "7a16ab0ec5b9d391386fc6bf1fb37913c43d833600bb9f63c574279b84e30ba4"
+    },
+    {
+      "id": "star_empty",
+      "kind": "star",
+      "era": 2005,
+      "year": 2005,
+      "originalUrl": "http://www.youtube.com/img/icn_star_empty_19x20.png",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.youtube.com%2Fimg%2Ficn_star_empty_19x20.png&output=json&filter=statuscode:200",
+      "archiveUrl": "https://web.archive.org/web/20070222084825id_/www.youtube.com/img/icn_star_empty_19x20.png",
+      "archiveTimestamp": "20070222084825",
+      "cdxSource": "cdx-majority",
+      "digest": "FCOPWGLQZEXD5RBIPJUNWICNLZMHSNVU",
+      "snapshotTimestamps": [
+        "20050428014715",
+        "20050505071842",
+        "20050511084732",
+        "20050617015149",
+        "20050625004837",
+        "20050629030521",
+        "20050703024500",
+        "20050715011341"
+      ],
+      "majority": {
+        "method": "exact-sha256-majority",
+        "winningHash": "43629b0dfdf32fe612460e8b602b661a157537cdab4f108b4d2f2d2483b24d6d",
+        "occurrenceCount": 8,
+        "sampledSnapshots": 8,
+        "eligibleSnapshots": 8,
+        "distribution": [
+          {
+            "hash": "43629b0dfdf32fe612460e8b602b661a157537cdab4f108b4d2f2d2483b24d6d",
+            "count": 8,
+            "preferredCount": 8,
+            "bytes": 889,
+            "mime": "image/png",
+            "archiveTimestamp": "20070222084825"
+          }
+        ],
+        "candidateUrls": [
+          "http://www.youtube.com/img/icn_star_empty_19x20.png"
+        ]
+      },
+      "status": "fetched",
+      "localPath": "assets/2005/star_empty.png",
+      "verifiedLocalPath": "assets/2005/star_empty.png",
+      "mime": "image/png",
+      "bytes": 889,
+      "sha256": "43629b0dfdf32fe612460e8b602b661a157537cdab4f108b4d2f2d2483b24d6d"
+    },
+    {
+      "id": "like_icon",
+      "kind": "like",
+      "era": 2005,
+      "year": 2005,
+      "originalUrl": "https://web.archive.org/www.youtube.com/youtube.swf?video_id=LTnHMRwRLrA&video_title=Dr.+J+Reincarnated&video_length=12&user_id=0&my_gender=m&gender=a&age_min=18&age_max=45&counter=1908316035&author_id=4&author_username=Kaizenamazen&author_profile=I+like+videos.++When+I%27m+not+watching+videos%2C+I%27m+working%2C+running%2C+eating+out%2C+and+scheming+to+take+over+the+world.++Please+share+your+videos+with+me%21&author_description=Hi%2C+I%27m+Kaizenamazen%21+I%27m+a+26+year+old+straight+male+from+California+&author_lastlogin=13+hours+ago",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fweb.archive.org%2Fwww.youtube.com%2Fyoutube.swf%3Fvideo_id%3DLTnHMRwRLrA%26video_title%3DDr.%2BJ%2BReincarnated%26video_length%3D12%26user_id%3D0%26my_gender%3Dm%26gender%3Da%26age_min%3D18%26age_max%3D45%26counter%3D1908316035%26author_id%3D4%26author_username%3DKaizenamazen%26author_profile%3DI%2Blike%2Bvideos.%2B%2BWhen%2BI%2527m%2Bnot%2Bwatching%2Bvideos%252C%2BI%2527m%2Bworking%252C%2Brunning%252C%2Beating%2Bout%252C%2Band%2Bscheming%2Bto%2Btake%2Bover%2Bthe%2Bworld.%2B%2BPlease%2Bshare%2Byour%2Bvideos%2Bwith%2Bme%2521%26author_description%3DHi%252C%2BI%2527m%2BKaizenamazen%2521%2BI%2527m%2Ba%2B26%2Byear%2Bold%2Bstraight%2Bmale%2Bfrom%2BCalifornia%2B%26author_lastlogin%3D13%2Bhours%2Bago&output=json&filter=statuscode:200",
+      "archiveUrl": "https://web.archive.org/web/20050428014715id_/web.archive.org/www.youtube.com/youtube.swf?video_id=LTnHMRwRLrA&video_title=Dr.+J+Reincarnated&video_length=12&user_id=0&my_gender=m&gender=a&age_min=18&age_max=45&counter=1908316035&author_id=4&author_username=Kaizenamazen&author_profile=I+like+videos.++When+I%27m+not+watching+videos%2C+I%27m+working%2C+running%2C+eating+out%2C+and+scheming+to+take+over+the+world.++Please+share+your+videos+with+me%21&author_description=Hi%2C+I%27m+Kaizenamazen%21+I%27m+a+26+year+old+straight+male+from+California+&author_lastlogin=13+hours+ago",
+      "archiveTimestamp": "20050428014715",
+      "cdxSource": "snapshot",
+      "digest": null,
+      "snapshotTimestamps": [
+        "20050428014715",
+        "20050505071842",
+        "20050511084732",
+        "20050617015149",
+        "20050625004837",
+        "20050629030521",
+        "20050703024500",
+        "20050715011341"
+      ],
+      "majority": {
+        "method": "exact-sha256-majority",
+        "winningHash": null,
+        "occurrenceCount": 0,
+        "sampledSnapshots": 8,
+        "eligibleSnapshots": 0,
+        "distribution": [],
+        "candidateUrls": [
+          "https://web.archive.org/www.youtube.com/youtube.swf?video_id=LTnHMRwRLrA&video_title=Dr.+J+Reincarnated&video_length=12&user_id=0&my_gender=m&gender=a&age_min=18&age_max=45&counter=1908316035&author_id=4&author_username=Kaizenamazen&author_profile=I+like+videos.++When+I%27m+not+watching+videos%2C+I%27m+working%2C+running%2C+eating+out%2C+and+scheming+to+take+over+the+world.++Please+share+your+videos+with+me%21&author_description=Hi%2C+I%27m+Kaizenamazen%21+I%27m+a+26+year+old+straight+male+from+California+&author_lastlogin=13+hours+ago",
+          "http://s.ytimg.com/yt/img/icn_like.png"
+        ]
+      },
+      "status": "fallback",
+      "reason": "no valid majority snapshot among 8 candidates",
+      "localPath": "assets/2005/like_icon.svg",
+      "verifiedLocalPath": "assets/2005/like_icon.svg",
+      "mime": "image/svg+xml",
+      "bytes": 266,
+      "sha256": "9aeba28995459260cdfb10bcffcfa20ee0d6c111948996bdec6d4fffb5c07175",
+      "vectorRecreation": true
+    },
+    {
+      "id": "player_bar",
+      "kind": "player-bar",
+      "era": 2005,
+      "year": 2005,
+      "originalUrl": "http://s.ytimg.com/yt/img/player/player_bar_2007.gif",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fs.ytimg.com%2Fyt%2Fimg%2Fplayer%2Fplayer_bar_2007.gif&output=json&filter=statuscode:200",
+      "archiveUrl": "https://web.archive.org/web/20050428014715id_/s.ytimg.com/yt/img/player/player_bar_2007.gif",
+      "archiveTimestamp": "20050428014715",
+      "cdxSource": "snapshot",
+      "digest": null,
+      "snapshotTimestamps": [
+        "20050428014715",
+        "20050505071842",
+        "20050511084732",
+        "20050617015149",
+        "20050625004837",
+        "20050629030521",
+        "20050703024500",
+        "20050715011341"
+      ],
+      "majority": {
+        "method": "exact-sha256-majority",
+        "winningHash": null,
+        "occurrenceCount": 0,
+        "sampledSnapshots": 6,
+        "eligibleSnapshots": 0,
+        "distribution": [],
+        "candidateUrls": [
+          "http://s.ytimg.com/yt/img/player/player_bar_2007.gif"
+        ]
+      },
+      "status": "fallback",
+      "reason": "no valid majority snapshot among 6 candidates",
+      "localPath": "assets/2005/player_bar.svg",
+      "verifiedLocalPath": "assets/2005/player_bar.svg",
+      "mime": "image/svg+xml",
+      "bytes": 941,
+      "sha256": "38ef88e33e86f34f20dd32ea11a26b19b35d8f6b5bbc04154cdfac7306054c66",
+      "vectorRecreation": true
+    },
+    {
+      "id": "player_icons",
+      "kind": "player-icons",
+      "era": 2005,
+      "year": 2005,
+      "originalUrl": "http://s.ytimg.com/yt/img/player/player_icons_2007.gif",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fs.ytimg.com%2Fyt%2Fimg%2Fplayer%2Fplayer_icons_2007.gif&output=json&filter=statuscode:200",
+      "archiveUrl": "https://web.archive.org/web/20050428014715id_/s.ytimg.com/yt/img/player/player_icons_2007.gif",
+      "archiveTimestamp": "20050428014715",
+      "cdxSource": "snapshot",
+      "digest": null,
+      "snapshotTimestamps": [
+        "20050428014715",
+        "20050505071842",
+        "20050511084732",
+        "20050617015149",
+        "20050625004837",
+        "20050629030521",
+        "20050703024500",
+        "20050715011341"
+      ],
+      "majority": {
+        "method": "exact-sha256-majority",
+        "winningHash": null,
+        "occurrenceCount": 0,
+        "sampledSnapshots": 6,
+        "eligibleSnapshots": 0,
+        "distribution": [],
+        "candidateUrls": [
+          "http://s.ytimg.com/yt/img/player/player_icons_2007.gif"
+        ]
+      },
+      "status": "fallback",
+      "reason": "no valid majority snapshot among 6 candidates",
+      "localPath": "assets/2005/player_icons.svg",
+      "verifiedLocalPath": "assets/2005/player_icons.svg",
+      "mime": "image/svg+xml",
+      "bytes": 594,
+      "sha256": "d5a5a6a287f7de6c8319aa7bd8d33ebac0aed8737b725555dd3483537ce0ab0f",
+      "vectorRecreation": true
+    },
+    {
+      "id": "player_swf",
+      "kind": "player-flash",
+      "era": 2005,
+      "year": 2005,
+      "originalUrl": "https://web.archive.org/www.youtube.com/youtube.swf?video_id=LTnHMRwRLrA&video_title=Dr.+J+Reincarnated&video_length=12&user_id=0&my_gender=m&gender=a&age_min=18&age_max=45&counter=1908316035&author_id=4&author_username=Kaizenamazen&author_profile=I+like+videos.++When+I%27m+not+watching+videos%2C+I%27m+working%2C+running%2C+eating+out%2C+and+scheming+to+take+over+the+world.++Please+share+your+videos+with+me%21&author_description=Hi%2C+I%27m+Kaizenamazen%21+I%27m+a+26+year+old+straight+male+from+California+&author_lastlogin=13+hours+ago",
+      "cdxUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fweb.archive.org%2Fwww.youtube.com%2Fyoutube.swf%3Fvideo_id%3DLTnHMRwRLrA%26video_title%3DDr.%2BJ%2BReincarnated%26video_length%3D12%26user_id%3D0%26my_gender%3Dm%26gender%3Da%26age_min%3D18%26age_max%3D45%26counter%3D1908316035%26author_id%3D4%26author_username%3DKaizenamazen%26author_profile%3DI%2Blike%2Bvideos.%2B%2BWhen%2BI%2527m%2Bnot%2Bwatching%2Bvideos%252C%2BI%2527m%2Bworking%252C%2Brunning%252C%2Beating%2Bout%252C%2Band%2Bscheming%2Bto%2Btake%2Bover%2Bthe%2Bworld.%2B%2BPlease%2Bshare%2Byour%2Bvideos%2Bwith%2Bme%2521%26author_description%3DHi%252C%2BI%2527m%2BKaizenamazen%2521%2BI%2527m%2Ba%2B26%2Byear%2Bold%2Bstraight%2Bmale%2Bfrom%2BCalifornia%2B%26author_lastlogin%3D13%2Bhours%2Bago&output=json&filter=statuscode:200",
+      "archiveUrl": "https://web.archive.org/web/20050428014715id_/web.archive.org/www.youtube.com/youtube.swf?video_id=LTnHMRwRLrA&video_title=Dr.+J+Reincarnated&video_length=12&user_id=0&my_gender=m&gender=a&age_min=18&age_max=45&counter=1908316035&author_id=4&author_username=Kaizenamazen&author_profile=I+like+videos.++When+I%27m+not+watching+videos%2C+I%27m+working%2C+running%2C+eating+out%2C+and+scheming+to+take+over+the+world.++Please+share+your+videos+with+me%21&author_description=Hi%2C+I%27m+Kaizenamazen%21+I%27m+a+26+year+old+straight+male+from+California+&author_lastlogin=13+hours+ago",
+      "archiveTimestamp": "20050428014715",
+      "cdxSource": "snapshot",
+      "digest": null,
+      "snapshotTimestamps": [
+        "20050428014715",
+        "20050505071842",
+        "20050511084732",
+        "20050617015149",
+        "20050625004837",
+        "20050629030521",
+        "20050703024500",
+        "20050715011341"
+      ],
+      "majority": {
+        "method": "exact-sha256-majority",
+        "winningHash": null,
+        "occurrenceCount": 0,
+        "sampledSnapshots": 8,
+        "eligibleSnapshots": 0,
+        "distribution": [],
+        "candidateUrls": [
+          "https://web.archive.org/www.youtube.com/youtube.swf?video_id=LTnHMRwRLrA&video_title=Dr.+J+Reincarnated&video_length=12&user_id=0&my_gender=m&gender=a&age_min=18&age_max=45&counter=1908316035&author_id=4&author_username=Kaizenamazen&author_profile=I+like+videos.++When+I%27m+not+watching+videos%2C+I%27m+working%2C+running%2C+eating+out%2C+and+scheming+to+take+over+the+world.++Please+share+your+videos+with+me%21&author_description=Hi%2C+I%27m+Kaizenamazen%21+I%27m+a+26+year+old+straight+male+from+California+&author_lastlogin=13+hours+ago",
+          "http://www.youtube.com/swf/player.swf"
+        ]
+      },
+      "status": "fallback",
+      "reason": "no valid majority snapshot among 8 candidates",
+      "localPath": "assets/2005/player_swf.svg",
+      "verifiedLocalPath": "assets/2005/player_swf.svg",
+      "mime": "image/svg+xml",
+      "bytes": 941,
+      "sha256": "3f95700de4c89efdb5c5b499c7569a95a9623d5e7e501e9f372e02ab60dc16a3",
+      "vectorRecreation": true
+    }
+  ],
+  "tokens": {
+    "catalog": "assets/2005/color_tokens.json",
+    "pureCss": "assets/2005/tokens.css",
+    "playerCatalog": "assets/2005/player_tokens.json",
+    "playerCss": "assets/2005/player_tokens.css"
+  },
+  "cssCandidateSnapshots": 1,
+  "cssHashes": [
+    {
+      "file": "assets/2005/css/2005_1_watch_yts1165475067.css",
+      "hash": "81fed42bed4214d53a357687e0593fd65b3c9c422fce202b0a3c96da0aa65682",
+      "url": "",
+      "occurrences": 168,
+      "bytes": 6334
+    }
+  ]
+}

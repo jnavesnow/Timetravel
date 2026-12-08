@@ -1,0 +1,228 @@
+{
+  "era": 2008,
+  "harvestedCssFiles": 7,
+  "palette": {
+    "red": "#cc0000",
+    "dark": "#900000",
+    "gold": "#ffcc00",
+    "blue": "#0033cc",
+    "paper": "#ffffff",
+    "source": " harvested CSS frequency analysis",
+    "playerBar": "silver",
+    "logoStyle": "classic"
+  },
+  "topColours": [
+    {
+      "token": "#999",
+      "uses": 308
+    },
+    {
+      "token": "#ccc",
+      "uses": 301
+    },
+    {
+      "token": "#666",
+      "uses": 155
+    },
+    {
+      "token": "#333",
+      "uses": 154
+    },
+    {
+      "token": "#fff",
+      "uses": 144
+    },
+    {
+      "token": "#000",
+      "uses": 138
+    },
+    {
+      "token": "#eee",
+      "uses": 75
+    },
+    {
+      "token": "#03c",
+      "uses": 66
+    },
+    {
+      "token": "#acc",
+      "uses": 51
+    },
+    {
+      "token": "#ddd",
+      "uses": 32
+    },
+    {
+      "token": "#ffc",
+      "uses": 30
+    },
+    {
+      "token": "#fc3",
+      "uses": 26
+    },
+    {
+      "token": "#bbb",
+      "uses": 26
+    },
+    {
+      "token": "#c00",
+      "uses": 24
+    },
+    {
+      "token": "#999999",
+      "uses": 18
+    },
+    {
+      "token": "#a0b1dc",
+      "uses": 17
+    },
+    {
+      "token": "#333333",
+      "uses": 17
+    },
+    {
+      "token": "#ffffff",
+      "uses": 17
+    },
+    {
+      "token": "#e9e9e9",
+      "uses": 16
+    },
+    {
+      "token": "#e4e4e4",
+      "uses": 16
+    },
+    {
+      "token": "#000000",
+      "uses": 15
+    },
+    {
+      "token": "#cccccc",
+      "uses": 15
+    },
+    {
+      "token": "#fbf9e8",
+      "uses": 14
+    },
+    {
+      "token": "#9a9a9a",
+      "uses": 14
+    },
+    {
+      "token": "#ccffff",
+      "uses": 14
+    },
+    {
+      "token": "#ebedf3",
+      "uses": 13
+    },
+    {
+      "token": "#ffe991",
+      "uses": 12
+    },
+    {
+      "token": "#ff3333",
+      "uses": 12
+    },
+    {
+      "token": "#d7deed",
+      "uses": 12
+    },
+    {
+      "token": "#f90",
+      "uses": 12
+    },
+    {
+      "token": "#aaa",
+      "uses": 11
+    },
+    {
+      "token": "#efefef",
+      "uses": 11
+    },
+    {
+      "token": "#def",
+      "uses": 10
+    },
+    {
+      "token": "#ff0000",
+      "uses": 10
+    },
+    {
+      "token": "#ffffcc",
+      "uses": 10
+    },
+    {
+      "token": "#ecf1fa",
+      "uses": 10
+    },
+    {
+      "token": "#e6ebfa",
+      "uses": 10
+    },
+    {
+      "token": "#d9d9d9",
+      "uses": 9
+    },
+    {
+      "token": "#d6d6d6",
+      "uses": 9
+    },
+    {
+      "token": "#ffd83f",
+      "uses": 9
+    }
+  ],
+  "cssCandidateSnapshots": 7,
+  "cssHashes": [
+    {
+      "file": "assets/2005/css/2005_1_watch_yts1165475067.css",
+      "hash": "81fed42bed4214d53a357687e0593fd65b3c9c422fce202b0a3c96da0aa65682",
+      "url": "",
+      "occurrences": 168,
+      "bytes": 6334
+    },
+    {
+      "file": "assets/2007/css/2007_5_styles_yts1172198039.css",
+      "hash": "fe8b25be20a30cf2bb95e8158d6002f63848f92efbb0c5e9c113152d32f8139b",
+      "url": "",
+      "occurrences": 10,
+      "bytes": 13328
+    },
+    {
+      "file": "assets/2007/css/2007_6_watch_yts1170986901.css",
+      "hash": "15c0800f062b4e6840dceab1b69a38b3ffab78b670b934f34a90cfce492609f8",
+      "url": "",
+      "occurrences": 10,
+      "bytes": 6484
+    },
+    {
+      "file": "assets/2008/css/2008_1_base_all-vfl31986.css",
+      "hash": "6f05f05fa8a4c6d4f50709716e6715db54f8336db1c0548e594cfe65eb26bb03",
+      "url": "",
+      "occurrences": 9,
+      "bytes": 89833
+    },
+    {
+      "file": "assets/2008/css/2008_2_base_all-vfl33399.css",
+      "hash": "280d2503c67edd350aefcbfb0a38c25a961b8bac12839c5b8080f10a815dc71a",
+      "url": "",
+      "occurrences": 9,
+      "bytes": 129624
+    },
+    {
+      "file": "assets/2008/css/2008_3_base_all-vfl40247.css",
+      "hash": "6f8d012288573daa1ea8abc8987afeb576862ff5e1ec43d8f1cf0a59167e148b",
+      "url": "",
+      "occurrences": 18,
+      "bytes": 101013
+    },
+    {
+      "file": "assets/2008/css/2008_4_base_all-vfl34848.css",
+      "hash": "b9c2b0b540b995a3a5586a91ffea82d22c4569f664a6c038dd0d47a1fa4c0336",
+      "url": "",
+      "occurrences": 9,
+      "bytes": 133157
+    }
+  ]
+}

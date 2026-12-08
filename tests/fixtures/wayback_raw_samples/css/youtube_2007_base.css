@@ -1,0 +1,24 @@
+/* Deterministic 2007-era raw Wayback stylesheet fixture. */
+body {
+  margin: 0;
+  padding: 0;
+  background: #efffff;
+  color: #0033cc;
+  font: 13px Arial, Helvetica, sans-serif;
+}
+
+#masthead {
+  height: 63px;
+  background: url(/yts/img/pixel.gif) repeat-x;
+}
+
+.ttFixturesLogo img {
+  border: 0;
+  height: 63px;
+  width: 123px;
+}
+
+#browse a {
+  color: #0033cc;
+  text-decoration: underline;
+}

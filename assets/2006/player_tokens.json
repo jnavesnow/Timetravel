@@ -1,0 +1,60 @@
+{
+  "era": 2006,
+  "harvestedCssFiles": 5,
+  "colors": [
+    {
+      "token": "#ccc",
+      "uses": 40
+    },
+    {
+      "token": "#eee",
+      "uses": 15
+    },
+    {
+      "token": "#ffc",
+      "uses": 15
+    },
+    {
+      "token": "#03c",
+      "uses": 10
+    },
+    {
+      "token": "#333",
+      "uses": 5
+    },
+    {
+      "token": "#f6f6f6",
+      "uses": 5
+    },
+    {
+      "token": "#fff",
+      "uses": 5
+    },
+    {
+      "token": "#666",
+      "uses": 5
+    },
+    {
+      "token": "#cfc",
+      "uses": 5
+    },
+    {
+      "token": "#ffe",
+      "uses": 5
+    },
+    {
+      "token": "#fc3",
+      "uses": 5
+    },
+    {
+      "token": "#000",
+      "uses": 5
+    },
+    {
+      "token": "#999",
+      "uses": 5
+    }
+  ],
+  "gradients": [],
+  "source": "archived YouTube watch/base/www-core/player stylesheets"
+}

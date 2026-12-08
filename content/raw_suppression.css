@@ -1,0 +1,17 @@
+/* Only suppresses the modern host page while a baked raw template is mounted.
+ * It does not style or recreate any historical element. */
+html.tt-raw-active body > *:not(#timetravel-root),
+html.tt-raw-active ytd-app,
+html.tt-raw-active ytd-browse,
+html.tt-raw-active ytd-watch-flexy {
+  display: none !important;
+}
+
+html.tt-raw-active #timetravel-root {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  background: #fff;
+}

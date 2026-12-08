@@ -1,0 +1,137 @@
+{
+  "generatedBy": "scripts/extract_player_assets.mjs",
+  "sources": [
+    {
+      "key": "swf2005",
+      "url": "http://www.youtube.com:80/player.swf?",
+      "wayback": "https://web.archive.org/web/20051202071019id_/http://www.youtube.com:80/player.swf?",
+      "sha256": "4ad56e4a8886af50c66cb1f137e15991b1080f3e41e0ff18bc616b5b48db6de3"
+    },
+    {
+      "key": "swf2005b",
+      "url": "http://www.youtube.com:80/player.swf",
+      "wayback": "https://web.archive.org/web/20060705015208id_/http://www.youtube.com:80/player.swf",
+      "sha256": "f3794bd30b47eac1ff0a3d507734e031ac6502ffe6aa1961dcebb9ae5b563410"
+    },
+    {
+      "key": "swf2006",
+      "url": "http://youtube.com:80/player2.swf?",
+      "wayback": "https://web.archive.org/web/20060706195428id_/http://youtube.com:80/player2.swf?",
+      "sha256": "299fe253e8dbe1277d82286205b353f037806eecc9be4a819190e0e4f86e7cef"
+    },
+    {
+      "key": "swf2007",
+      "url": "http://youtube.com/player2.swf",
+      "wayback": "https://web.archive.org/web/20070710121206id_/http://youtube.com/player2.swf",
+      "sha256": "dbdf2ab5b0b29fe873bf5c483d184dda8f20092272a9c54be9c4e049a5381a26"
+    },
+    {
+      "key": "swf2009",
+      "url": "http://s.ytimg.com/yt/swf/watch-vfl111613.swf",
+      "wayback": "https://web.archive.org/web/20090729224230id_/http://s.ytimg.com/yt/swf/watch-vfl111613.swf",
+      "sha256": "11203b664e1f88004283fbfb2a68fe07e46e18a92f9422a3c9017aa77ec902e0"
+    },
+    {
+      "key": "swf2010",
+      "url": "http://s.ytimg.com/yt/swf/watch_as3-vfl181426.swf",
+      "wayback": "https://web.archive.org/web/20100805183535id_/http://s.ytimg.com/yt/swf/watch_as3-vfl181426.swf",
+      "sha256": "25571529479e640f3abafb40d0f393036ed58cdcbd71c60d5b40e4a1c23d03dd"
+    },
+    {
+      "key": "css2012",
+      "url": "http://s.ytimg.com/yt/cssbin/www-player-vflvkNE3d.css",
+      "wayback": "https://web.archive.org/web/20120818023209id_/http://s.ytimg.com/yt/cssbin/www-player-vflvkNE3d.css",
+      "sha256": "fb282c24293b03ffd7d567201250befe298588626985b63599ed1e4cea8e8c15"
+    },
+    {
+      "key": "sprite2012",
+      "url": "http://s.ytimg.com/yt/imgbin/player-dark-vflCDBE54.png",
+      "wayback": "https://web.archive.org/web/20120818023456id_/http://s.ytimg.com/yt/imgbin/player-dark-vflCDBE54.png",
+      "sha256": "ed746f47d4b408dc2169e1f4434b194352f3c0c7b6b82964734f7a1e74a39758"
+    },
+    {
+      "key": "sprite2012c",
+      "url": "http://s.ytimg.com/yt/imgbin/player-common-vflXVjbFd.png",
+      "wayback": "https://web.archive.org/web/20120818023456id_/http://s.ytimg.com/yt/imgbin/player-common-vflXVjbFd.png",
+      "sha256": "e25c9243be16260632ead129847350e708dca1ff47f665b681638c1359f6a2cc"
+    },
+    {
+      "key": "css2014",
+      "url": "http://s.ytimg.com/yts/cssbin/www-player-vflMXP1KQ.css",
+      "wayback": "https://web.archive.org/web/20140630172515id_/http://s.ytimg.com/yts/cssbin/www-player-vflMXP1KQ.css",
+      "sha256": "96238ab13ece784b1c765073b5653e554ff34ff70a383937449d69cd01b8f8a0"
+    },
+    {
+      "key": "sprite2014",
+      "url": "http://s.ytimg.com/yts/imgbin/player-common-vflpohSq7.png",
+      "wayback": "https://web.archive.org/web/20140630172515id_/http://s.ytimg.com/yts/imgbin/player-common-vflpohSq7.png",
+      "sha256": "1a0c4f43e713971f9a849455820e40dca83cce20bd5e5f81bce2ad0cab98f6f6"
+    },
+    {
+      "key": "js2016",
+      "url": "http://s.ytimg.com/yts/jsbin/player-en_US-vfl9QlUdu/base.js",
+      "wayback": "https://web.archive.org/web/20160819235903id_/http://s.ytimg.com/yts/jsbin/player-en_US-vfl9QlUdu/base.js",
+      "sha256": "ff7b72c7dc740d704b0bac1ec79c7deeeaee2cd7b70f0334b4d3831f62d81e8b"
+    }
+  ],
+  "colors2009": {
+    "com.google.youtube.ui.BaseVideoControl": [
+      "#ffffff"
+    ],
+    "com.google.youtube.players.ui.SeekBar": [
+      "#cb9897",
+      "#c58989",
+      "#c81717",
+      "#ff3333",
+      "#cecece",
+      "#aeaeae",
+      "#eeeeee",
+      "#666666",
+      "#ffffff",
+      "#424242",
+      "#808080",
+      "#b22e2e",
+      "#f93030",
+      "#4d4d4d"
+    ],
+    "com.google.youtube.players.ui.PlayPauseButton": [
+      "#919191",
+      "#ff3333",
+      "#333333",
+      "#ba1010"
+    ],
+    "com.google.youtube.players.ui.FullscreenButton": [
+      "#949494",
+      "#ff3333",
+      "#414141",
+      "#ba1010",
+      "#333333",
+      "#393939",
+      "#be1212",
+      "#8b8b8b",
+      "#f52e2e",
+      "#c1c1c1",
+      "#faa0a0",
+      "#a5a5a5",
+      "#f65e5e",
+      "#efefef"
+    ],
+    "com.google.youtube.players.ui.VolumeControl": [
+      "#797979",
+      "#ff3333",
+      "#333333",
+      "#ba1010",
+      "#ffffff",
+      "#b1b1b1",
+      "#bcbcbc",
+      "#ebebeb",
+      "#ff9900",
+      "#ff0000"
+    ],
+    "com.google.youtube.players.ui.VideoControls": [
+      "#eeeeee",
+      "#0001d6"
+    ],
+    "com.google.youtube.event.VolumeControlEvent": []
+  }
+}

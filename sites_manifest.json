@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "name": "Timetravel pre-baked multi-site manifest",
+  "years": [2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016],
+  "snapshotLimit": 60,
+  "assetSnapshotsPerSlot": 8,
+  "viewport": { "width": 1440, "height": 900 },
+  "wayback": {
+    "cdx": "https://web.archive.org/cdx/search/cdx",
+    "raw": "https://web.archive.org/web/{timestamp}id_/{url}",
+    "from": "{year}0101000000",
+    "to": "{year}1231235959",
+    "filters": ["statuscode:200", "mimetype:text/html"],
+    "fields": ["timestamp", "original", "digest", "statuscode", "mimetype"],
+    "collapse": "digest"
+  },
+  "output": {
+    "assets": "assets/sites",
+    "groundTruth": "build/ground_truth_db",
+    "siteAssetsScript": "assets/sites/site_assets.js",
+    "siteTemplatesScript": "assets/sites/site_templates.js"
+  },
+  "sites": [
+    {
+      "domain": "google.com",
+      "enabled": true,
+      "label": "Google Search",
+      "origins": ["https://www.google.com/*", "https://google.com/*"],
+      "adapter": "sites/google/google.js",
+      "css": ["sites/google/google.css"],
+      "logoSelectors": [
+        "#logo img",
+        ".k1zIA img",
+        "img[alt='Google']",
+        "header img[src*='logo']"
+      ],
+      "pages": [
+        {
+          "id": "home",
+          "label": "Google Home",
+          "url": "https://www.google.com/",
+          "selectors": {
+            "masthead": "#masthead, header, .masthead",
+            "logo": "#logo, .k1zIA, img[alt='Google']",
+            "searchForm": "form[action='/search'], form[role='search'], form",
+            "searchInput": "input[name='q']",
+            "nav": "#nav, .nav, nav"
+          }
+        },
+        {
+          "id": "search",
+          "label": "Google Search Results",
+          "url": "https://www.google.com/search?q=website%20history",
+          "cdxUrl": "https://www.google.com/search*",
+          "selectors": {
+            "masthead": "#masthead, header, .masthead",
+            "logo": "#logo, .k1zIA, img[alt='Google']",
+            "searchForm": "form[action='/search'], form[role='search'], form",
+            "searchInput": "input[name='q']",
+            "results": "#search, #rso, .srg, [data-tt-results]",
+            "result": ".g, .tF2Cxc, .MjjYud, .v7W49e",
+            "pagination": "#navcnt, .SuUcIb, .pagination"
+          }
+        }
+      ]
+    },
+    {
+      "domain": "youtube.com",
+      "enabled": true,
+      "label": "YouTube",
+      "origins": ["https://www.youtube.com/*", "https://m.youtube.com/*"],
+      "adapter": "eras/2012.js",
+      "logoSelectors": [
+        "#logo img",
+        ".youtube-logo img",
+        "img[alt='YouTube']"
+      ],
+      "pages": [
+        {
+          "id": "home",
+          "label": "YouTube Home",
+          "url": "https://www.youtube.com/",
+          "selectors": {
+            "masthead": "#masthead, ytd-masthead, .masthead",
+            "logo": "#logo, ytd-logo, img[alt='YouTube']",
+            "searchForm": "form[id='search-form'], ytd-searchbox form",
+            "searchInput": "input[id='search'], input[name='search_query']"
+          }
+        },
+        {
+          "id": "watch",
+          "label": "YouTube Watch",
+          "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+          "cdxUrl": "https://www.youtube.com/watch*",
+          "selectors": {
+            "masthead": "#masthead, ytd-masthead, .masthead",
+            "logo": "#logo, ytd-logo, img[alt='YouTube']",
+            "player": "#movie_player, .html5-video-player"
+          }
+        },
+        {
+          "id": "results",
+          "label": "YouTube Search Results",
+          "url": "https://www.youtube.com/results?search_query=classic+youtube",
+          "cdxUrl": "https://www.youtube.com/results*",
+          "selectors": {
+            "masthead": "#masthead, ytd-masthead, .masthead",
+            "logo": "#logo, ytd-logo, img[alt='YouTube']",
+            "searchForm": "form[id='search-form'], ytd-searchbox form",
+            "searchInput": "input[id='search'], input[name='search_query']",
+            "results": "#results, ytd-search, .results"
+          }
+        }
+      ]
+    },
+    {
+      "domain": "facebook.com",
+      "enabled": false,
+      "label": "Facebook (ready for the next domain list)",
+      "origins": ["https://www.facebook.com/*", "https://facebook.com/*"],
+      "adapter": null,
+      "logoSelectors": ["img[alt='Facebook']", "svg[aria-label='Facebook']"],
+      "pages": [
+        {
+          "id": "home",
+          "label": "Facebook Home",
+          "url": "https://www.facebook.com/",
+          "selectors": {
+            "masthead": "#blueBar, [role='banner']",
+            "logo": "img[alt='Facebook'], svg[aria-label='Facebook']"
+          }
+        }
+      ]
+    }
+  ]
+}

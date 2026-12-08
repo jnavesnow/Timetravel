@@ -1,0 +1,1676 @@
+{
+  "generatedAt": "2026-11-29T04:23:20.972Z",
+  "year": 2008,
+  "source": "Wayback Machine id_ raw captures with neighbor-year CDX fallback",
+  "mode": "live-cdx+id_",
+  "pages": [
+    {
+      "id": "home",
+      "original": "http://www.youtube.com/",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/www.youtube.com/",
+      "timestamp": "20080102194449",
+      "fetchMode": "live-id_",
+      "sha256": "7ae1732d6b6457aaee509e74d6ecefb158ff61a703f307f8c2e25a0a8ea3d6bc",
+      "bytes": 67999,
+      "neighborYearFallback": false,
+      "file": "templates/youtube_2008_raw.html"
+    },
+    {
+      "id": "watch",
+      "original": "http://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "archiveUrl": "https://web.archive.org/web/20080515070134id_/http://youtube.com/watch?v=jNQXAC9IVRw",
+      "timestamp": "20080515070134",
+      "fetchMode": "live-id_",
+      "sha256": "79dfd086f024b28af4d0c5f8c5f0c9629202dabda106192c8bb32f9758f179ca",
+      "bytes": 91280,
+      "neighborYearFallback": false,
+      "file": "templates/watch_2008_raw.html"
+    }
+  ],
+  "assets": [
+    {
+      "original": "http://www.youtube.com/img/pixel.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/pixel.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/pixel.gif",
+      "sha256": "548f2d6f4d0d820c6c5ffbeffcbd7f0e73193e2932eefe542accc84762deec87",
+      "bytes": 43,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "548f2d6f4d0d": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/css/base_all_yts1198098304.css",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/css/base_all_yts1198098304.css",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/base_all_yts1198098304.css",
+      "sha256": "34cca0f47c80c6a88b1e110e1bd36e35b3ae404d2e4287f615a6b717251844f8",
+      "bytes": 85199,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "34cca0f47c80": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/favicon.ico",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/favicon.ico",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/favicon.ico",
+      "sha256": "6520f4dd2cc885461e004f83ba4edcf49a08ff9be96e5a58764cd65a5cac3cbb",
+      "bytes": 1150,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "6520f4dd2cc8": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/XD1Sw2J6t8I/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/XD1Sw2J6t8I/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default.jpg",
+      "sha256": "ca9860c9813d394716c34e0c69abf5250c3582d55334c4adb13b0aca62b75afb",
+      "bytes": 3561,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "ca9860c9813d": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/w_aCvGUI-Hc/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/w_aCvGUI-Hc/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_2.jpg",
+      "sha256": "c728e9a507c05a8a2bed039fc83d06f7ed962c547c4db3eee15e29914396ca6e",
+      "bytes": 2541,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "c728e9a507c0": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/D_hVhcjwEO0/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/D_hVhcjwEO0/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_3.jpg",
+      "sha256": "46cfd254a897bb3d7ba9d73ebe0b87db8d36e833adae740eca82b3fd1fe753c4",
+      "bytes": 2191,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "46cfd254a897": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/7bSbn-1FWok/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/7bSbn-1FWok/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_3.jpg",
+      "sha256": "131823bb7ba9db212db8059ca7c64c67392b116eef70f0aa952692386c8563d8",
+      "bytes": 3523,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "131823bb7ba9": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/ukythkK4EPQ/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/ukythkK4EPQ/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_4.jpg",
+      "sha256": "88ab129bf8b184442cc4840bf928d403ea3b07c97d813dd11ecc73c184015852",
+      "bytes": 3606,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "88ab129bf8b1": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/CtQjOkL6YlM/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/CtQjOkL6YlM/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_5.jpg",
+      "sha256": "1c173fe6f183439603eafd21fbcde19da596b36f2fac49a3323f1151009141e6",
+      "bytes": 4235,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "1c173fe6f183": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/p21nZmtq56M/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/p21nZmtq56M/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_6.jpg",
+      "sha256": "0c2e2d3d6e308d95af6793efd9c435e5f8d27f05d48b0089c6ff9a17c4727a85",
+      "bytes": 2972,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "0c2e2d3d6e30": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/GVI9oPzmWH4/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/GVI9oPzmWH4/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_7.jpg",
+      "sha256": "7f6f921f31a67b882b38fb7ec223fa3eb5963385f7ca3f4687aeb21b720886e1",
+      "bytes": 3095,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "7f6f921f31a6": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/1eOu-jVuuxo/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/1eOu-jVuuxo/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_8.jpg",
+      "sha256": "970305d268b542fe46cdebded3b694a912f7cbfc52bcc4a021233404a6fee456",
+      "bytes": 3316,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "970305d268b5": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/DHVQ5gTaQ1k/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/DHVQ5gTaQ1k/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_9.jpg",
+      "sha256": "d20ae9d75a44041b915ba639fb91399997b89446a00e2ec96ea001b2cc061b8f",
+      "bytes": 3064,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "d20ae9d75a44": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/W3Mad7Ymj50/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/W3Mad7Ymj50/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_10.jpg",
+      "sha256": "b77fcd92fc71a76bf018e051b79f3c616fb0ba3f30ff7b216f2b23031b12fbff",
+      "bytes": 2669,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b77fcd92fc71": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/-vq0lBK0py8/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/-vq0lBK0py8/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_11.jpg",
+      "sha256": "0e978b020d598d055bd198ada333554d20d35cdb9c39c1328135ac42afde1f41",
+      "bytes": 3976,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "0e978b020d59": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/XHbYTm8U1v8/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/XHbYTm8U1v8/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_12.jpg",
+      "sha256": "2bb6ab0b4ca29aa449723d5acc52b2ee3fefa0a76c529f8e59ba4718f15fd02c",
+      "bytes": 3430,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "2bb6ab0b4ca2": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/spsiTo4BAiY/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/spsiTo4BAiY/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_13.jpg",
+      "sha256": "518c04dc6aa9fb8c909e8ca77c2e5ae23425dc064ede2c1ee8ca3825a716cce4",
+      "bytes": 4048,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "518c04dc6aa9": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/GY3Fvh3STSo/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/GY3Fvh3STSo/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_14.jpg",
+      "sha256": "2a5cee79e2f9fe82b3be1ced16f7971fb534ddff41d8c1a07845b8c8735f0d2d",
+      "bytes": 3875,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "2a5cee79e2f9": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/btn_home_holiday_card_maker.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/btn_home_holiday_card_maker.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/btn_home_holiday_card_maker.gif",
+      "sha256": "ee11ef7d923cf9b4e82d41213dd19c5f3629249aeea816d05c809e93f087fc1d",
+      "bytes": 8025,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "ee11ef7d923c": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/pic_home_nonprofit_30x37.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/pic_home_nonprofit_30x37.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/pic_home_nonprofit_30x37.gif",
+      "sha256": "9a610d8ba6e96f1500b6e17fe207136e7f41ebf63d98d921450f8117355fc836",
+      "bytes": 1460,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "9a610d8ba6e9": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/vYB7CpwxcUw/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/vYB7CpwxcUw/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_15.jpg",
+      "sha256": "5518b4d59587f3ed9f9efcaede6f51f085e9e49818d400cdcad770763feba81c",
+      "bytes": 3614,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "5518b4d59587": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/pic_home_mobile_30x37.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/pic_home_mobile_30x37.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/pic_home_mobile_30x37.gif",
+      "sha256": "dfda3df0d896a13b42eb389b975283ed2ee76fcb423fa79b39b8b3638546e132",
+      "bytes": 411,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "dfda3df0d896": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/eAhfZUZiwSE/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/eAhfZUZiwSE/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_16.jpg",
+      "sha256": "eaa6e67168814ccf4d4203a326f72fd5a66f7799e3c0f49f96df715de425632a",
+      "bytes": 3403,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "eaa6e6716881": 1
+      }
+    },
+    {
+      "original": "http://img.youtube.com/vi/h0aliiG5bCk/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://img.youtube.com/vi/h0aliiG5bCk/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_16.jpg",
+      "sha256": "04c3818d42f7e1b7d3d4fd056041ffe7e09ad7f06aa0ad92e10a04451c7881a3",
+      "bytes": 3615,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "04c3818d42f7": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/master.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/master.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/master.gif",
+      "sha256": "d7ec3005d27b5230e8abd62c25df301ba822fc339a8c5714acab5b95c73bd198",
+      "bytes": 18399,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "d7ec3005d27b": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/favicon-vfl1123.ico",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/favicon-vfl1123.ico",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/favicon-vfl1123.ico",
+      "sha256": "6520f4dd2cc885461e004f83ba4edcf49a08ff9be96e5a58764cd65a5cac3cbb",
+      "bytes": 1150,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "6520f4dd2cc8": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/css/base_all-vfl40247.css",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/css/base_all-vfl40247.css",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/base_all-vfl40247.css",
+      "sha256": "6f8d012288573daa1ea8abc8987afeb576862ff5e1ec43d8f1cf0a59167e148b",
+      "bytes": 101013,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "6f8d01228857": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/pixel-vfl73.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/img/pixel-vfl73.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/pixel-vfl73.gif",
+      "sha256": "548f2d6f4d0d820c6c5ffbeffcbd7f0e73193e2932eefe542accc84762deec87",
+      "bytes": 43,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "548f2d6f4d0d": 1
+      }
+    },
+    {
+      "original": "http://i.ytimg.com/vi/l2lnMbnBzuM/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://i.ytimg.com/vi/l2lnMbnBzuM/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_17.jpg",
+      "sha256": "3f42f2f775af0254d354af51a76946fb1ec173ab7ec35c967b9ff9d42b1e33e0",
+      "bytes": 2530,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "3f42f2f775af": 1
+      }
+    },
+    {
+      "original": "http://i.ytimg.com/vi/nssfmTo7SZg/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://i.ytimg.com/vi/nssfmTo7SZg/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_18.jpg",
+      "sha256": "4696699988ad7854e458b9be8971fd7e552f664b90f5de9fafbf869804b815d2",
+      "bytes": 2314,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "4696699988ad": 1
+      }
+    },
+    {
+      "original": "http://i.ytimg.com/vi/-goXKtd6cPo/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://i.ytimg.com/vi/-goXKtd6cPo/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_19.jpg",
+      "sha256": "1ca2e5fd271ab4f94abf08384eecb8cc809c513b4c4570823dc60dadb355c897",
+      "bytes": 3482,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "1ca2e5fd271a": 1
+      }
+    },
+    {
+      "original": "http://i.ytimg.com/vi/JJvQirhj7k4/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://i.ytimg.com/vi/JJvQirhj7k4/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_20.jpg",
+      "sha256": "fc005843fbac0d6838b411a4d6ef5fc95910f8c909fff3ad349f1da763a633cf",
+      "bytes": 3802,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "fc005843fbac": 1
+      }
+    },
+    {
+      "original": "http://i.ytimg.com/vi/jNQXAC9IVRw/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://i.ytimg.com/vi/jNQXAC9IVRw/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_21.jpg",
+      "sha256": "b7d587d7977d1084bc20fe27c75252d160508d77cd4711a614e87b07f4c4eb3d",
+      "bytes": 4709,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b7d587d7977d": 1
+      }
+    },
+    {
+      "original": "http://s3.ytimg.com/vi/fU-uzSebLYM/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s3.ytimg.com/vi/fU-uzSebLYM/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_22.jpg",
+      "sha256": "9fc0ce0c9de395ca6de3d4f89d195997e416f5c088669f868c3a0904e41d5955",
+      "bytes": 4734,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "9fc0ce0c9de3": 1
+      }
+    },
+    {
+      "original": "http://i.ytimg.com/vi/x2NQiVcdZRY/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://i.ytimg.com/vi/x2NQiVcdZRY/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_23.jpg",
+      "sha256": "6f632e62a1c8fc742da02c8c770ab4c633e0ede67f395a54767d8f6558d01890",
+      "bytes": 3654,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "6f632e62a1c8": 1
+      }
+    },
+    {
+      "original": "http://i.ytimg.com/vi/lWMuJ1M24LY/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://i.ytimg.com/vi/lWMuJ1M24LY/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_24.jpg",
+      "sha256": "7b42d8fd8425de948536f2837a0b5ccdc95685372ecebad8177e6f591ef6b288",
+      "bytes": 3150,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "7b42d8fd8425": 1
+      }
+    },
+    {
+      "original": "http://i.ytimg.com/vi/I8NuHDYCqac/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://i.ytimg.com/vi/I8NuHDYCqac/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_25.jpg",
+      "sha256": "679d1348b2d18a77d57e965d0de6740b30045da4e3763b5d5be351a65b8c74ef",
+      "bytes": 4080,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "679d1348b2d1": 1
+      }
+    },
+    {
+      "original": "http://i.ytimg.com/vi/Vgg_acAur4c/default.jpg",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://i.ytimg.com/vi/Vgg_acAur4c/default.jpg",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/default_26.jpg",
+      "sha256": "4e7ed0b025aa4e22657b59860967dfec057d30008630b4af281c397f21ebe3a8",
+      "bytes": 3287,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "4e7ed0b025aa": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/tab_grad_norm.png",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/tab_grad_norm.png",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/tab_grad_norm.png",
+      "sha256": "fed6d50b6f53c32d27f32b50efb24204f490c6156e54d261869410a17a51f7bb",
+      "bytes": 2821,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "fed6d50b6f53": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/pic_yellow_top_300x500.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/pic_yellow_top_300x500.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/pic_yellow_top_300x500.gif",
+      "sha256": "4d8a567ac64b8869287530acc280181c9e9da28684188fd43582495c2a4678c4",
+      "bytes": 1803,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "4d8a567ac64b": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/pic_blue_top_300x400.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/pic_blue_top_300x400.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/pic_blue_top_300x400.gif",
+      "sha256": "0d7328b6cf9752cc073c163476cbff0b4d430e4e8f73deb0d5b43a3baf8a5583",
+      "bytes": 1523,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "0d7328b6cf97": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/selected_tab.png",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/selected_tab.png",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/selected_tab.png",
+      "sha256": "4215125f1623f7b54503cadd16e99786d0eb32492a41164841a7a0d3dc7c4d95",
+      "bytes": 2831,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "4215125f1623": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/master_old.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/master_old.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/master_old.gif",
+      "sha256": "1c7d26a6618dbc9accabfaee2a1077820913aa1c8147ac881fc7d576d5ffd3ce",
+      "bytes": 15388,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "1c7d26a6618d": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/pic_postsignup_picks_790x155.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/pic_postsignup_picks_790x155.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/pic_postsignup_picks_790x155.gif",
+      "sha256": "f674d41b668c15bb55622c55d314ed6ac8b5d087e4ac217e787043326518bed9",
+      "bytes": 7653,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "f674d41b668c": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/pic_postsignup_partners_790x155.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/pic_postsignup_partners_790x155.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/pic_postsignup_partners_790x155.gif",
+      "sha256": "c274ca17ab036a564d792325ed215d84d0eb43aa4a82fc2e313815876b897cf6",
+      "bytes": 7452,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "c274ca17ab03": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/pic_mobilebtn_top_265x30.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/pic_mobilebtn_top_265x30.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/pic_mobilebtn_top_265x30.gif",
+      "sha256": "bcc3aa68f61d748272e0836e6b28a9daf79314315acb43d7a827a531306d1a64",
+      "bytes": 1972,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "bcc3aa68f61d": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/pic_mobilebtn_top_225x30.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/pic_mobilebtn_top_225x30.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/pic_mobilebtn_top_225x30.gif",
+      "sha256": "d2edce8c316d063e276a42865a6ddf08492b798f69b9659f0a0d1b3fcdf2eaef",
+      "bytes": 1922,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "d2edce8c316d": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/pic_white_top_300x400.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/pic_white_top_300x400.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/pic_white_top_300x400.gif",
+      "sha256": "1cde02aaad68506b407e764955f369cf4ca9bf8325b2bdad89a2369d67600c36",
+      "bytes": 1292,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "1cde02aaad68": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/arrowRight.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/arrowRight.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/arrowRight.gif",
+      "sha256": "9a26681771d91a41ddfdc9c41474c7c442843e7bcabe806b19bb25709d38453f",
+      "bytes": 168,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "9a26681771d9": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/arrowDown.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/arrowDown.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/arrowDown.gif",
+      "sha256": "accd1fac87e2518e2271c0dd53a161b5a5f5fbd7430e6d63fd88aa6fc1dd9a3a",
+      "bytes": 164,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "accd1fac87e2": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/table_results_selected_bg.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/table_results_selected_bg.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/table_results_selected_bg.gif",
+      "sha256": "86c83088d46082225583ef6b6c49a85e644825d8aa0b30fe01b65b897547b3b2",
+      "bytes": 501,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "86c83088d460": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/pic_stackgroup_97x97.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/pic_stackgroup_97x97.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/pic_stackgroup_97x97.gif",
+      "sha256": "d3cf3861cccea9bf98f1192e23f44e745b0f9e6f792bc017f9f41feb552dd6f8",
+      "bytes": 1189,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "d3cf3861ccce": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/table_results_bg.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/table_results_bg.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/table_results_bg.gif",
+      "sha256": "4cf4e617a9f20fa4b74da59d26f0857f17a443b5476557d1f75a3096cd0c25d6",
+      "bytes": 652,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "4cf4e617a9f2": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/pic_stackplaylists_130x82.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/pic_stackplaylists_130x82.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/pic_stackplaylists_130x82.gif",
+      "sha256": "2f602cbc6e022406106673ccbb6ddb69222863461d1beba50636a765d05463e6",
+      "bytes": 348,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "2f602cbc6e02": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/dropdown.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/dropdown.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/dropdown.gif",
+      "sha256": "b0cb3cf5196ed5668d8b22f69c9d39f7dd3f7ec4a66ac280223c4d24549c0950",
+      "bytes": 519,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "b0cb3cf5196e": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/flags/flags.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/flags/flags.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/flags.gif",
+      "sha256": "a9df001da8e6d4484f8521d3bb977910f36cd689f019c99132bbbd76fe14b062",
+      "bytes": 2848,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "a9df001da8e6": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/btn_vscroll_18x106.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/btn_vscroll_18x106.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/btn_vscroll_18x106.gif",
+      "sha256": "dcd936cf4f681bb26b3df5c157b7cb97aeae196f21927164a6fa2bb9fc7b5a63",
+      "bytes": 2749,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "dcd936cf4f68": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/TableArrowWhite.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/TableArrowWhite.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/TableArrowWhite.gif",
+      "sha256": "cfec8de52da6f9d3ca300d62b1e1cdc36e6d56e14a8119efdec500b766f0eb51",
+      "bytes": 2056,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "cfec8de52da6": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/icn_star_16x20.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/icn_star_16x20.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/icn_star_16x20.gif",
+      "sha256": "26a2ad6c5683635b3ba7a85acf3fe96a2fb991bfa632e1004f0326ab6ca75e78",
+      "bytes": 488,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "26a2ad6c5683": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/profile.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/profile.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/profile.gif",
+      "sha256": "707b50fcbc536b3b89c63df279a8244b2b65afb300043e24d63d2d275dcf8b1b",
+      "bytes": 5011,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "707b50fcbc53": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/TableArrow.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/TableArrow.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/TableArrow.gif",
+      "sha256": "939f9322abe55d42a43a9badb8aab5b4e4832e816d19d7d84fb679df7658cfb8",
+      "bytes": 598,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "939f9322abe5": 1
+      }
+    },
+    {
+      "original": "http://www.youtube.com/img/rss_icn.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://www.youtube.com/img/rss_icn.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/rss_icn.gif",
+      "sha256": "c8b9eac2cae0ac8da6f05d6b7cbf41584b0d091d5856018d0989d843e32d5fa4",
+      "bytes": 1037,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "c8b9eac2cae0": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/master-vfl39932.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/img/master-vfl39932.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/master-vfl39932.gif",
+      "sha256": "2bdf302f6bc09c0da1c27207b53df7fccca570c8d07407a93ae047280ed6b18c",
+      "bytes": 29940,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "2bdf302f6bc0": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/earthday-vfl37822.png",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/img/earthday-vfl37822.png",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/earthday-vfl37822.png",
+      "sha256": "41c992ba0bf14a007e0faafe82f57c4f438078143e6e68ca83279652920da358",
+      "bytes": 13585,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "41c992ba0bf1": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/pic_blue_top_300x400-vfl30243.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/img/pic_blue_top_300x400-vfl30243.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/pic_blue_top_300x400-vfl30243.gif",
+      "sha256": "0d7328b6cf9752cc073c163476cbff0b4d430e4e8f73deb0d5b43a3baf8a5583",
+      "bytes": 1523,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "0d7328b6cf97": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/btn_gradient_orange_1x23-vfl29294.png",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/img/btn_gradient_orange_1x23-vfl29294.png",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/btn_gradient_orange_1x23-vfl29294.png",
+      "sha256": "258f2ac9cd9af1c8bb930310405ef1d14e2aee36a3be36ce5967f70613473733",
+      "bytes": 202,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "258f2ac9cd9a": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/btn_gradient_grey_1x23-vfl34546.png",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/img/btn_gradient_grey_1x23-vfl34546.png",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/btn_gradient_grey_1x23-vfl34546.png",
+      "sha256": "72a195235a6bc01ee1e885fe03a32b0d452cca7c773295e905b2b1bc46bf2cfd",
+      "bytes": 234,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "72a195235a6b": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/flags/flags-vfl39131.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/img/flags/flags-vfl39131.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/flags-vfl39131.gif",
+      "sha256": "e975f6ec8750c7670217259c13f9e0ab8da4d1c7962f96b5e17915cb77fd0ff5",
+      "bytes": 3109,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "e975f6ec8750": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/btn_vscroll_18x106-vfl28566.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/img/btn_vscroll_18x106-vfl28566.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/btn_vscroll_18x106-vfl28566.gif",
+      "sha256": "dcd936cf4f681bb26b3df5c157b7cb97aeae196f21927164a6fa2bb9fc7b5a63",
+      "bytes": 2749,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "dcd936cf4f68": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/but-bck-vfl33160.png",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/img/but-bck-vfl33160.png",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/but-bck-vfl33160.png",
+      "sha256": "91cf7f1e90c2faf85c0454c69f732f7dc9c6d536b67e79afb078c6fbb8525931",
+      "bytes": 162,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "91cf7f1e90c2": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/TableArrow-vfl28566.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/img/TableArrow-vfl28566.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/TableArrow-vfl28566.gif",
+      "sha256": "939f9322abe55d42a43a9badb8aab5b4e4832e816d19d7d84fb679df7658cfb8",
+      "bytes": 598,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "939f9322abe5": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/TableArrowWhite-vfl28566.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/img/TableArrowWhite-vfl28566.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/TableArrowWhite-vfl28566.gif",
+      "sha256": "cfec8de52da6f9d3ca300d62b1e1cdc36e6d56e14a8119efdec500b766f0eb51",
+      "bytes": 2056,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "cfec8de52da6": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/sharing_icons-vfl40146.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/img/sharing_icons-vfl40146.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/sharing_icons-vfl40146.gif",
+      "sha256": "36fe9bd49d214e63177664ea4095c9c4d70c5426add65279430d034163337678",
+      "bytes": 10763,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "36fe9bd49d21": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/arrow_dropdown-vfl29016.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/img/arrow_dropdown-vfl29016.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/arrow_dropdown-vfl29016.gif",
+      "sha256": "ef16a3f4c98d74ce6de78837c9cf82e64cf372dd6037f2efcd4fb1833aea1935",
+      "bytes": 114,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "ef16a3f4c98d": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/profile-vfl30243.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/img/profile-vfl30243.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/profile-vfl30243.gif",
+      "sha256": "707b50fcbc536b3b89c63df279a8244b2b65afb300043e24d63d2d275dcf8b1b",
+      "bytes": 5011,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "707b50fcbc53": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/pic_yellow_top_300x1000-vfl34178.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/img/pic_yellow_top_300x1000-vfl34178.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/pic_yellow_top_300x1000-vfl34178.gif",
+      "sha256": "18a415d8046ddc706c375bb86ead74d735e9adce836dd9c8debb52aeeba1486c",
+      "bytes": 2760,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "18a415d8046d": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/embed_selection-vfl29294.png",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/img/embed_selection-vfl29294.png",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/embed_selection-vfl29294.png",
+      "sha256": "05bb82fc31a5d3abe3a00c386595585464e58cca23c2a3baab4e5fd0af969dba",
+      "bytes": 2056,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "05bb82fc31a5": 1
+      }
+    },
+    {
+      "original": "http://s.ytimg.com/yt/img/stars_promo_bg-vfl33287.gif",
+      "archiveUrl": "https://web.archive.org/web/20080102194449id_/http://s.ytimg.com/yt/img/stars_promo_bg-vfl33287.gif",
+      "timestamp": "20080102194449",
+      "modifier": "id_",
+      "file": "assets/2008/stars_promo_bg-vfl33287.gif",
+      "sha256": "9c9f7d03ae75948f8943e27209b332b5379bccb0e181d8b31f67a5de835ae5b5",
+      "bytes": 73,
+      "sourcePage": "home+watch",
+      "status": "fetched",
+      "provenance": "wayback-id_",
+      "neighborYearFallback": false,
+      "crossReferenced": false,
+      "timestampsTried": [
+        "20080102194449"
+      ],
+      "occurrenceCount": 1,
+      "hashDistribution": {
+        "9c9f7d03ae75": 1
+      }
+    }
+  ],
+  "failures": [],
+  "seed": {
+    "file": "content-pipe/seed_data_2008.json",
+    "featured": 10,
+    "related": 14
+  }
+}

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Timetravel</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="head">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">◀</span>
+      <div>
+        <h1>Timetravel</h1>
+        <p>YouTube &amp; Google, as they used to be.</p>
+      </div>
+    </div>
+    <span id="pageBadge" class="badge">2007</span>
+  </header>
+
+  <main>
+    <section class="group" aria-labelledby="timeHeading">
+      <div class="group-title">
+        <h2 id="timeHeading">Time machine</h2>
+        <span class="hint">2005 — 2016</span>
+      </div>
+
+      <div class="year-panel">
+        <div class="year-readout">
+          <strong id="yearValue">2007</strong>
+          <span id="eraBadge" class="era-badge">2007 Broadcast Yourself</span>
+        </div>
+        <input
+          id="yearSlider"
+          class="year-slider"
+          type="range"
+          min="2005"
+          max="2016"
+          step="1"
+          value="2007"
+          aria-label="Timetravel year"
+        />
+        <div class="slider-ticks" aria-hidden="true">
+          <span>2005</span><span>2008</span><span>2011</span><span>2014</span><span>2016</span>
+        </div>
+        <label class="field-row" for="captureDate">
+          <span>Capture date</span>
+          <input id="captureDate" type="date" min="1995-01-01" max="2016-12-31" value="2007-01-01" />
+        </label>
+      </div>
+
+      <label class="option" for="enabledToggle">
+        <span class="option-copy">
+          <strong>Enable Timetravel</strong>
+          <small>Replace modern sites with era-accurate shells</small>
+        </span>
+        <input type="checkbox" id="enabledToggle" class="switch-input" />
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+    </section>
+
+    <section class="group" aria-labelledby="filtersHeading">
+      <div class="group-title"><h2 id="filtersHeading">Options</h2></div>
+
+      <label class="option" for="eraFilterEnabled">
+        <span class="option-copy">
+          <strong>Era Content Only</strong>
+          <small id="beforeHint">Google: 1995–2007 only · YouTube: before:2008-01-01</small>
+        </span>
+        <input type="checkbox" id="eraFilterEnabled" class="switch-input" />
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+
+      <label class="option" for="classicScrubberEnabled">
+        <span class="option-copy">
+          <strong>Classic player chrome</strong>
+          <small>Era-matched controls on the live player</small>
+        </span>
+        <input type="checkbox" id="classicScrubberEnabled" class="switch-input" />
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+
+      <label class="option" for="rawTemplatesEnabled">
+        <span class="option-copy">
+          <strong>Raw archived structure</strong>
+          <small>Inject live data into baked Wayback slots</small>
+        </span>
+        <input type="checkbox" id="rawTemplatesEnabled" class="switch-input" />
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+
+      <div class="subhead">Archive fallback waterfall</div>
+      <label class="option option--compact" for="providerWayback">
+        <span class="option-copy"><strong>Wayback Machine</strong><small>CDX + raw id_ assets</small></span>
+        <input type="checkbox" id="providerWayback" class="switch-input" />
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+      <label class="option option--compact" for="providerArchiveToday">
+        <span class="option-copy"><strong>archive.today</strong><small>archive.ph / archive.is / archive.today</small></span>
+        <input type="checkbox" id="providerArchiveToday" class="switch-input" />
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+      <label class="option option--compact" for="providerGhostarchive">
+        <span class="option-copy"><strong>Ghostarchive</strong><small>Second fallback provider</small></span>
+        <input type="checkbox" id="providerGhostarchive" class="switch-input" />
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+      <label class="option option--compact" for="providerMementoweb">
+        <span class="option-copy"><strong>Memento TimeGate</strong><small>Final fallback provider</small></span>
+        <input type="checkbox" id="providerMementoweb" class="switch-input" />
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+
+      <label class="field-row" for="viewportSelect">
+        <span>Reference viewport</span>
+        <select id="viewportSelect">
+          <option value="auto-era">Auto-Era (by year)</option>
+          <option value="640x480">640 × 480</option>
+          <option value="800x600">800 × 600</option>
+          <option value="1024x768">1024 × 768</option>
+          <option value="1280x1024">1280 × 1024</option>
+          <option value="custom">Custom W × H</option>
+        </select>
+      </label>
+      <div id="customViewportFields" class="custom-viewport" hidden>
+        <label class="field-row" for="customViewportWidth">
+          <span>Width</span><input id="customViewportWidth" type="number" min="320" max="4096" value="1024" />
+        </label>
+        <label class="field-row" for="customViewportHeight">
+          <span>Height</span><input id="customViewportHeight" type="number" min="320" max="4096" value="768" />
+        </label>
+      </div>
+    </section>
+
+    <section class="group" aria-labelledby="compareHeading">
+      <div class="group-title"><h2 id="compareHeading">Compare captures</h2></div>
+      <label class="option" for="compareModeEnabled">
+        <span class="option-copy">
+          <strong>Compare Mode</strong>
+          <small>Two captures in identical locked viewports</small>
+        </span>
+        <input type="checkbox" id="compareModeEnabled" class="switch-input" />
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+      <label class="field-row" for="compareModeLayout">
+        <span>Compare layout</span>
+        <select id="compareModeLayout">
+          <option value="side-by-side">Side-by-Side</option>
+          <option value="split-curtain">Split-Curtain Slider</option>
+          <option value="onion-skin">Onion-Skin Overlay</option>
+        </select>
+      </label>
+      <label class="field-row" for="compareTarget">
+        <span>Museum reference URL</span>
+        <input id="compareTarget" type="url" placeholder="https://…" />
+      </label>
+      <button id="openArchiveLab" class="primary-button" type="button">Open Capture Lab</button>
+    </section>
+  </main>
+
+  <footer>
+    <span id="status" class="status" role="status">Ready</span>
+    <span class="assets-note">Pre-baked Wayback assets</span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

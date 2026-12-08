@@ -1,0 +1,14 @@
+# Dependencies (restore with `npm install`)
+node_modules/
+
+# Generated output: previews, renders and the Wayback download cache
+# (scripts/extract_player_assets.mjs re-fetches build/player_real_src/).
+build/
+
+# Local / OS noise
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.claude/settings.local.json

@@ -1,0 +1,6 @@
+/* Exact typography tokens harvested from 2009 archived YouTube pages/CSS. */
+:root {
+  --tt-font-stack: arial, helvetica, sans-serif;
+  --tt-body-font-size: 11px;
+  --tt-body-line-height: 14px;
+}

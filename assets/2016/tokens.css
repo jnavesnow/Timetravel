@@ -1,0 +1,10 @@
+/* Timetravel pure-CSS token recreation for 2016 YouTube. */
+:root {
+  --tt-red: #ff0000;
+  --tt-red-dark: #cc181e;
+  --tt-gold: #f1f1f1;
+  --tt-link: #065fd4;
+  --tt-paper: #ffffff;
+  --tt-border: #cccccc;
+  --tt-font: Arial, Helvetica, sans-serif;
+}

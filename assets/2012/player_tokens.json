@@ -1,0 +1,193 @@
+{
+  "era": 2012,
+  "harvestedCssFiles": 3,
+  "colors": [
+    {
+      "token": "#fff",
+      "uses": 620
+    },
+    {
+      "token": "#ccc",
+      "uses": 252
+    },
+    {
+      "token": "#333",
+      "uses": 232
+    },
+    {
+      "token": "#666",
+      "uses": 197
+    },
+    {
+      "token": "#000",
+      "uses": 181
+    },
+    {
+      "token": "#ffffff",
+      "uses": 140
+    },
+    {
+      "token": "#999",
+      "uses": 117
+    },
+    {
+      "token": "#e0e0e0",
+      "uses": 86
+    },
+    {
+      "token": "#aaa",
+      "uses": 69
+    },
+    {
+      "token": "#ddd",
+      "uses": 68
+    },
+    {
+      "token": "#f0f0f0",
+      "uses": 66
+    },
+    {
+      "token": "#efefef",
+      "uses": 62
+    },
+    {
+      "token": "#852f2b",
+      "uses": 62
+    },
+    {
+      "token": "#bc403a",
+      "uses": 56
+    },
+    {
+      "token": "#555",
+      "uses": 54
+    },
+    {
+      "token": "#dcdcdc",
+      "uses": 50
+    },
+    {
+      "token": "#eee",
+      "uses": 50
+    },
+    {
+      "token": "#304ea6",
+      "uses": 46
+    },
+    {
+      "token": "#3a6730",
+      "uses": 44
+    },
+    {
+      "token": "#111",
+      "uses": 42
+    },
+    {
+      "token": "#1c62b9",
+      "uses": 42
+    },
+    {
+      "token": "#bbb",
+      "uses": 41
+    },
+    {
+      "token": "#777",
+      "uses": 36
+    },
+    {
+      "token": "#ebebeb",
+      "uses": 32
+    },
+    {
+      "token": "#630",
+      "uses": 32
+    },
+    {
+      "token": "#feed",
+      "uses": 32
+    },
+    {
+      "token": "#cccccc",
+      "uses": 30
+    },
+    {
+      "token": "#6683b3",
+      "uses": 30
+    },
+    {
+      "token": "#6891e7",
+      "uses": 30
+    },
+    {
+      "token": "#72b962",
+      "uses": 30
+    },
+    {
+      "token": "#03c",
+      "uses": 28
+    },
+    {
+      "token": "#5b982d",
+      "uses": 28
+    },
+    {
+      "token": "#707070",
+      "uses": 28
+    },
+    {
+      "token": "#e0e0e6",
+      "uses": 28
+    },
+    {
+      "token": "#848484",
+      "uses": 28
+    },
+    {
+      "token": "#343436",
+      "uses": 28
+    },
+    {
+      "token": "#1b1b1b",
+      "uses": 28
+    },
+    {
+      "token": "#849fc2",
+      "uses": 26
+    },
+    {
+      "token": "#a1a1a1",
+      "uses": 26
+    },
+    {
+      "token": "#f6f6f6",
+      "uses": 24
+    }
+  ],
+  "gradients": [
+    "linear-gradient(center bottom,#d9d9d9 0%,#f0f0f0 40%)",
+    "linear-gradient(top,#ffffff,#efefef)",
+    "linear-gradient(top,#ffffff,#ebebeb)",
+    "linear-gradient(top,#cccccc,#ffffff)",
+    "linear-gradient(top,#595959,#a6a6a6)",
+    "linear-gradient(top,#f8fafd,#c3d5f1)",
+    "linear-gradient(top,#a3b5da,#ffffff)",
+    "linear-gradient(top,#fff9c1,#fed81c)",
+    "linear-gradient(top,#ffe667,#ffffff)",
+    "linear-gradient(top,#83a1d1,#2b59b2)",
+    "linear-gradient(top,#9abdf5,#2b59b2)",
+    "linear-gradient(top,#2b59b2,#9abdf5)",
+    "linear-gradient(top,#7fbb54,#5b982d)",
+    "linear-gradient(top,#93da60,#5b982d)",
+    "linear-gradient(top,#5b982d,#93da60)",
+    "linear-gradient(top,#c3d67d 0%,#90b30e 100%)",
+    "linear-gradient(top,#d9ed8b 0%,#a6cc10 100%)",
+    "linear-gradient(top,#fefefe 0,#f6f6f6 100%)",
+    "linear-gradient(to bottom,#fefefe 0,#f6f6f6 100%)",
+    "linear-gradient(top,#2c2c2c 0,#4d4d4d 100%)",
+    "linear-gradient(to bottom,#2c2c2c 0,#4d4d4d 100%)",
+    "linear-gradient(left,rgba(235,235,235,1) 0,rgba(246,246,246,0) 100%)",
+    "linear-gradient(to right,rgba(235,235,235,1) 0,rgba(246,246,246,0) 100%)",
+    "linear-gradient(right,rgba(235,235,235,1) 0,rgba(246,246,246,0) 100%)"
+  ],
+  "source": "exact tokens from archived YouTube base/watch/www-core/player CSS"
+}

@@ -1,0 +1,277 @@
+{
+  "year": 2007,
+  "generatedAt": "2026-11-27T06:42:29.933Z",
+  "sourceCssCount": 5,
+  "htmlSourceCount": 10,
+  "sourceCssFiles": [
+    {
+      "url": "http://www.youtube.com/css/watch_yts1165475067.css",
+      "archiveUrl": "https://web.archive.org/web/20070101201116id_/http://www.youtube.com/css/watch_yts1165475067.css",
+      "bytes": 6334
+    },
+    {
+      "url": "http://www.youtube.com/css/watch_yts1165475067.css",
+      "archiveUrl": "https://web.archive.org/web/20070111051739id_/http://www.youtube.com/css/watch_yts1165475067.css",
+      "bytes": 6334
+    },
+    {
+      "url": "http://www.youtube.com/css/watch_yts1165475067.css",
+      "archiveUrl": "https://web.archive.org/web/20070126081016id_/http://www.youtube.com/css/watch_yts1165475067.css",
+      "bytes": 6334
+    },
+    {
+      "url": "http://www.youtube.com/css/styles_yts1172198039.css",
+      "archiveUrl": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css",
+      "bytes": 13328
+    },
+    {
+      "url": "http://www.youtube.com/css/watch_yts1170986901.css",
+      "archiveUrl": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/watch_yts1170986901.css",
+      "bytes": 6484
+    }
+  ],
+  "rawFontFamilyDeclarations": {
+    "counts": [
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "count": 34
+      }
+    ],
+    "examples": [
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20070302092709id_/http://www.youtube.com/css/styles_yts1172198039.css"
+      }
+    ]
+  },
+  "fontSizes": [
+    {
+      "value": "11px",
+      "count": 49
+    },
+    {
+      "value": "10px",
+      "count": 24
+    },
+    {
+      "value": "12px",
+      "count": 23
+    },
+    {
+      "value": "14px",
+      "count": 19
+    },
+    {
+      "value": "13px",
+      "count": 6
+    },
+    {
+      "value": "18px",
+      "count": 4
+    },
+    {
+      "value": "85%",
+      "count": 4
+    }
+  ],
+  "lineHeights": [
+    {
+      "value": "1.4em",
+      "count": 4
+    },
+    {
+      "value": "18px",
+      "count": 4
+    }
+  ],
+  "fontStack": "Arial, Helvetica, sans-serif",
+  "bodyFontSize": "11px",
+  "bodyLineHeight": "1.4em",
+  "eraStack": {
+    "classification": "classic",
+    "expectedFamilies": [
+      "Arial",
+      "Helvetica",
+      "sans-serif"
+    ],
+    "expectedFontSizesPx": [
+      11,
+      12,
+      13
+    ],
+    "fontStack": "Arial, Helvetica, sans-serif",
+    "bodyFontSize": "11px",
+    "bodyLineHeight": "1.4em",
+    "source": {
+      "fontStack": "archived font-family declarations",
+      "bodyFontSize": "archived font-size declarations",
+      "bodyLineHeight": "archived line-height declarations"
+    }
+  }
+}

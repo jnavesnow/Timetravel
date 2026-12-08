@@ -1,0 +1,184 @@
+{
+  "schema": 2,
+  "domain": "youtube.com",
+  "year": 2014,
+  "page": "home",
+  "template": {
+    "path": "assets/sites/youtube.com/2014/templates/home.html",
+    "sha256": "d02e43a21b04d6f3d1bf58033364fd509eda3f15cd99d9d35d33f4ea097ae78f",
+    "timestamp": "20140101000122",
+    "archiveUrl": "https://web.archive.org/web/20140101000122id_/www.youtube.com/",
+    "provenance": "wayback-id_",
+    "styles": "",
+    "bodyAttributes": {
+      "dir": "ltr",
+      "class": "  ltr       site-left-aligned   hitchhiker-enabled    guide-enabled  guide-expanded    flex-width-enabled  ",
+      "id": "body"
+    }
+  },
+  "slots": [
+    {
+      "id": "searchForm",
+      "selector": "form[action='/search'], form[role='search'], form, form[id='search-form'], ytd-searchbox form",
+      "itemSelector": "",
+      "mode": "form",
+      "liveSource": "query",
+      "matchCount": 2,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "searchInput",
+      "selector": "input[name='q'], input[name='search_query'], input[id='search'], input[id='search'], input[name='search_query']",
+      "itemSelector": "",
+      "mode": "value",
+      "liveSource": "query",
+      "matchCount": 1,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "topNav",
+      "selector": "#nav, .nav, nav, table a[class='q']",
+      "itemSelector": "",
+      "mode": "links",
+      "liveSource": "nav",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "masthead",
+      "selector": "#masthead, header, .masthead, ytd-masthead, #masthead, ytd-masthead, .masthead",
+      "itemSelector": "",
+      "mode": "container",
+      "liveSource": "",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "logo",
+      "selector": "#logo, img[alt='Google'], img[alt='YouTube'], a > img[src*='logo'], #logo, ytd-logo, img[alt='YouTube']",
+      "itemSelector": "",
+      "mode": "asset",
+      "liveSource": "logo",
+      "matchCount": 1,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "player",
+      "selector": "#movie_player, .html5-video-player, video, embed, object, #playerDiv",
+      "itemSelector": "",
+      "mode": "preserveLiveNode",
+      "liveSource": "player",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "primaryMedia",
+      "selector": "#movie_player, .html5-video-player, video, embed, object, #playerDiv",
+      "itemSelector": "",
+      "mode": "preserveLiveNode",
+      "liveSource": "player",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "title",
+      "selector": "#video_title, #title, h1, .title",
+      "itemSelector": "",
+      "mode": "text",
+      "liveSource": "info.title",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "description",
+      "selector": "#eow-description, #description, .description",
+      "itemSelector": "",
+      "mode": "text",
+      "liveSource": "info.description",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "feedItems",
+      "selector": "#results, #search, #feed, .vEntry, .hpSVidEntry, ytd-rich-grid-renderer",
+      "itemSelector": ".vEntry, .hpSVidEntry, .g, .tF2Cxc, ytd-rich-item-renderer",
+      "mode": "list",
+      "liveSource": "feed",
+      "fields": {
+        "title": "h3, a, .title, .vEntryTitle",
+        "url": "a[href]",
+        "display": ".metadata, .views, .g",
+        "snippet": ".description, .snippet"
+      },
+      "matchCount": 1,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "results",
+      "selector": "#search, #rso, #results, .srg",
+      "itemSelector": ".g, .tF2Cxc, .MjjYud, .v7W49e, .vEntry",
+      "mode": "list",
+      "liveSource": "results",
+      "fields": {
+        "title": "h3, [role=\"heading\"], a",
+        "url": "a[href]",
+        "display": ".TbwUpd, cite, [data-url]",
+        "snippet": ".st, .aCOpRe, .VwiC3b"
+      },
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "sidebar",
+      "selector": "#rhs, #related, #exRelatedDiv, aside, .related",
+      "itemSelector": ".related-item, .vEntry, .g",
+      "mode": "list",
+      "liveSource": "related",
+      "fields": {
+        "title": "h3, a, .title",
+        "url": "a[href]",
+        "display": ".metadata, .g, cite",
+        "snippet": ".snippet, .description, .st"
+      },
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "comments",
+      "selector": "#commentsDiv, #comments, .comments",
+      "itemSelector": ".commentEntry, .comment",
+      "mode": "list",
+      "liveSource": "comments",
+      "fields": {
+        "title": ".user, a",
+        "text": ".comment, .content, .body",
+        "url": "a[href]"
+      },
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "pagination",
+      "selector": "#navcnt, .pagination",
+      "itemSelector": "",
+      "mode": "links",
+      "liveSource": "pagination",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    }
+  ]
+}

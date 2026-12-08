@@ -1,0 +1,180 @@
+{
+  "era": 2007,
+  "harvestedCssFiles": 3,
+  "palette": {
+    "red": "#cc0000",
+    "dark": "#900000",
+    "gold": "#ffcc00",
+    "blue": "#0033cc",
+    "paper": "#ffffff",
+    "source": " harvested CSS frequency analysis",
+    "playerBar": "silver",
+    "logoStyle": "classic"
+  },
+  "topColours": [
+    {
+      "token": "#ccc",
+      "uses": 42
+    },
+    {
+      "token": "#eee",
+      "uses": 15
+    },
+    {
+      "token": "#ffc",
+      "uses": 15
+    },
+    {
+      "token": "#999999",
+      "uses": 12
+    },
+    {
+      "token": "#03c",
+      "uses": 11
+    },
+    {
+      "token": "#333333",
+      "uses": 10
+    },
+    {
+      "token": "#ffffff",
+      "uses": 10
+    },
+    {
+      "token": "#999",
+      "uses": 9
+    },
+    {
+      "token": "#cccccc",
+      "uses": 9
+    },
+    {
+      "token": "#333",
+      "uses": 7
+    },
+    {
+      "token": "#000",
+      "uses": 7
+    },
+    {
+      "token": "#666",
+      "uses": 6
+    },
+    {
+      "token": "#f6f6f6",
+      "uses": 5
+    },
+    {
+      "token": "#fff",
+      "uses": 5
+    },
+    {
+      "token": "#cfc",
+      "uses": 5
+    },
+    {
+      "token": "#ffe",
+      "uses": 5
+    },
+    {
+      "token": "#fc3",
+      "uses": 5
+    },
+    {
+      "token": "#ffffcc",
+      "uses": 5
+    },
+    {
+      "token": "#444",
+      "uses": 5
+    },
+    {
+      "token": "#ccffff",
+      "uses": 4
+    },
+    {
+      "token": "#ddd",
+      "uses": 4
+    },
+    {
+      "token": "#666666",
+      "uses": 4
+    },
+    {
+      "token": "#cc6633",
+      "uses": 3
+    },
+    {
+      "token": "#e5ecf9",
+      "uses": 3
+    },
+    {
+      "token": "#0033cc",
+      "uses": 2
+    },
+    {
+      "token": "#3366cc",
+      "uses": 2
+    },
+    {
+      "token": "#eeeeee",
+      "uses": 2
+    },
+    {
+      "token": "#ff0000",
+      "uses": 1
+    },
+    {
+      "token": "#cccc66",
+      "uses": 1
+    },
+    {
+      "token": "#555555",
+      "uses": 1
+    },
+    {
+      "token": "#dddddd",
+      "uses": 1
+    },
+    {
+      "token": "#dd8833",
+      "uses": 1
+    },
+    {
+      "token": "#000000",
+      "uses": 1
+    },
+    {
+      "token": "#aa0000",
+      "uses": 1
+    },
+    {
+      "token": "#6d6d6d",
+      "uses": 1
+    }
+  ],
+  "cssCandidateSnapshots": 3,
+  "cssHashes": [
+    {
+      "file": "assets/2005/css/2005_1_watch_yts1165475067.css",
+      "hash": "81fed42bed4214d53a357687e0593fd65b3c9c422fce202b0a3c96da0aa65682",
+      "url": "",
+      "occurrences": 168,
+      "bytes": 6334
+    },
+    {
+      "file": "assets/2007/css/2007_5_styles_yts1172198039.css",
+      "hash": "fe8b25be20a30cf2bb95e8158d6002f63848f92efbb0c5e9c113152d32f8139b",
+      "url": "",
+      "occurrences": 10,
+      "bytes": 13328
+    },
+    {
+      "file": "assets/2007/css/2007_6_watch_yts1170986901.css",
+      "hash": "15c0800f062b4e6840dceab1b69a38b3ffab78b670b934f34a90cfce492609f8",
+      "url": "",
+      "occurrences": 10,
+      "bytes": 6484
+    }
+  ]
+}

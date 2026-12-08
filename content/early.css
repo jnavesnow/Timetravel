@@ -1,0 +1,49 @@
+/* Earliest possible suppression: injected at document_start before YouTube paints. */
+
+html.tt-booting ytd-app,
+html.tt-booting ytd-popup-container,
+html.tt-booting tp-yt-paper-dialog,
+html.tt-booting tp-yt-iron-overlay-backdrop,
+html.tt-booting ytd-consent-bump-v2-lightbox,
+html.tt-booting ytd-watch-flexy,
+html.tt-booting ytd-browse,
+html.tt-booting yt-page-navigation-progress,
+html.tt-era-2007 ytd-app,
+html.tt-era-2007 ytd-popup-container,
+html.tt-era-2007 tp-yt-paper-dialog,
+html.tt-era-2007 tp-yt-iron-overlay-backdrop,
+html.tt-era-2007 ytd-consent-bump-v2-lightbox,
+html.tt-era-2007 ytd-watch-flexy,
+html.tt-era-2007 ytd-browse,
+html.tt-era-2007 yt-page-navigation-progress,
+html.tt-era-2009 ytd-app,
+html.tt-era-2012 ytd-app,
+body.tt-active ytd-app,
+body.tt-active ytd-popup-container,
+body.tt-active tp-yt-paper-dialog,
+body.tt-active tp-yt-iron-overlay-backdrop,
+body.tt-active ytd-consent-bump-v2-lightbox,
+body.tt-active yt-confirm-dialog-renderer,
+body.tt-active #consent-bump,
+body.tt-active .ytp-ad-overlay-container,
+body.tt-active yt-page-navigation-progress {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+html.tt-booting,
+html.tt-era-2007 {
+  background: #ffffff !important;
+}
+
+html.tt-booting body,
+html.tt-era-2007 body {
+  background: #ffffff !important;
+  margin: 0 !important;
+}
+
+html.tt-booting #timetravel-root,
+html.tt-era-2007 #timetravel-root {
+  display: block !important;
+  visibility: visible !important;
+}

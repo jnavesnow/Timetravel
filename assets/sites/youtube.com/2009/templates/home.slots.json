@@ -1,0 +1,182 @@
+{
+  "schema": 2,
+  "domain": "youtube.com",
+  "year": 2009,
+  "page": "home",
+  "template": {
+    "path": "assets/sites/youtube.com/2009/templates/home.html",
+    "sha256": "4ba6a4bf54b8052e57522d0f27fb15fea3a9ae861b4aeeca91907c18f222057a",
+    "timestamp": "20090101094601",
+    "archiveUrl": "https://web.archive.org/web/20090101094601id_/www.youtube.com/",
+    "provenance": "wayback-id_",
+    "styles": "<style type=\"text/css\">\n#homepage-side-content { white-space: normal; }\n#active_sharing_div { display: block; }\n.sponsored-videos-block { margin-left: 18px; border: 0px #CCC solid; }\n.vfacets { margin-bottom: 0; }\n.spacer-sm { clear: left; height: 1px; }\n.my-list-top { margin: 3px 0; }\n.message-notification-wrapper { padding: 3px 5px; }\n.highlightBox {\n  text-align: center;\n  margin-top: 3px;\n  font-size: 14px;\n}\n.ad-block { padding-top: 10px; }\n.homepage-sponsored-video { margin-bottom: 0; }\n\n.homepage-side-block {\n\tmargin-bottom: 15px;\n}\n\n.side-announcement-box {\n\tpadding: 8px 20px;\n\ttext-align: center;\n\tfont-size: 13px;\n\tfont-weight: normal;\n}\n\n.side-announcement-box a {\n\tfont-weight: bold;\n\ttext-decoration: none;\n}\n.left-right-border-yellow {\n\tbackground-color: #FFFFE5;\n\tborder-right: 1px solid #F5E082;\n\tborder-left: 1px solid #F5E082;\n}\n.img-yellow-message-top-cap {\n\tbackground: transparent url(http://s.ytimg.com/yt/img/iyt_iconset-vfl66361.png) repeat-x scroll 0 -61px;\n}\n.img-yellow-message-bottom-cap {\n\tbackground: transparent url(http://s.ytimg.com/yt/img/iyt_iconset-vfl66361.png) repeat-x scroll 0px -65px;\n}\n.img-yellow-message-top-cap, .img-yellow-message-bottom-cap {\n\theight: 4px;\n\twidth: 565px;\n}\n.img-yellow-top-right-corner {\n\tbackground: transparent url(http://s.ytimg.com/yt/img/iyt_iconset-vfl66361.png) repeat-x scroll -636px -61px;\n}\n.img-yellow-bottom-right-corner {\n\tbackground: transparent url(http://s.ytimg.com/yt/img/iyt_iconset-vfl66361.png) repeat-x scroll -636px -65px;\n}\n.img-yellow-top-right-corner, .img-yellow-bottom-right-corner {\n\tfloat: right;\n\theight: 4px;\n\twidth: 4px;\n}\n.img-yellow-message-top-cap.img-side-cap, .img-yellow-message-bottom-cap.img-side-cap {\n\tfont-size: 0px;\n\twidth: 300px;\n}\n.img-chrome {\n\tbackground: transparent url(http://s.ytimg.com/yt/img/iyt_iconset-vfl66361.png) repeat-x scroll -533px 0;\n\theight: 32px;\n\twidth: 32px;\n}\n/* Side column pyv callout message box */\n.pyv-callout-box {\n\tborder: 1px solid #F5E082;\n\tpadding: 5px;\n}\n\n.pyv-callout-message {\n\tpadding: 10px 0;\n\ttext-align: center;\n\tbackground-color: #fff8b0;\n\tfont-weight: bold;\n}\n</style>",
+    "bodyAttributes": {
+      "class": "en_US is-english"
+    }
+  },
+  "slots": [
+    {
+      "id": "searchForm",
+      "selector": "form[action='/search'], form[role='search'], form, form[id='search-form'], ytd-searchbox form",
+      "itemSelector": "",
+      "mode": "form",
+      "liveSource": "query",
+      "matchCount": 3,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "searchInput",
+      "selector": "input[name='q'], input[name='search_query'], input[id='search'], input[id='search'], input[name='search_query']",
+      "itemSelector": "",
+      "mode": "value",
+      "liveSource": "query",
+      "matchCount": 2,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "topNav",
+      "selector": "#nav, .nav, nav, table a[class='q']",
+      "itemSelector": "",
+      "mode": "links",
+      "liveSource": "nav",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "masthead",
+      "selector": "#masthead, header, .masthead, ytd-masthead, #masthead, ytd-masthead, .masthead",
+      "itemSelector": "",
+      "mode": "container",
+      "liveSource": "",
+      "matchCount": 1,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "logo",
+      "selector": "#logo, img[alt='Google'], img[alt='YouTube'], a > img[src*='logo'], #logo, ytd-logo, img[alt='YouTube']",
+      "itemSelector": "",
+      "mode": "asset",
+      "liveSource": "logo",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "player",
+      "selector": "#movie_player, .html5-video-player, video, embed, object, #playerDiv",
+      "itemSelector": "",
+      "mode": "preserveLiveNode",
+      "liveSource": "player",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "primaryMedia",
+      "selector": "#movie_player, .html5-video-player, video, embed, object, #playerDiv",
+      "itemSelector": "",
+      "mode": "preserveLiveNode",
+      "liveSource": "player",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "title",
+      "selector": "#video_title, #title, h1, .title",
+      "itemSelector": "",
+      "mode": "text",
+      "liveSource": "info.title",
+      "matchCount": 1,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "description",
+      "selector": "#eow-description, #description, .description",
+      "itemSelector": "",
+      "mode": "text",
+      "liveSource": "info.description",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "feedItems",
+      "selector": "#results, #search, #feed, .vEntry, .hpSVidEntry, ytd-rich-grid-renderer",
+      "itemSelector": ".vEntry, .hpSVidEntry, .g, .tF2Cxc, ytd-rich-item-renderer",
+      "mode": "list",
+      "liveSource": "feed",
+      "fields": {
+        "title": "h3, a, .title, .vEntryTitle",
+        "url": "a[href]",
+        "display": ".metadata, .views, .g",
+        "snippet": ".description, .snippet"
+      },
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "results",
+      "selector": "#search, #rso, #results, .srg",
+      "itemSelector": ".g, .tF2Cxc, .MjjYud, .v7W49e, .vEntry",
+      "mode": "list",
+      "liveSource": "results",
+      "fields": {
+        "title": "h3, [role=\"heading\"], a",
+        "url": "a[href]",
+        "display": ".TbwUpd, cite, [data-url]",
+        "snippet": ".st, .aCOpRe, .VwiC3b"
+      },
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "sidebar",
+      "selector": "#rhs, #related, #exRelatedDiv, aside, .related",
+      "itemSelector": ".related-item, .vEntry, .g",
+      "mode": "list",
+      "liveSource": "related",
+      "fields": {
+        "title": "h3, a, .title",
+        "url": "a[href]",
+        "display": ".metadata, .g, cite",
+        "snippet": ".snippet, .description, .st"
+      },
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "comments",
+      "selector": "#commentsDiv, #comments, .comments",
+      "itemSelector": ".commentEntry, .comment",
+      "mode": "list",
+      "liveSource": "comments",
+      "fields": {
+        "title": ".user, a",
+        "text": ".comment, .content, .body",
+        "url": "a[href]"
+      },
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "pagination",
+      "selector": "#navcnt, .pagination",
+      "itemSelector": "",
+      "mode": "links",
+      "liveSource": "pagination",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    }
+  ]
+}

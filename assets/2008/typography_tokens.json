@@ -1,0 +1,481 @@
+{
+  "year": 2008,
+  "generatedAt": "2026-11-27T06:42:56.928Z",
+  "sourceCssCount": 3,
+  "htmlSourceCount": 10,
+  "sourceCssFiles": [
+    {
+      "url": "http://s.ytimg.com/yt/css/base_all-vfl33113.css",
+      "archiveUrl": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css",
+      "bytes": 129412
+    },
+    {
+      "url": "http://s.ytimg.com/yt/css/base_all-vfl40247.css",
+      "archiveUrl": "https://web.archive.org/web/20080515052325id_/http://s.ytimg.com/yt/css/base_all-vfl40247.css",
+      "bytes": 101013
+    },
+    {
+      "url": "http://s.ytimg.com/yt/css/base_all-vfl34848.css",
+      "archiveUrl": "https://web.archive.org/web/20080312184641id_/http://s.ytimg.com/yt/css/base_all-vfl34848.css",
+      "bytes": 133157
+    }
+  ],
+  "rawFontFamilyDeclarations": {
+    "counts": [
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "count": 70
+      },
+      {
+        "declaration": "font-family: \"Trebuchet MS Bold\", sans-serif",
+        "count": 12
+      },
+      {
+        "declaration": "font-family: Arial,Helvetica,sans-serif",
+        "count": 4
+      },
+      {
+        "declaration": "font-family: \"Trebuchet MS\", Arial, sans-serif",
+        "count": 3
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "count": 3
+      },
+      {
+        "declaration": "font-family: Courier, \"Courier New\", monospace",
+        "count": 3
+      },
+      {
+        "declaration": "font: bold 12px Arial",
+        "count": 3
+      },
+      {
+        "declaration": "font-family: arial, helvetica, sans-serif",
+        "count": 2
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica,sans-serif",
+        "count": 2
+      },
+      {
+        "declaration": "font-family: arial,helvetica,sans-serif",
+        "count": 2
+      }
+    ],
+    "examples": [
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Courier, \"Courier New\", monospace",
+        "value": "Courier, \"Courier New\", monospace",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica, sans-serif",
+        "value": "Arial, Helvetica, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, Helvetica,sans-serif",
+        "value": "Arial, Helvetica,sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: \"Trebuchet MS Bold\", sans-serif",
+        "value": "\"Trebuchet MS Bold\", sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: \"Trebuchet MS Bold\", sans-serif",
+        "value": "\"Trebuchet MS Bold\", sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: \"Trebuchet MS Bold\", sans-serif",
+        "value": "\"Trebuchet MS Bold\", sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: \"Trebuchet MS Bold\", sans-serif",
+        "value": "\"Trebuchet MS Bold\", sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: \"Trebuchet MS Bold\", sans-serif",
+        "value": "\"Trebuchet MS Bold\", sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: \"Trebuchet MS Bold\", sans-serif",
+        "value": "\"Trebuchet MS Bold\", sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: \"Trebuchet MS\", Arial, sans-serif",
+        "value": "\"Trebuchet MS\", Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      },
+      {
+        "declaration": "font-family: Arial, sans-serif",
+        "value": "Arial, sans-serif",
+        "source": "https://web.archive.org/web/20080206192414id_/http://s.ytimg.com/yt/css/base_all-vfl33113.css"
+      }
+    ]
+  },
+  "fontSizes": [
+    {
+      "value": "11px",
+      "count": 250
+    },
+    {
+      "value": "12px",
+      "count": 159
+    },
+    {
+      "value": "14px",
+      "count": 85
+    },
+    {
+      "value": "10px",
+      "count": 50
+    },
+    {
+      "value": "16px",
+      "count": 43
+    },
+    {
+      "value": "13px",
+      "count": 28
+    },
+    {
+      "value": "18px",
+      "count": 13
+    },
+    {
+      "value": "1.1em",
+      "count": 9
+    },
+    {
+      "value": "1em",
+      "count": 8
+    },
+    {
+      "value": "1px",
+      "count": 8
+    },
+    {
+      "value": "20px",
+      "count": 8
+    },
+    {
+      "value": "21px",
+      "count": 7
+    },
+    {
+      "value": "19px",
+      "count": 6
+    },
+    {
+      "value": "15px",
+      "count": 5
+    },
+    {
+      "value": "9px",
+      "count": 4
+    },
+    {
+      "value": ".9em",
+      "count": 3
+    },
+    {
+      "value": "13px !important",
+      "count": 3
+    },
+    {
+      "value": "0.95em",
+      "count": 2
+    },
+    {
+      "value": "14pt",
+      "count": 2
+    },
+    {
+      "value": "24px",
+      "count": 2
+    },
+    {
+      "value": "25px",
+      "count": 2
+    },
+    {
+      "value": "26px",
+      "count": 2
+    },
+    {
+      "value": "8%",
+      "count": 2
+    },
+    {
+      "value": "85%",
+      "count": 2
+    },
+    {
+      "value": "130%",
+      "count": 1
+    },
+    {
+      "value": "90%",
+      "count": 1
+    },
+    {
+      "value": "9pt",
+      "count": 1
+    }
+  ],
+  "lineHeights": [
+    {
+      "value": "14px",
+      "count": 27
+    },
+    {
+      "value": "13px",
+      "count": 18
+    },
+    {
+      "value": "18px",
+      "count": 13
+    },
+    {
+      "value": "1.2em",
+      "count": 9
+    },
+    {
+      "value": "15px",
+      "count": 9
+    },
+    {
+      "value": "1.4em",
+      "count": 5
+    },
+    {
+      "value": "34px",
+      "count": 5
+    },
+    {
+      "value": "16px",
+      "count": 4
+    },
+    {
+      "value": "20px",
+      "count": 4
+    },
+    {
+      "value": "30px",
+      "count": 3
+    },
+    {
+      "value": "1.3em",
+      "count": 2
+    },
+    {
+      "value": "1.6em",
+      "count": 2
+    },
+    {
+      "value": "12px",
+      "count": 2
+    },
+    {
+      "value": "1px",
+      "count": 2
+    },
+    {
+      "value": "auto",
+      "count": 2
+    },
+    {
+      "value": "22px",
+      "count": 1
+    },
+    {
+      "value": "28px",
+      "count": 1
+    },
+    {
+      "value": "29px",
+      "count": 1
+    },
+    {
+      "value": "35px",
+      "count": 1
+    }
+  ],
+  "fontStack": "Arial,Helvetica,sans-serif",
+  "bodyFontSize": "11px",
+  "bodyLineHeight": "14px",
+  "eraStack": {
+    "classification": "classic",
+    "expectedFamilies": [
+      "Arial",
+      "Helvetica",
+      "sans-serif"
+    ],
+    "expectedFontSizesPx": [
+      11,
+      12,
+      13
+    ],
+    "fontStack": "Arial,Helvetica,sans-serif",
+    "bodyFontSize": "11px",
+    "bodyLineHeight": "14px",
+    "source": {
+      "fontStack": "archived font-family declarations",
+      "bodyFontSize": "archived font-size declarations",
+      "bodyLineHeight": "archived line-height declarations"
+    }
+  }
+}

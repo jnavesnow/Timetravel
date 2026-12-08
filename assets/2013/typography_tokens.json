@@ -1,0 +1,610 @@
+{
+  "year": 2013,
+  "generatedAt": "2026-11-27T06:44:47.413Z",
+  "sourceCssCount": 10,
+  "htmlSourceCount": 10,
+  "sourceCssFiles": [
+    {
+      "url": "http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css",
+      "archiveUrl": "https://web.archive.org/web/20130101000659id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css",
+      "bytes": 301513
+    },
+    {
+      "url": "http://s.ytimg.com/yts/cssbin/www-home-c4-vfl7bPgdG.css",
+      "archiveUrl": "https://web.archive.org/web/20130101002117id_/http://s.ytimg.com/yts/cssbin/www-home-c4-vfl7bPgdG.css",
+      "bytes": 87680
+    },
+    {
+      "url": "http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css",
+      "archiveUrl": "https://web.archive.org/web/20130101050524id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css",
+      "bytes": 301513
+    },
+    {
+      "url": "http://s.ytimg.com/yts/cssbin/www-watch-transcript-vfl-zKZyz.css",
+      "archiveUrl": "https://web.archive.org/web/20130101050518id_/http://s.ytimg.com/yts/cssbin/www-watch-transcript-vfl-zKZyz.css",
+      "bytes": 1747
+    },
+    {
+      "url": "http://s.ytimg.com/yts/cssbin/www-core-vflATBzc8.css",
+      "archiveUrl": "https://web.archive.org/web/20130710163141id_/http://s.ytimg.com/yts/cssbin/www-core-vflATBzc8.css",
+      "bytes": 277235
+    },
+    {
+      "url": "http://s.ytimg.com/yts/cssbin/www-results-vfln166Ad.css",
+      "archiveUrl": "https://web.archive.org/web/20130710070056id_/http://s.ytimg.com/yts/cssbin/www-results-vfln166Ad.css",
+      "bytes": 43726
+    },
+    {
+      "url": "http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css",
+      "archiveUrl": "https://web.archive.org/web/20130101054645id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css",
+      "bytes": 301513
+    },
+    {
+      "url": "http://s.ytimg.com/yts/cssbin/www-home-c4-vfl7bPgdG.css",
+      "archiveUrl": "https://web.archive.org/web/20130101060200id_/http://s.ytimg.com/yts/cssbin/www-home-c4-vfl7bPgdG.css",
+      "bytes": 87680
+    },
+    {
+      "url": "https://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css",
+      "archiveUrl": "https://web.archive.org/web/20130101110822id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css",
+      "bytes": 301513
+    },
+    {
+      "url": "https://s.ytimg.com/yts/cssbin/www-home-c4-vfl7bPgdG.css",
+      "archiveUrl": "https://web.archive.org/web/20130101105541id_/https://s.ytimg.com/yts/cssbin/www-home-c4-vfl7bPgdG.css",
+      "bytes": 87680
+    }
+  ],
+  "rawFontFamilyDeclarations": {
+    "counts": [
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "count": 5
+      },
+      {
+        "declaration": "font-family: monospace",
+        "count": 5
+      },
+      {
+        "declaration": "font: 14px arial",
+        "count": 5
+      },
+      {
+        "declaration": "font: bold 14px arial",
+        "count": 5
+      },
+      {
+        "declaration": "font-family: Courier",
+        "count": 3
+      }
+    ],
+    "examples": [
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20130101000659id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css"
+      },
+      {
+        "declaration": "font-family: monospace",
+        "value": "monospace",
+        "source": "https://web.archive.org/web/20130101000659id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css"
+      },
+      {
+        "declaration": "font: bold 14px arial",
+        "value": "arial",
+        "source": "https://web.archive.org/web/20130101000659id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css"
+      },
+      {
+        "declaration": "font: 14px arial",
+        "value": "arial",
+        "source": "https://web.archive.org/web/20130101000659id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css"
+      },
+      {
+        "declaration": "font-family: Courier",
+        "value": "Courier",
+        "source": "https://web.archive.org/web/20130101002117id_/http://s.ytimg.com/yts/cssbin/www-home-c4-vfl7bPgdG.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20130101050524id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css"
+      },
+      {
+        "declaration": "font-family: monospace",
+        "value": "monospace",
+        "source": "https://web.archive.org/web/20130101050524id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css"
+      },
+      {
+        "declaration": "font: bold 14px arial",
+        "value": "arial",
+        "source": "https://web.archive.org/web/20130101050524id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css"
+      },
+      {
+        "declaration": "font: 14px arial",
+        "value": "arial",
+        "source": "https://web.archive.org/web/20130101050524id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20130710163141id_/http://s.ytimg.com/yts/cssbin/www-core-vflATBzc8.css"
+      },
+      {
+        "declaration": "font-family: monospace",
+        "value": "monospace",
+        "source": "https://web.archive.org/web/20130710163141id_/http://s.ytimg.com/yts/cssbin/www-core-vflATBzc8.css"
+      },
+      {
+        "declaration": "font: bold 14px arial",
+        "value": "arial",
+        "source": "https://web.archive.org/web/20130710163141id_/http://s.ytimg.com/yts/cssbin/www-core-vflATBzc8.css"
+      },
+      {
+        "declaration": "font: 14px arial",
+        "value": "arial",
+        "source": "https://web.archive.org/web/20130710163141id_/http://s.ytimg.com/yts/cssbin/www-core-vflATBzc8.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20130101054645id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css"
+      },
+      {
+        "declaration": "font-family: monospace",
+        "value": "monospace",
+        "source": "https://web.archive.org/web/20130101054645id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css"
+      },
+      {
+        "declaration": "font: bold 14px arial",
+        "value": "arial",
+        "source": "https://web.archive.org/web/20130101054645id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css"
+      },
+      {
+        "declaration": "font: 14px arial",
+        "value": "arial",
+        "source": "https://web.archive.org/web/20130101054645id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css"
+      },
+      {
+        "declaration": "font-family: Courier",
+        "value": "Courier",
+        "source": "https://web.archive.org/web/20130101060200id_/http://s.ytimg.com/yts/cssbin/www-home-c4-vfl7bPgdG.css"
+      },
+      {
+        "declaration": "font-family: arial,sans-serif",
+        "value": "arial,sans-serif",
+        "source": "https://web.archive.org/web/20130101110822id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css"
+      },
+      {
+        "declaration": "font-family: monospace",
+        "value": "monospace",
+        "source": "https://web.archive.org/web/20130101110822id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css"
+      },
+      {
+        "declaration": "font: bold 14px arial",
+        "value": "arial",
+        "source": "https://web.archive.org/web/20130101110822id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css"
+      },
+      {
+        "declaration": "font: 14px arial",
+        "value": "arial",
+        "source": "https://web.archive.org/web/20130101110822id_/http://s.ytimg.com/yts/cssbin/www-hitchhiker-vfl_sDVM_.css"
+      },
+      {
+        "declaration": "font-family: Courier",
+        "value": "Courier",
+        "source": "https://web.archive.org/web/20130101105541id_/https://s.ytimg.com/yts/cssbin/www-home-c4-vfl7bPgdG.css"
+      }
+    ]
+  },
+  "fontSizes": [
+    {
+      "value": "11px",
+      "count": 509
+    },
+    {
+      "value": "13px",
+      "count": 221
+    },
+    {
+      "value": "12px",
+      "count": 143
+    },
+    {
+      "value": "14px",
+      "count": 89
+    },
+    {
+      "value": "10px",
+      "count": 61
+    },
+    {
+      "value": "0",
+      "count": 60
+    },
+    {
+      "value": "15px",
+      "count": 57
+    },
+    {
+      "value": "16px",
+      "count": 48
+    },
+    {
+      "value": "9px",
+      "count": 24
+    },
+    {
+      "value": ".9166em",
+      "count": 23
+    },
+    {
+      "value": "20px",
+      "count": 23
+    },
+    {
+      "value": "18px",
+      "count": 19
+    },
+    {
+      "value": "100%",
+      "count": 18
+    },
+    {
+      "value": "19px",
+      "count": 15
+    },
+    {
+      "value": "1.3333em",
+      "count": 12
+    },
+    {
+      "value": "1.0833em",
+      "count": 10
+    },
+    {
+      "value": "24px",
+      "count": 10
+    },
+    {
+      "value": "90%",
+      "count": 10
+    },
+    {
+      "value": "inherit",
+      "count": 10
+    },
+    {
+      "value": "1em",
+      "count": 8
+    },
+    {
+      "value": "0.9em",
+      "count": 5
+    },
+    {
+      "value": "1.1666em",
+      "count": 5
+    },
+    {
+      "value": "1.8em",
+      "count": 5
+    },
+    {
+      "value": "17px",
+      "count": 5
+    },
+    {
+      "value": "1px",
+      "count": 5
+    },
+    {
+      "value": "2em",
+      "count": 5
+    },
+    {
+      "value": "9pt",
+      "count": 5
+    },
+    {
+      "value": "1.4em",
+      "count": 4
+    },
+    {
+      "value": "1.5em",
+      "count": 4
+    },
+    {
+      "value": "108%",
+      "count": 4
+    },
+    {
+      "value": "155%",
+      "count": 4
+    },
+    {
+      "value": "91%",
+      "count": 4
+    },
+    {
+      "value": "70%",
+      "count": 3
+    },
+    {
+      "value": "30px",
+      "count": 1
+    }
+  ],
+  "lineHeights": [
+    {
+      "value": "14px",
+      "count": 61
+    },
+    {
+      "value": "20px",
+      "count": 50
+    },
+    {
+      "value": "normal",
+      "count": 38
+    },
+    {
+      "value": "13px",
+      "count": 36
+    },
+    {
+      "value": "1.4em",
+      "count": 35
+    },
+    {
+      "value": "18px",
+      "count": 33
+    },
+    {
+      "value": "22px",
+      "count": 30
+    },
+    {
+      "value": "1",
+      "count": 27
+    },
+    {
+      "value": "1.2em",
+      "count": 27
+    },
+    {
+      "value": "23px",
+      "count": 26
+    },
+    {
+      "value": "24px",
+      "count": 26
+    },
+    {
+      "value": "15px",
+      "count": 22
+    },
+    {
+      "value": "0",
+      "count": 20
+    },
+    {
+      "value": "17px",
+      "count": 20
+    },
+    {
+      "value": "46px",
+      "count": 20
+    },
+    {
+      "value": "1.3em",
+      "count": 19
+    },
+    {
+      "value": "34px",
+      "count": 18
+    },
+    {
+      "value": "40px",
+      "count": 18
+    },
+    {
+      "value": "1.2",
+      "count": 15
+    },
+    {
+      "value": "10px",
+      "count": 15
+    },
+    {
+      "value": "44px",
+      "count": 15
+    },
+    {
+      "value": "29px",
+      "count": 14
+    },
+    {
+      "value": "30px",
+      "count": 13
+    },
+    {
+      "value": "1em",
+      "count": 12
+    },
+    {
+      "value": "26px",
+      "count": 12
+    },
+    {
+      "value": "2em",
+      "count": 12
+    },
+    {
+      "value": "1.5em",
+      "count": 11
+    },
+    {
+      "value": "42px",
+      "count": 11
+    },
+    {
+      "value": "12px",
+      "count": 10
+    },
+    {
+      "value": "1.4",
+      "count": 9
+    },
+    {
+      "value": "27px",
+      "count": 9
+    },
+    {
+      "value": "19px",
+      "count": 8
+    },
+    {
+      "value": "2.1em",
+      "count": 8
+    },
+    {
+      "value": "25px",
+      "count": 8
+    },
+    {
+      "value": "32px",
+      "count": 8
+    },
+    {
+      "value": "38px",
+      "count": 8
+    },
+    {
+      "value": "1.1em",
+      "count": 7
+    },
+    {
+      "value": "2.4em",
+      "count": 7
+    },
+    {
+      "value": "16px",
+      "count": 6
+    },
+    {
+      "value": "1.1",
+      "count": 5
+    },
+    {
+      "value": "1.3333em",
+      "count": 5
+    },
+    {
+      "value": "1.3em!important",
+      "count": 5
+    },
+    {
+      "value": "1.5",
+      "count": 5
+    },
+    {
+      "value": "135px",
+      "count": 5
+    },
+    {
+      "value": "2.2",
+      "count": 5
+    },
+    {
+      "value": "2.95em",
+      "count": 5
+    },
+    {
+      "value": "35px",
+      "count": 5
+    },
+    {
+      "value": "60px",
+      "count": 5
+    },
+    {
+      "value": "64px",
+      "count": 5
+    },
+    {
+      "value": "68px",
+      "count": 5
+    },
+    {
+      "value": "89px",
+      "count": 5
+    },
+    {
+      "value": "1.0",
+      "count": 4
+    },
+    {
+      "value": "1.25em",
+      "count": 4
+    },
+    {
+      "value": "1.6",
+      "count": 4
+    },
+    {
+      "value": "1.7em",
+      "count": 4
+    },
+    {
+      "value": "1.9231em",
+      "count": 4
+    },
+    {
+      "value": "11px",
+      "count": 4
+    },
+    {
+      "value": "2",
+      "count": 4
+    },
+    {
+      "value": "70px",
+      "count": 4
+    },
+    {
+      "value": "7em",
+      "count": 4
+    },
+    {
+      "value": "28px",
+      "count": 1
+    },
+    {
+      "value": "inherit",
+      "count": 1
+    }
+  ],
+  "fontStack": "arial,sans-serif",
+  "bodyFontSize": "13px",
+  "bodyLineHeight": "14px",
+  "eraStack": {
+    "classification": "modern",
+    "expectedFamilies": [
+      "Roboto",
+      "Arial",
+      "sans-serif"
+    ],
+    "expectedFontSizesPx": [
+      13,
+      14
+    ],
+    "fontStack": "arial,sans-serif",
+    "bodyFontSize": "13px",
+    "bodyLineHeight": "14px",
+    "source": {
+      "fontStack": "archived font-family declarations",
+      "bodyFontSize": "archived font-size declarations",
+      "bodyLineHeight": "archived line-height declarations"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "era": 2007,
+  "harvestedCssFiles": 2,
+  "colors": [
+    {
+      "token": "#999999",
+      "uses": 12
+    },
+    {
+      "token": "#333333",
+      "uses": 10
+    },
+    {
+      "token": "#ffffff",
+      "uses": 10
+    },
+    {
+      "token": "#ccc",
+      "uses": 10
+    },
+    {
+      "token": "#cccccc",
+      "uses": 9
+    },
+    {
+      "token": "#ffffcc",
+      "uses": 5
+    },
+    {
+      "token": "#444",
+      "uses": 5
+    },
+    {
+      "token": "#999",
+      "uses": 5
+    },
+    {
+      "token": "#ccffff",
+      "uses": 4
+    },
+    {
+      "token": "#ddd",
+      "uses": 4
+    },
+    {
+      "token": "#666666",
+      "uses": 4
+    },
+    {
+      "token": "#cc6633",
+      "uses": 3
+    },
+    {
+      "token": "#333",
+      "uses": 3
+    },
+    {
+      "token": "#e5ecf9",
+      "uses": 3
+    },
+    {
+      "token": "#000",
+      "uses": 3
+    },
+    {
+      "token": "#03c",
+      "uses": 3
+    },
+    {
+      "token": "#eee",
+      "uses": 3
+    },
+    {
+      "token": "#ffc",
+      "uses": 3
+    },
+    {
+      "token": "#0033cc",
+      "uses": 2
+    },
+    {
+      "token": "#3366cc",
+      "uses": 2
+    },
+    {
+      "token": "#eeeeee",
+      "uses": 2
+    },
+    {
+      "token": "#666",
+      "uses": 2
+    },
+    {
+      "token": "#ff0000",
+      "uses": 1
+    },
+    {
+      "token": "#cccc66",
+      "uses": 1
+    },
+    {
+      "token": "#555555",
+      "uses": 1
+    },
+    {
+      "token": "#dddddd",
+      "uses": 1
+    },
+    {
+      "token": "#dd8833",
+      "uses": 1
+    },
+    {
+      "token": "#000000",
+      "uses": 1
+    },
+    {
+      "token": "#aa0000",
+      "uses": 1
+    },
+    {
+      "token": "#6d6d6d",
+      "uses": 1
+    },
+    {
+      "token": "#f6f6f6",
+      "uses": 1
+    },
+    {
+      "token": "#fff",
+      "uses": 1
+    },
+    {
+      "token": "#cfc",
+      "uses": 1
+    },
+    {
+      "token": "#ffe",
+      "uses": 1
+    },
+    {
+      "token": "#fc3",
+      "uses": 1
+    }
+  ],
+  "gradients": [],
+  "source": "exact tokens from archived YouTube base/watch/www-core/player CSS"
+}

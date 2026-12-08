@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "verify": "node scripts/verify.mjs",
+    "verify:visual": "node scripts/verify_timetravel.mjs",
+    "verify:multisite": "node scripts/verify_timetravel.mjs --multisite-only",
+    "inspect:eras": "node scripts/inspect_eras_visual.mjs",
+    "harvest": "node scripts/fetch_wayback_assets.mjs",
+    "bake:sites": "node scripts/bake_sites.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.65.1",
+    "pngjs": "^7.0.0"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "name": "Deterministic Wayback raw capture fixtures",
+  "description": "Offline, rate-limit-safe raw id_ capture samples. No network is required by verification.",
+  "capture": {
+    "provider": "wayback",
+    "sourceUrl": "https://www.youtube.com/",
+    "timestamp": "20070103134232",
+    "rawUrl": "https://web.archive.org/web/20070103134232id_/https://www.youtube.com/",
+    "pageFile": "pages/youtube_2007_home.html",
+    "frames": ["frames/related_2007.html"]
+  },
+  "assets": [
+    {
+      "url": "https://s.ytimg.com/yts/cssbin/www-core-vfl2007.css",
+      "localPath": "css/youtube_2007_base.css",
+      "aliases": ["/yts/cssbin/www-core-vfl2007.css"],
+      "kind": "css"
+    },
+    {
+      "url": "https://s.ytimg.com/yts/img/logo_v2.gif",
+      "localPath": "images/logo.gif",
+      "aliases": ["/yts/img/logo_v2.gif"],
+      "kind": "image"
+    },
+    {
+      "url": "https://s.ytimg.com/yts/img/pixel.gif",
+      "localPath": "images/spacer.png",
+      "aliases": ["/yts/img/pixel.gif"],
+      "kind": "image"
+    },
+    {
+      "url": "https://www.youtube.com/frames/related",
+      "localPath": "frames/related_2007.html",
+      "aliases": ["/frames/related"],
+      "kind": "frame"
+    }
+  ],
+  "routes": {
+    "cdx": {
+      "match": "web.archive.org/cdx/search/cdx",
+      "file": "responses/youtube_2007_home.cdx"
+    },
+    "rawHtml": {
+      "match": "web.archive.org/web/20070103134232id_",
+      "file": "pages/youtube_2007_home.html"
+    },
+    "memento": {
+      "match": "timetravel.mementoweb.org/timemap/link",
+      "file": "responses/memento_2007.txt"
+    }
+  }
+}

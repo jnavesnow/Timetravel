@@ -1,0 +1,78 @@
+{
+  "era": 2006,
+  "harvestedCssFiles": 1,
+  "palette": {
+    "red": "#cc0000",
+    "dark": "#8f0000",
+    "gold": "#ffcc00",
+    "blue": "#0033cc",
+    "paper": "#ffffff",
+    "source": " harvested CSS frequency analysis",
+    "playerBar": "silver",
+    "logoStyle": "early"
+  },
+  "topColours": [
+    {
+      "token": "#ccc",
+      "uses": 40
+    },
+    {
+      "token": "#eee",
+      "uses": 15
+    },
+    {
+      "token": "#ffc",
+      "uses": 15
+    },
+    {
+      "token": "#03c",
+      "uses": 10
+    },
+    {
+      "token": "#333",
+      "uses": 5
+    },
+    {
+      "token": "#f6f6f6",
+      "uses": 5
+    },
+    {
+      "token": "#fff",
+      "uses": 5
+    },
+    {
+      "token": "#666",
+      "uses": 5
+    },
+    {
+      "token": "#cfc",
+      "uses": 5
+    },
+    {
+      "token": "#ffe",
+      "uses": 5
+    },
+    {
+      "token": "#fc3",
+      "uses": 5
+    },
+    {
+      "token": "#000",
+      "uses": 5
+    },
+    {
+      "token": "#999",
+      "uses": 5
+    }
+  ],
+  "cssCandidateSnapshots": 1,
+  "cssHashes": [
+    {
+      "file": "assets/2005/css/2005_1_watch_yts1165475067.css",
+      "hash": "81fed42bed4214d53a357687e0593fd65b3c9c422fce202b0a3c96da0aa65682",
+      "url": "",
+      "occurrences": 168,
+      "bytes": 6334
+    }
+  ]
+}

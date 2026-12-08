@@ -1,0 +1,184 @@
+{
+  "schema": 2,
+  "domain": "youtube.com",
+  "year": 2012,
+  "page": "watch",
+  "template": {
+    "path": "assets/sites/youtube.com/2012/templates/watch.html",
+    "sha256": "126cc09742871e542e0a0eb225c58dc72e17ed6629df58d7a8429f49f60a8b9e",
+    "timestamp": "20120107180943",
+    "archiveUrl": "https://web.archive.org/web/20120107180943id_/www.youtube.com/watch?v=jNQXAC9IVRw",
+    "provenance": "wayback-id_",
+    "styles": "<style>\n      .video-list-item .ux-thumb-wrap .video-count {\n          position: absolute;\n          top: 2px;\n          right: 2px;\n          padding: 2px;\n          background: #000;\n          background: rgba(0, 0, 0, 0.8);\n          color: #fff;\n          font-weight: normal;\n          font-size: 90%;\n          line-height: 1;\n          text-align: center;\n      }\n      .video-list-item .ux-thumb-wrap .video-count strong {\n        display: block;\n      }\n      .video-list-item .thumb-row .video-thumb {\n        margin-right: 5px;\n      }\n    </style>\n<style>\n      .comment-list .comment {\n        position: relative;\n        border-top: 1px solid #EBEBEB;\n        padding: 0;\n        margin: 0 0 10px;\n        padding-top: 16px;\n        padding-bottom: 10px;\n      }\n      .comment-list .comment:first-child {\n        border-top: none;\n        padding-top: 11px;\n      }\n      .comment-list .comment:hover {\n        background: transparent;\n      }\n\n      .comments-post-container {\n        padding: 3px;\n      }\n      .comment .comments-post-container {\n        /* Reply. */\n        padding: 0;\n        margin-top: 1em;\n      }\n\n#reactions-input {\n        float: right;\n        width: 180px;\n        margin-top: 3px;\n      }\n      .comments-post-container.reactions-enabled {\n        margin-right: 190px;\n      }\n\n      .comments-post-profile {\n        float: left;\n      }\n\n      .comments-textarea-container {\n        /* To contain the absolute label below. */\n        position: relative;\n      }\n      .comments-approval-hold-warning,\n      .comments-textarea-container,\n      .comments-remaining {\n        margin-left: 56px;\n      }\n      .comments-textarea-container .comments-textarea-tip {\n        position: absolute;\n        left: -5px;\n        /* Apprpox. halfway down the image. */\n        top: 19px;\n        height: 0;\n        border: 5px solid transparent;\n        border-left-width: 0;\n        border-right-color: #b9b9b9;\n        /* Place this behind the glow of the focused textbox. */\n        z-index: -1;\n      }\n      .comments-textarea-container label {\n        position: absolute;\n        left: 5px;\n        top: 5px;\n        color: #666;\n      }\n      .comments-post-alert,\n      .comments-textarea-container textarea {\n        width: 97%;  /* Note: 97% fixes IE 9, 98% is too much */\n        padding: 5px;\n        /* 46px image - 2px border - 10px padding */\n        height: 34px;\n      }\n      .comments-textarea-container textarea {\n        resize: vertical;\n      }\n      .comments-post-alert {\n        background: #eee;\n        border: 1px solid #ccc;\n      }\n\n      .comments-approval-hold-warning,\n      .comments-remaining,\n      .comments-post-buttons {\n        display: none;\n        margin-top: 0.5em;\n      }\n      .comments-remaining {\n        float: left;\n        color: #666;\n      }\n      .comments-remaining .too-many {\n        color: #f00;\n        font-weight: bold;\n      }\n      .comments-post-buttons {\n        text-align: right;\n      }\n\n      .has-focus .comments-textarea-container label {\n        display: none;\n      }\n      .has-focus .comments-textarea-container textarea {\n        height: 4.8em;\n      }\n      .has-focus .comments-approval-hold-warning,\n      .has-focus .comments-remaining,\n      .has-focus .comments-post-buttons {\n        display: block;\n      }\n\n      .comment .comments-post,\n      .comment.child {\n        margin-left: 30px;\n      }\n\n      .comment .comment-body {\n        /* Fix IE7 .content-container pushdown effect. */\n        *padding: 1px;\n      }\n\n      .comment-list .author-viewing {\n        /* Override default yellowy color. */\n        background: none;\n      }\n\n      .comment-list .comment.child {\n        /* Override default. */\n        margin-bottom: 10px;\n        padding: 0;\n      }\n      .comment.child .comment-body {\n        padding: 10px;\n      }\n\n      .comment p.metadata {\n        margin-bottom: 2px;\n      }\n      .comment .time {\n        margin: 0 0.75em;\n      }\n\n      .comment .content .comment-text p {\n        margin: 0;\n        margin-top: 6px;\n      }\n      .comment .content .comment-text p:first-child {\n        margin-top: 0;\n      }\n\n      .comment.child .content,\n      .comment.child .metadata {\n        /* Override default. */\n        padding-left: 0;\n      }\n\n      /* Hide the video response link unless a top-level comment */\n      .comment .comments-post-video-response-link {\n        display: none;\n      }\n\n      .comment-actions {\n        display: none;\n        position: absolute;\n        top: 5px;\n        right: 5px;\n      }\n      .comment.replying .comment-actions,\n      .comment.sharing .comment-actions {\n        display: block;\n      }\n      .comment:hover .comment-actions {\n        display: block;\n      }\n      .requires-rental .comment:hover .comment-actions,\n      .comment.pending:hover .comment-actions {\n        display: none;\n      }\n      .comment-actions .yt-uix-button {\n        height: 21px;\n        padding: 0 4px;\n      }\n\n      .comment.pending .comments-action-pending-container {\n        top: 12px;\n      }\n      .comment.pending:first-child .comments-action-pending-container {\n        top: 6px;\n      }\n\n      .comment-text p {\n        line-height: 16px;\n      }\n\n      .comment .comments-rating-positive {\n        padding-left: 0.75em;\n      }\n\n      .comment-show-hide em {\n        margin-right: 1em;\n      }\n    </style>",
+    "bodyAttributes": {
+      "id": "ie",
+      "class": "date-20120104 en_US ltr",
+      "dir": "ltr"
+    }
+  },
+  "slots": [
+    {
+      "id": "searchForm",
+      "selector": "form[action='/search'], form[role='search'], form",
+      "itemSelector": "",
+      "mode": "form",
+      "liveSource": "query",
+      "matchCount": 2,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "searchInput",
+      "selector": "input[name='q'], input[name='search_query'], input[id='search']",
+      "itemSelector": "",
+      "mode": "value",
+      "liveSource": "query",
+      "matchCount": 1,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "topNav",
+      "selector": "#nav, .nav, nav, table a[class='q']",
+      "itemSelector": "",
+      "mode": "links",
+      "liveSource": "nav",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "masthead",
+      "selector": "#masthead, header, .masthead, ytd-masthead, #masthead, ytd-masthead, .masthead",
+      "itemSelector": "",
+      "mode": "container",
+      "liveSource": "",
+      "matchCount": 1,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "logo",
+      "selector": "#logo, img[alt='Google'], img[alt='YouTube'], a > img[src*='logo'], #logo, ytd-logo, img[alt='YouTube']",
+      "itemSelector": "",
+      "mode": "asset",
+      "liveSource": "logo",
+      "matchCount": 2,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "player",
+      "selector": "#movie_player, .html5-video-player, video, embed, object, #playerDiv, #movie_player, .html5-video-player",
+      "itemSelector": "",
+      "mode": "preserveLiveNode",
+      "liveSource": "player",
+      "matchCount": 1,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "primaryMedia",
+      "selector": "#movie_player, .html5-video-player, video, embed, object, #playerDiv",
+      "itemSelector": "",
+      "mode": "preserveLiveNode",
+      "liveSource": "player",
+      "matchCount": 1,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "title",
+      "selector": "#video_title, #title, h1, .title",
+      "itemSelector": "",
+      "mode": "text",
+      "liveSource": "info.title",
+      "matchCount": 21,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "description",
+      "selector": "#eow-description, #description, .description",
+      "itemSelector": "",
+      "mode": "text",
+      "liveSource": "info.description",
+      "matchCount": 1,
+      "itemCount": 0,
+      "status": "tagged"
+    },
+    {
+      "id": "feedItems",
+      "selector": "#results, #search, #feed, .vEntry, .hpSVidEntry, ytd-rich-grid-renderer",
+      "itemSelector": ".vEntry, .hpSVidEntry, .g, .tF2Cxc, ytd-rich-item-renderer",
+      "mode": "list",
+      "liveSource": "feed",
+      "fields": {
+        "title": "h3, a, .title, .vEntryTitle",
+        "url": "a[href]",
+        "display": ".metadata, .views, .g",
+        "snippet": ".description, .snippet"
+      },
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "results",
+      "selector": "#search, #rso, #results, .srg",
+      "itemSelector": ".g, .tF2Cxc, .MjjYud, .v7W49e, .vEntry",
+      "mode": "list",
+      "liveSource": "results",
+      "fields": {
+        "title": "h3, [role=\"heading\"], a",
+        "url": "a[href]",
+        "display": ".TbwUpd, cite, [data-url]",
+        "snippet": ".st, .aCOpRe, .VwiC3b"
+      },
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "sidebar",
+      "selector": "#rhs, #related, #exRelatedDiv, aside, .related",
+      "itemSelector": ".related-item, .vEntry, .g",
+      "mode": "list",
+      "liveSource": "related",
+      "fields": {
+        "title": "h3, a, .title",
+        "url": "a[href]",
+        "display": ".metadata, .g, cite",
+        "snippet": ".snippet, .description, .st"
+      },
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "comments",
+      "selector": "#commentsDiv, #comments, .comments",
+      "itemSelector": ".commentEntry, .comment",
+      "mode": "list",
+      "liveSource": "comments",
+      "fields": {
+        "title": ".user, a",
+        "text": ".comment, .content, .body",
+        "url": "a[href]"
+      },
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    },
+    {
+      "id": "pagination",
+      "selector": "#navcnt, .pagination",
+      "itemSelector": "",
+      "mode": "links",
+      "liveSource": "pagination",
+      "matchCount": 0,
+      "itemCount": 0,
+      "status": "missing"
+    }
+  ]
+}

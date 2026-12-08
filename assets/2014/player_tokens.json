@@ -1,0 +1,168 @@
+{
+  "era": 2014,
+  "harvestedCssFiles": 16,
+  "colors": [
+    {
+      "token": "#fff",
+      "uses": 1232
+    },
+    {
+      "token": "#999",
+      "uses": 596
+    },
+    {
+      "token": "#333",
+      "uses": 564
+    },
+    {
+      "token": "#666",
+      "uses": 416
+    },
+    {
+      "token": "#ccc",
+      "uses": 408
+    },
+    {
+      "token": "#000",
+      "uses": 396
+    },
+    {
+      "token": "#555",
+      "uses": 304
+    },
+    {
+      "token": "#e2e2e2",
+      "uses": 284
+    },
+    {
+      "token": "#2793e6",
+      "uses": 276
+    },
+    {
+      "token": "#fcfcfc",
+      "uses": 216
+    },
+    {
+      "token": "#f0f0f0",
+      "uses": 192
+    },
+    {
+      "token": "#f8f8f8",
+      "uses": 172
+    },
+    {
+      "token": "#61ad15",
+      "uses": 112
+    },
+    {
+      "token": "#eee",
+      "uses": 108
+    },
+    {
+      "token": "#f6f6f6",
+      "uses": 108
+    },
+    {
+      "token": "#ededed",
+      "uses": 104
+    },
+    {
+      "token": "#1a1a1a",
+      "uses": 104
+    },
+    {
+      "token": "#ddd",
+      "uses": 96
+    },
+    {
+      "token": "#777",
+      "uses": 96
+    },
+    {
+      "token": "#e7e7e7",
+      "uses": 96
+    },
+    {
+      "token": "#458a11",
+      "uses": 96
+    },
+    {
+      "token": "#aaa",
+      "uses": 88
+    },
+    {
+      "token": "#1b1b1b",
+      "uses": 88
+    },
+    {
+      "token": "#444",
+      "uses": 88
+    },
+    {
+      "token": "#feed",
+      "uses": 84
+    },
+    {
+      "token": "#e6e6e6",
+      "uses": 80
+    },
+    {
+      "token": "#222",
+      "uses": 72
+    },
+    {
+      "token": "#f1f1f1",
+      "uses": 68
+    },
+    {
+      "token": "#e5e5e5",
+      "uses": 64
+    },
+    {
+      "token": "#73c421",
+      "uses": 64
+    },
+    {
+      "token": "#dfdfdf",
+      "uses": 60
+    },
+    {
+      "token": "#dcdcdc",
+      "uses": 60
+    },
+    {
+      "token": "#cc181e",
+      "uses": 60
+    },
+    {
+      "token": "#c03636",
+      "uses": 56
+    },
+    {
+      "token": "#74a446",
+      "uses": 56
+    },
+    {
+      "token": "#fafafa",
+      "uses": 52
+    },
+    {
+      "token": "#6683b3",
+      "uses": 48
+    },
+    {
+      "token": "#e0e0e6",
+      "uses": 48
+    },
+    {
+      "token": "#d3d3d3",
+      "uses": 48
+    },
+    {
+      "token": "#b91f1f",
+      "uses": 48
+    }
+  ],
+  "gradients": [],
+  "source": "archived YouTube watch/base/www-core/player stylesheets"
+}
