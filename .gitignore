@@ -5,6 +5,10 @@ node_modules/
 # (scripts/extract_player_assets.mjs re-fetches build/player_real_src/).
 build/
 
+# Release packages (rebuild with `node scripts/package_release.mjs`;
+# published as GitHub release assets, not committed).
+dist/
+
 # Local / OS noise
 .env
 .env.*

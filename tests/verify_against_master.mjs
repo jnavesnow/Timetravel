@@ -149,6 +149,8 @@ console.log('=== Phase 1: master baseline diff ===');
     'scripts/lib/swf.mjs',
     'scripts/extract_player_assets.mjs',
     'scripts/build_masthead_logos.mjs',
+    'scripts/package_release.mjs',
+    '.gitignore',
     'assets/2012/logo_masthead.png',
     'assets/2013/logo_masthead.png',
     'assets/2014/logo_masthead.png',
@@ -158,6 +160,8 @@ console.log('=== Phase 1: master baseline diff ===');
   const allowedNewPrefixes = [
     'build/era_layouts/',
     'build/player_real_src/',
+    'dist/',
+    '.git/',
     'assets/player_real/',
     'src/', 'tests/', 'archive_lab/',
     'assets/yt_2005/', 'assets/yt_2008/', 'assets/yt_2011/', 'assets/yt_2013/',
