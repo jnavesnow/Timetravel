@@ -23,7 +23,8 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
-const GECKO_ID = 'timetravel@timetravel.local';
+// Permanent add-on ID: AMO ties signed versions (and updates) to it, so never change it.
+const GECKO_ID = '{bfe0414f-cdda-4502-80ac-4782a8e0f5e4}';
 const FIREFOX_MIN = '128.0';
 
 const manifest = JSON.parse(await fs.readFile(path.join(ROOT, 'manifest.json'), 'utf8'));
@@ -96,7 +97,14 @@ function zip(entries) {
 function firefoxManifest(base, backgroundLibs) {
   const m = structuredClone(base);
   m.background = { scripts: ['background/firefox_shim.js', ...backgroundLibs, base.background.service_worker] };
-  m.browser_specific_settings = { gecko: { id: GECKO_ID, strict_min_version: FIREFOX_MIN } };
+  m.browser_specific_settings = {
+    gecko: {
+      id: GECKO_ID,
+      strict_min_version: FIREFOX_MIN,
+      // Nothing is collected or sent to the developer (AMO consent declaration).
+      data_collection_permissions: { required: ['none'] },
+    },
+  };
   return m;
 }
 

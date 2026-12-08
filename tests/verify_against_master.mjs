@@ -150,6 +150,7 @@ console.log('=== Phase 1: master baseline diff ===');
     'scripts/extract_player_assets.mjs',
     'scripts/build_masthead_logos.mjs',
     'scripts/package_release.mjs',
+    'scripts/sign_firefox.mjs',
     '.gitignore',
     'assets/2012/logo_masthead.png',
     'assets/2013/logo_masthead.png',
