@@ -2,8 +2,8 @@
 /**
  * Package the extension for release as two zips in dist/:
  *
- *   timetravel-chrome-<version>.zip   the manifest as-is (MV3 service worker)
- *   timetravel-firefox-<version>.zip  the same files with a Firefox manifest:
+ *   Timetravel-chrome-<version>.zip   the manifest as-is (MV3 service worker)
+ *   Timetravel-firefox-<version>.zip  the same files with a Firefox manifest:
  *     - background.scripts (Firefox MV3 has no background service worker); the
  *       libraries background.js pulls in with importScripts() are listed first
  *       and a one-line shim makes importScripts() a no-op there
@@ -61,7 +61,7 @@ const crc32 = (buf) => {
   return (c ^ 0xffffffff) >>> 0;
 };
 const DOS_TIME = 0; // 00:00:00
-const DOS_DATE = ((2026 - 1980) << 9) | (1 << 5) | 1; // fixed date → reproducible zips
+const DOS_DATE = ((2026 - 1980) << 9) | (1 << 5) | 1; // fixed date â†’ reproducible zips
 
 function zip(entries) {
   const locals = []; const centrals = []; let offset = 0;
@@ -137,7 +137,7 @@ const outputs = {
   ],
 };
 for (const [target, entries] of Object.entries(outputs)) {
-  const file = path.join(DIST, `timetravel-${target}-${version}.zip`);
+  const file = path.join(DIST, `Timetravel-${target}-${version}.zip`);
   const buf = zip(entries);
   await fs.writeFile(file, buf);
   console.log(`${path.relative(ROOT, file)}  ${entries.length} files  ${(buf.length / 1048576).toFixed(1)} MB`);

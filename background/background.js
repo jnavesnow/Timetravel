@@ -71,7 +71,7 @@ chrome.contextMenus?.onClicked.addListener((info, tab) => {
     }
     console.info('[Timetravel] re-examine complete', response || {});
     if (!response?.fixSpec || !chrome.downloads?.download) return;
-    const filename = `timetravel-slot-fixes-${response.domain}-${response.year}.json`;
+    const filename = `Timetravel-slot-fixes-${response.domain}-${response.year}.json`;
     const url = `data:application/json;charset=utf-8,${encodeURIComponent(JSON.stringify(response.fixSpec, null, 2))}`;
     chrome.downloads.download({ url, filename, conflictAction: 'overwrite', saveAs: false }, () => {
       if (chrome.runtime?.lastError) console.warn('[Timetravel] fix-spec export failed', chrome.runtime.lastError.message);

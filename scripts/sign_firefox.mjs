@@ -12,7 +12,7 @@
  *   node scripts/package_release.mjs
  *   node scripts/sign_firefox.mjs
  *
- * Output: dist/timetravel-<version>.xpi (signed). Each signed version number
+ * Output: dist/Timetravel-<version>.xpi (signed). Each signed version number
  * can only be used once: bump "version" in manifest.json before re-signing.
  */
 import fs from 'node:fs/promises';
@@ -25,7 +25,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
 const { version } = JSON.parse(await fs.readFile(path.join(ROOT, 'manifest.json'), 'utf8'));
-const zipFile = path.join(DIST, `timetravel-firefox-${version}.zip`);
+const zipFile = path.join(DIST, `Timetravel-firefox-${version}.zip`);
 
 if (!process.env.WEB_EXT_API_KEY || !process.env.WEB_EXT_API_SECRET) {
   console.error('Set WEB_EXT_API_KEY and WEB_EXT_API_SECRET (see the header of this script).');
@@ -55,14 +55,15 @@ for (let i = 0, n = buf.readUInt16LE(eocd + 10); i < n; i += 1) {
 
 /* Sign with Mozilla's web-ext tool (reads the key/secret from the environment). */
 const before = new Set(await fs.readdir(DIST));
-const result = spawnSync('npx', ['--yes', 'web-ext@8', 'sign', '--channel=unlisted',
-  `--source-dir=${src}`, `--artifacts-dir=${DIST}`], { stdio: 'inherit', shell: process.platform === 'win32' });
+// One command string (paths quoted): Windows needs a shell to run npx.cmd.
+const result = spawnSync(`npx --yes web-ext@8 sign --channel=unlisted --source-dir="${src}" --artifacts-dir="${DIST}"`,
+  { stdio: 'inherit', shell: true });
 await fs.rm(src, { recursive: true, force: true });
 if (result.status !== 0) process.exit(result.status ?? 1);
 
 const signed = (await fs.readdir(DIST)).find((f) => f.endsWith('.xpi') && !before.has(f));
 if (signed) {
-  const target = `timetravel-${version}.xpi`;
+  const target = `Timetravel-${version}.xpi`;
   await fs.rename(path.join(DIST, signed), path.join(DIST, target));
   console.log(`Signed: dist/${target}`);
 }
