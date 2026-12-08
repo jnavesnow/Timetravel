@@ -1,6 +1,6 @@
 # Timetravel
 
-A Manifest V3 browser extension that turns the web into a **100% pre-baked 2005â€“2016 time machine**. It ships legacy era-accurate shells plus an opt-in **raw archived structure** path for **Google Search** and **YouTube** (with `facebook.com` scaffolded and ready), driven by locally harvested Wayback assets and a self-compiling ground-truth screenshot database. The 3-step pipeline is: **1)** harvest raw Wayback `id_` snapshots and converge assets by majority SHA-256; **2)** bake slot-annotated raw templates and inject modern live data into those existing DOM slots at runtime; **3)** verify rendering in Chromium against ground truth. A popup year slider travels from **2005 to 2016**; every year gets its own harvested logo, icons, player artwork, and tightened palette mapping. There is **no runtime Wayback/CDX fetch and zero external asset latency**.
+A Manifest V3 browser extension that turns the web into a **100% pre-baked 2005 to 2016 time machine**. It ships legacy era-accurate shells plus an opt-in **raw archived structure** path for **Google Search** and **YouTube** (with `facebook.com` scaffolded and ready), driven by locally harvested Wayback assets and a self-compiling ground-truth screenshot database. The 3-step pipeline is: **1)** harvest raw Wayback `id_` snapshots and converge assets by majority SHA-256; **2)** bake slot-annotated raw templates and inject modern live data into those existing DOM slots at runtime; **3)** verify rendering in Chromium against ground truth. A popup year slider travels from **2005 to 2016**; every year gets its own harvested logo, icons, player artwork, and tightened palette mapping. There is **no runtime Wayback/CDX fetch and zero external asset latency**.
 
 Works in **Chrome, Chromium, Microsoft Edge, and Brave**.
 
@@ -26,7 +26,7 @@ The popup is the **only** place where travel settings live; era pages contain no
 
 | Control | Behaviour |
 | --- | --- |
-| **Year slider (2005â€“2016)** | Previews the year/milestone while dragging. On release it saves to `chrome.storage.local` and **reloads the active Timetravel tab** so the player skin / era shell initializes cleanly. Milestones: `2005â€“2006 Early YouTube`, `2007 Broadcast Yourself`, `2008â€“2009 Classic Watch`, `2010â€“2011 Clean Gray`, `2012 Cosmic Panda`, `2013â€“2016 One Channel`. Default: **2007**. |
+| **Year slider (2005 to 2016)** | Previews the year/milestone while dragging. On release it saves to `chrome.storage.local` and **reloads the active Timetravel tab** so the player skin / era shell initializes cleanly. Milestones: `2005 to 2006 Early YouTube`, `2007 Broadcast Yourself`, `2008 to 2009 Classic Watch`, `2010 to 2011 Clean Gray`, `2012 Cosmic Panda`, `2013 to 2016 One Channel`. Default: **2007**. |
 | **Enable Timetravel** | Master switch. Off restores the native site and returns YouTube's `#movie_player` to its original parent. Saving this switch reloads the active tab. |
 | **Era Content Only** | Popup-only time lock. On Google it forces `tbs=cdr:1,cd_min:1/1/1995,cd_max:12/31/<year>` and appends `before:<year+1>-01-01` to every search, including native forms and result links. On YouTube it appends `before:<year + 1>-01-01` to searches, rewrites active `/results` URLs, and populates Home Featured / Watch Related from same-origin results uploaded in or before the selected year. |
 | **Classic player chrome** | Applies the era-matched player bar, progress, scrubber, volume, and time-display styling to YouTube's live `#movie_player`. Playback, captions, and fullscreen remain native. Saving this switch also reloads the tab. |
@@ -38,11 +38,11 @@ Year â†’ renderer / player mapping:
 | --- | --- | --- | --- |
 | 2005 | 2007 Classic | `v2005` rounded white track over a grey PAUSE / SHARE / size strip | 2005 |
 | 2006 | 2007 Classic | `v2006` round pause + stop, seek on the top edge, `00:00 / 0:00`, bar-graph volume | early 2006 |
-| 2007â€“2008 | 2007 Classic | `v2007` silver gloss, boxed pause/rewind, red seek, black LCD timecode (+ HQ in 2008) | 2006â€“2008 |
-| 2009 | 2009 Watch Page | `v2009` light grey AS3 bar, boxed play, ringed grey knob, HQ / CC | 2008â€“2010 |
-| 2010â€“2011 | 2009 Watch Page | `v2010` full-width red seek strip above a light control row | 2010â€“2011 |
-| 2012 | 2012 Cosmic Panda | `v2012` same split layout over a charcoal row, `#c95145` seek | 2011â€“2012 |
-| 2013â€“2015 | One Channel | `v2013` black bar, red seek, gear / theater / Youâ€‘Tube mark / fullscreen corners | 2012â€“2015 |
+| 2007 to 2008 | 2007 Classic | `v2007` silver gloss, boxed pause/rewind, red seek, black LCD timecode (+ HQ in 2008) | 2006 to 2008 |
+| 2009 | 2009 Watch Page | `v2009` light grey AS3 bar, boxed play, ringed grey knob, HQ / CC | 2008 to 2010 |
+| 2010 to 2011 | 2009 Watch Page | `v2010` full-width red seek strip above a light control row | 2010 to 2011 |
+| 2012 | 2012 Cosmic Panda | `v2012` same split layout over a charcoal row, `#c95145` seek | 2011 to 2012 |
+| 2013 to 2015 | One Channel | `v2013` black bar, red seek, gear / theater / Youâ€‘Tube mark / fullscreen corners | 2012 to 2015 |
 | 2016 | One Channel | `v2016` flat dark bar, thin seek line, next, white volume | 2015+ |
 
 `node scripts/render_player_bars.mjs` renders every year's bar offline to `build/player_bars_preview.png` for side-by-side checks against the player-bar evolution reference.
@@ -63,11 +63,11 @@ Each year's home and watch page is rebuilt against its Wayback Machine capture (
 | 2012 | `eras/2012.js` | Cosmic Panda: textured grey 970px page, headline + channel buttons above the player, dark guide / "From YouTube" feed / Spotlight home |
 | 2013 | `eras/2012.js` | Lightâ€‘grey masthead, collapsed GUIDE on watch, About/Share/Add to tabs, redâ€‘tab guide and shelves on home |
 | 2014 | `eras/2012.js` | White masthead with â˜°â–¾, grey canvas, white watch column, "What to Watch" guide + content card |
-| 2015â€“2016 | `eras/2012.js` | Card watch page with Up Next + Autoplay and Add to / Share / More row; home tabs (What to Watch Â· Music â†’ Home Â· Trending in 2016) |
+| 2015 to 2016 | `eras/2012.js` | Card watch page with Up Next + Autoplay and Add to / Share / More row; home tabs (What to Watch Â· Music â†’ Home Â· Trending in 2016) |
 
 `node scripts/render_era_layouts.mjs [years] [home,watch]` renders the layouts offline with sample data to `build/era_layouts/<year>_<page>.png` for comparison against the captures.
 
-Every page keeps the light background of its year (textured grey in 2012, #f1f1f1 canvas in 2014â€“2016); only the video itself is dark.
+Every page keeps the light background of its year (textured grey in 2012, #f1f1f1 canvas in 2014 to 2016); only the video itself is dark.
 
 ---
 
@@ -88,7 +88,7 @@ Every page keeps the light background of its year (textured grey in 2012, #f1f1f
 - `popup/` â€” year slider, milestone badge, master switch, reload-on-save, and popup-only options (including the off-by-default **Raw archived structure** toggle). `background/background.js` installs defaults, registers the **Timetravel: Re-examine & Fix** context menu on every pre-baked site, and downloads its JSON slot-fix spec when raw mode is active.
 - `assets/year_assets.js` â€” generated, synchronous map from every year to its logo/star/player asset paths, plus extension-agnostic `playerEras` aliases derived from `asset_db.json` (`db.player.assets`).
 - `assets/` â€” local asset database harvested from the Wayback Machine, including per-year `typography_tokens.json` derived from archived CSS.
-- `build/wayback_refs/<year>/` â€” complete archived `home`, `watch`, and `results` HTML plus archived CSS for every year 2005â€“2016, saved through Wayback's `id_` modifier with source timestamps and hashes.
+- `build/wayback_refs/<year>/` â€” complete archived `home`, `watch`, and `results` HTML plus archived CSS for every year 2005 to 2016, saved through Wayback's `id_` modifier with source timestamps and hashes.
 - `build/wayback_refs/<year>_watch_ref.png` / `<year>_player_ref.png` â€” full watch-page and 34px player-bar reference screenshots used by the Chromium side-by-side checks.
 - `build/ground_truth_db/<domain>/<year>/` â€” self-compiling multi-site ground-truth database: real archived `id_` screenshots (`<page>_ref.png`), DOM/PNG fingerprints (`fingerprint.json` with `palette`, `mastheadHeight`, `logoRect`, `columnLayout`), and side-by-side comparisons. Optional user-dropped `<page>_ref.user.png`, `<page>_user_ref.png`, or `user_<page>.png` files always take precedence.
 
@@ -99,7 +99,7 @@ The overlay reads YouTube's own state (not a mock API):
 - title, views, upload date, channel, subscribe link, description, tags â€” from `ytInitialPlayerResponse.videoDetails` and `playerMicroformatRenderer`;
 - comments, replies, related videos, search/feed results â€” from `ytInitialData`, hydrated DOM, and same-origin `youtubei/v1/next` + `/results` supplements;
 - with **Era Content Only**, Home and Watch supplement queries use `before:<year + 1>-01-01`, and items are additionally checked against the selected year using full and abbreviated ages (`19y ago`, `6mo ago`, `Apr 24, 2005`);
-- the live `#movie_player` element is physically reparented into the era watch box and sized to the embed size of the selected year: **425Ã—316 (2005)**, **450Ã—336 (2006â€“2007)**, **480Ã—360 4:3 (2008)** and **640Ã—360 16:9 (2009â€“2016)**, always with the same 34px control tray below the video (black pillarbox/letterbox, `object-fit: contain`); on 2012â€“2016 the Wide control switches to the 854Ã—480 large player;
+- the live `#movie_player` element is physically reparented into the era watch box and sized to the embed size of the selected year: **425Ã—316 (2005)**, **450Ã—336 (2006 to 2007)**, **480Ã—360 4:3 (2008)** and **640Ã—360 16:9 (2009 to 2016)**, always with the same 34px control tray below the video (black pillarbox/letterbox, `object-fit: contain`); on 2012 to 2016 the Wide control switches to the 854Ã—480 large player;
 - posting a comment or reply drives YouTube's real live comment box; when the box is unavailable, the comment is kept locally and logged.
 
 Signed-out pages render real Google **Sign Up** / **Sign In** links with `service=youtube` and a `continue=` parameter pointing at the current URL. When YouTube exposes a signed-in account via `ytInitialData` and `#avatar-btn`, the classic top-right bar shows the real channel name linked to its channel page plus a **Sign Out** link.
@@ -135,14 +135,14 @@ node scripts/fetch_wayback_assets.mjs
 
 The harvester:
 
-1. Queries the **Wayback CDX API** with `limit=60` for **each year 2005â€“2016** using exact 14-digit bounds (`from=<year>0101000000&to=<year>1231235959`).
+1. Queries the **Wayback CDX API** with `limit=60` for **each year 2005 to 2016** using exact 14-digit bounds (`from=<year>0101000000&to=<year>1231235959`).
 2. Samples a spread of distinct timestamps and downloads raw archived home/watch pages, `base.css`, `watch.css`, `www-core.css`, player CSS, logos, icons, sprites and SWF-era graphics with Wayback's **`id_` modifier** (`/web/<timestamp>id_/<original-url>`).
 3. For every asset slot, downloads multiple raw snapshots, validates the actual bytes and MIME signature, computes the **SHA-256 of every valid byte string**, counts identical hashes, and writes only the **single majority-occurring version**. Minority/corrupted/HTML responses are discarded, archived CSS is hash-deduplicated globally, and **zero duplicate files are stored**.
 4. Writes crisp, period-shaped **SVG recreations** only when no valid original snapshot exists, so no year ever renders a broken or missing logo.
 5. Saves complete raw `home`, `watch`, and `results` pages plus archived stylesheets under `build/wayback_refs/<year>/pages/` and `build/wayback_refs/<year>/css/`, with a per-year `manifest.json` recording every source URL, timestamp, hash, and byte count.
 6. Extracts colour tokens, exact gradient declarations, and archived typography stacks/sizes into `assets/<year>/color_tokens.json`, `assets/<year>/player_tokens.json`, and `assets/<year>/typography_tokens.json`.
 7. Indexes each winning asset (URL, timestamp, digest, SHA-256, occurrence count, full hash distribution, byte count, status, provenance) in **`assets/asset_db.json`**, including `pageReferences` metadata for the complete saved pages.
-8. Saves Wayback-derived full watch screenshots to `build/wayback_refs/<year>_watch_ref.png` and deterministic 34px player-bar crops to `build/wayback_refs/<year>_player_ref.png` for **every year 2005â€“2016**, with crop rectangles and provenance in `build/wayback_refs/manifest.json`. Legacy `build/ref_player_<year>.png` crops remain as compatibility fallbacks.
+8. Saves Wayback-derived full watch screenshots to `build/wayback_refs/<year>_watch_ref.png` and deterministic 34px player-bar crops to `build/wayback_refs/<year>_player_ref.png` for **every year 2005 to 2016**, with crop rectangles and provenance in `build/wayback_refs/manifest.json`. Legacy `build/ref_player_<year>.png` crops remain as compatibility fallbacks.
 9. Emits **`assets/year_assets.js`**, injected before the orchestrator, so the renderer can resolve each year's asset paths synchronously. Player-era aliases come from `db.player.assets`, so renamed `.svg`/`.png` sprites keep working without content-script edits.
 10. Writes a human-readable `assets/harvest_log.txt`. Every line is tagged `[CDX]`, `[FETCH]`, `[DEDUPE]`, `[MAJORITY]`, `[REFERENCE]`, `[FALLBACK]`, or `[DONE]`.
 
@@ -188,7 +188,7 @@ With **Raw archived structure** enabled, `content/raw_site_slots.js` mounts the 
 - Live query, nav, title, results/feed, sidebar/related, comments and pagination values are resolved from the same page state used by the legacy renderer. Native archived links and forms stay intact; Google result URLs retain `before:<year+1>-01-01` and `tbs=cdr:1` when **Era Content Only** is active.
 - Search/results pages without a dedicated baked template fall back to that domain/year's baked `home` raw template. The URL time-lock and `before:` clause are unchanged.
 - Strict raw mode sets `supplementsAllowed()` to `false` in the YouTube page-world bridge, so no same-origin supplement fetches, Wayback/CDX requests or external asset loads occur after raw boot.
-- Archived `#playerDiv` nodes tagged `player`/`primaryMedia` keep the live `#movie_player` inside the original DOM region. `ensurePlayer()` plus the legacy watcher handle late player creation, then the injector restores the strict `640Ã—480 + 34px` (2005â€“2008) or `854Ã—480 + 34px` (2009â€“2016) frame with `object-fit: contain`.
+- Archived `#playerDiv` nodes tagged `player`/`primaryMedia` keep the live `#movie_player` inside the original DOM region. `ensurePlayer()` plus the legacy watcher handle late player creation, then the injector restores the strict `640Ã—480 + 34px` (2005 to 2008) or `854Ã—480 + 34px` (2009 to 2016) frame with `object-fit: contain`.
 - The slot report is exposed to page-world verification at `#timetravel-root.dataset.ttRawReport`. A `TIMETRAVEL_REEXAMINE_REQUEST` DOM event retriggers slot-only insertion, and **Timetravel: Re-examine & Fix** downloads the same report as `Timetravel-slot-fixes-<domain>-<year>.json` so slot mismatches can be fixed from exported specs.
 
 ---
@@ -201,7 +201,7 @@ With **Raw archived structure** enabled, `content/raw_site_slots.js` mounts the 
 node scripts/verify.mjs
 ```
 
-Checks every JSON, JS/MJS, and CSS file for syntax errors, confirms every path indexed by `asset_db.json` exists, and asserts the polish architecture: exact per-year frame/tray metadata, `object-fit: contain` on black, inline-flex centred controls, the white/silver 2009 masthead, single 2013â€“2016 You/Tube wordmark, real auth links, signed-in account detection, typography tokens, and complete Wayback page references for all 12 years. It also enforces the pre-baked multi-site contract: Google adapter registration, 24 injected assets, 33 raw templates, zero runtime CDX, the literal time-lock parameters, the ground-truth DB, the off-by-default raw toggle, and the Re-examine message path across both routers.
+Checks every JSON, JS/MJS, and CSS file for syntax errors, confirms every path indexed by `asset_db.json` exists, and asserts the polish architecture: exact per-year frame/tray metadata, `object-fit: contain` on black, inline-flex centred controls, the white/silver 2009 masthead, single 2013 to 2016 You/Tube wordmark, real auth links, signed-in account detection, typography tokens, and complete Wayback page references for all 12 years. It also enforces the pre-baked multi-site contract: Google adapter registration, 24 injected assets, 33 raw templates, zero runtime CDX, the literal time-lock parameters, the ground-truth DB, the off-by-default raw toggle, and the Re-examine message path across both routers.
 
 ### Live Chromium functional loop
 
@@ -235,7 +235,7 @@ The same harness walks **every enabled site Ã— all 12 years** (Google and You
 
 A second pass re-renders the page (the same work as the **Timetravel: Re-examine & Fix** context menu) and keeps the better score. YouTube keeps the existing live Home/Watch, player-bar and signed-in loops; Google adds time-lock URL, ten-result layout, nav, and pagination assertions. Pass `--youtube-only` to skip the multi-site matrix, or `--multisite-only` to force it on. It also checks that **100% of `<img>` elements have `complete && naturalWidth > 0`** (failed images are recovered to a crisp inline SVG), and hit-tests with `document.elementFromPoint()` to prove the control bar sits above `<video>`.
 
-A player-bar reference loop walks 2007, 2009, 2011, 2013, and 2015: it saves `build/verify_player_<year>.png` beside `build/wayback_refs/<year>_player_ref.png` (plus a combined `build/compare_player_<year>.png`), then compares geometry, overlap, hit-testing, progress colour, and light/dark/luma pixel ratios in the central 60% of the bar (archived crops can be wider than the live frame, so pale theatre margins are excluded from palette fidelity). A full-page loop walks those same five years and writes `build/wayback_refs/<year>_live_watch.png` beside `build/wayback_refs/<year>_watch_ref.png` with a combined `build/wayback_refs/<year>_side_by_side.png`. It audits archived typography, the 2009 white/silver masthead, single 2013â€“2016 You/Tube wordmark, aligned masthead search and `Search` button, nav tabs, watch action row, exact frame + 34px tray, contrast, and real Sign In/Sign Up links; a deterministic `ytInitialData` + `#avatar-btn` fixture also proves real channel-name and Sign Out detection.
+A player-bar reference loop walks 2007, 2009, 2011, 2013, and 2015: it saves `build/verify_player_<year>.png` beside `build/wayback_refs/<year>_player_ref.png` (plus a combined `build/compare_player_<year>.png`), then compares geometry, overlap, hit-testing, progress colour, and light/dark/luma pixel ratios in the central 60% of the bar (archived crops can be wider than the live frame, so pale theatre margins are excluded from palette fidelity). A full-page loop walks those same five years and writes `build/wayback_refs/<year>_live_watch.png` beside `build/wayback_refs/<year>_watch_ref.png` with a combined `build/wayback_refs/<year>_side_by_side.png`. It audits archived typography, the 2009 white/silver masthead, single 2013 to 2016 You/Tube wordmark, aligned masthead search and `Search` button, nav tabs, watch action row, exact frame + 34px tray, contrast, and real Sign In/Sign Up links; a deterministic `ytInitialData` + `#avatar-btn` fixture also proves real channel-name and Sign Out detection.
 
 The harness still asserts that **zero** `.ytp-chrome-bottom` buttons/overlays are visible, that the exact historical control set is rendered (strictly Play/Pause, Scrubber, Time, Volume, Fullscreen for 2007), and that clicking Play/Pause, scrubbing, adjusting volume, muting, using the gear/volume/fullscreen controls, and clicking/double-clicking the `<video>` canvas all drive the native media element. It now also measures `getBoundingClientRect()` intersections between `timeDisplay`, `muteBtn`, `progressBar`, and `fullscreenBtn` (zero overlaps allowed), asserts the 8px flex/static-control CSS contract, and walks all twelve years to check the exact `640Ã—480 + 34px` or `854Ã—480 + 34px` frame. The bar is a separate 34px tray at `z-index: 60`; the video frame is shortened by 34px and all YouTube chrome/overlays are suppressed.
 
@@ -252,13 +252,13 @@ $env:TT_HEADLESS = "1"
 node scripts/inspect_eras_visual.mjs
 ```
 
-This walks **all twelve years 2005â€“2016** on a live `/watch` page and writes:
+This walks **all twelve years 2005 to 2016** on a live `/watch` page and writes:
 
 - `build/era_<year>_full.png` â€” entire page,
 - `build/era_<year>_player.png` â€” zoomed `#movie_player`,
 - `build/era_visual_report.json` â€” pixel statistics and assertions.
 
-For each year it checks that the year-specific logo or 2013â€“2016 wordmark renders, the page is bright/light (dark only inside the 2012 player stage), modern YouTube chrome is hidden, the exact strict era frame and 34px tray are used, the video is contained on black, typography matches the archived stack, search/nav/watch actions are centred inline-flex controls, the era control bar fits inside the player, controls do not overlap, the time display and scrubber are aligned, the progress rail flexes across the control row, progress is red, and harvested sprite artwork is applied. It also confirms the complete Wayback page references, watch/player crops, and typography tokens exist for all twelve years. Failures trigger one automatic recapture before the run is reported as failed.
+For each year it checks that the year-specific logo or 2013 to 2016 wordmark renders, the page is bright/light (dark only inside the 2012 player stage), modern YouTube chrome is hidden, the exact strict era frame and 34px tray are used, the video is contained on black, typography matches the archived stack, search/nav/watch actions are centred inline-flex controls, the era control bar fits inside the player, controls do not overlap, the time display and scrubber are aligned, the progress rail flexes across the control row, progress is red, and harvested sprite artwork is applied. It also confirms the complete Wayback page references, watch/player crops, and typography tokens exist for all twelve years. Failures trigger one automatic recapture before the run is reported as failed.
 
 ### Raw slot verification loop
 
@@ -275,8 +275,8 @@ Override the test video for either harness with `TT_WATCH_URL`.
 | `node scripts/verify.mjs` | **PASS** â€” 24 injected assets, 33 raw templates, 92/92 indexed assets (42 fetched, 50 vector fallback), 42 majority winners, 3 Wayback player references, zero syntax errors |
 | `node scripts/verify_timetravel.mjs` (headed) | **PASSED â€” 463/463 checks**, including live Home/Watch data, filtered Home/Search/Watch, zero broken visible images, strict 8px flex player bars with zero control-rect overlaps, all 12 exact watch frames, hard gates for 2005/2006 complete logos plus 2007/2009/2011/2013/2015 clean metadata, no slapped-on text, no duplicate timecode/MUTE overlap, zero modern overlays, native `<video>` control operations, Wayback watch/player reference loops, and all raw-slot checks |
 | `$env:TT_HEADLESS = "1"; node scripts/verify_timetravel.mjs` | **PASSED â€” 463/463 checks**, including 24 baked site/year ground-truth comparisons (0 broken images, aligned mastheads, no dark headers, perceptual similarity â‰¥ 0.52), Google time-lock/layout assertions, strict player/year assertions, raw Google/YouTube template checks, and all YouTube player/reference loops |
-| `node scripts/inspect_eras_visual.mjs` (headed) | **PASSED â€” 229/229 visual checks** across all twelve years 2005â€“2016 |
-| `$env:TT_HEADLESS = "1"; node scripts/inspect_eras_visual.mjs` | **PASSED â€” 229/229 visual checks** across all twelve years 2005â€“2016 |
+| `node scripts/inspect_eras_visual.mjs` (headed) | **PASSED â€” 229/229 visual checks** across all twelve years 2005 to 2016 |
+| `$env:TT_HEADLESS = "1"; node scripts/inspect_eras_visual.mjs` | **PASSED â€” 229/229 visual checks** across all twelve years 2005 to 2016 |
 
 The filestore contains **zero duplicate runtime assets and zero byte-identical archived CSS files**; later years' CSS manifests point at one canonical SHA-256 copy. Runtime player-era sprites are resolved from `asset_db.json` via `year_assets.js`, so renamed `.svg`/`.png` harvest outputs need no content-script change.
 
